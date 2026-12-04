@@ -107,5 +107,7 @@
 	}, 
   "octgnExport": true,
   "deckSubmit": true,
-  "imagePackExport": true
+  "imagePackExport": true,
+  "namedImagePackExport": true,
+  "imagePackCardIdentifier": "Card Number"
 }

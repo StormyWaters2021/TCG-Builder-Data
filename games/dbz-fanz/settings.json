@@ -111,6 +111,8 @@
    "octgnExport":true,
    "pdfDecklistExport":true,
    "imagePackExport":true,
+   "namedImagePackExport": true,
+   "imagePackCardIdentifier": "Card Number",
    "compactExportCols":5,
    "compactExportHeadingRow":true,
    "compactVerticalOffsetFactor":0.18,
