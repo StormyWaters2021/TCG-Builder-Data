@@ -9,7 +9,8 @@
     "Limit per Deck": "3",
     "Text": "Stops an energy attack. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "0",
+    "GT": "No",
+	"index": "0",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1a119805-80c1-47ba-b2fe-4941c848a8cc.png"
   },
@@ -23,7 +24,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "1",
+    "GT": "No",
+	"index": "1",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ba9ac22a-285b-4096-a938-8da22da4790f.png"
   },
@@ -37,7 +39,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. Lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "2",
+    "GT": "No",
+	"index": "2",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7ab163f3-c5b2-422b-ae41-c557298a0d52.png"
   },
@@ -51,7 +54,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 6 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "3",
+    "GT": "No",
+	"index": "3",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2b8c6d7f-5501-4aa8-b086-833b829aadb7.png"
   },
@@ -65,7 +69,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "4",
+    "GT": "No",
+	"index": "4",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2ae7f24a-4a07-45aa-b41a-8a358e55ef2b.png"
   },
@@ -79,7 +84,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "5",
+    "GT": "No",
+	"index": "5",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "23bf4a93-75ef-4f0b-bc0c-ebac512e14a7.png"
   },
@@ -93,7 +99,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "6",
+    "GT": "No",
+	"index": "6",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f36a2efa-f8fb-4766-a5bf-ed414b698d76.png"
   },
@@ -107,7 +114,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "7",
+    "GT": "No",
+	"index": "7",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3f99a153-83f6-4660-83c4-bb3430a1d879.png"
   },
@@ -121,7 +129,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "8",
+    "GT": "No",
+	"index": "8",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "73569389-7ff7-4fd2-8c04-3be35ef80e15.png"
   },
@@ -135,7 +144,8 @@
     "Limit per Deck": "3",
     "Text": "Stops an energy attack.",
     "Set": "Cell Saga",
-    "index": "9",
+    "GT": "No",
+	"index": "9",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "048ef618-35ef-428b-a158-92e5fbe7d81b.png"
   },
@@ -149,7 +159,8 @@
     "Limit per Deck": "3",
     "Text": "Namekian Heritage only. Stops a physical attack. You may have up to 8 copies of this card in your Life Deck.",
     "Set": "Cell Saga",
-    "index": "A",
+    "GT": "No",
+	"index": "A",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9e5aae14-a40d-470e-ac56-f29433ed5a25.png"
   },
@@ -163,7 +174,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "B",
+    "GT": "No",
+	"index": "B",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e5189b38-4e20-415e-8b35-30943ff6cd48.png"
   },
@@ -177,7 +189,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 7 life cards of damage. Costs 4 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "C",
+    "GT": "No",
+	"index": "C",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "df5c1eda-9832-487a-8c14-4d1f4f42adb8.png"
   },
@@ -191,7 +204,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "D",
+    "GT": "No",
+	"index": "D",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "860e67fc-26e6-441d-9d65-902f5db9aa58.png"
   },
@@ -205,7 +219,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack.",
     "Set": "Cell Saga",
-    "index": "E",
+    "GT": "No",
+	"index": "E",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7cd607e5-0b28-4337-bd91-40a7acf6d2d1.png"
   },
@@ -219,7 +234,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack doing 6 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "F",
+    "GT": "No",
+	"index": "F",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "130243f8-e1e2-4c43-bc98-2cae7c7c2df7.png"
   },
@@ -233,7 +249,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "G",
+    "GT": "No",
+	"index": "G",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "4b416c07-30e7-464a-9ed0-edac57b6799b.png"
   },
@@ -247,7 +264,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Physical attack doing +3 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "H",
+    "GT": "No",
+	"index": "H",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7d85b037-e75e-4202-a5ea-5c10a23c2884.png"
   },
@@ -261,7 +279,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 4 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "I",
+    "GT": "No",
+	"index": "I",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c4c00aa1-c03e-42a6-9584-cc198cd2887b.png"
   },
@@ -275,7 +294,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "J",
+    "GT": "No",
+	"index": "J",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2a0f28d2-bc29-491d-aaa3-1b4d6cde3b8e.png"
   },
@@ -289,7 +309,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "K",
+    "GT": "No",
+	"index": "K",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0202e88b-5df0-4f95-b6b6-e606d4eb70a5.png"
   },
@@ -303,7 +324,8 @@
     "Limit per Deck": "8",
     "Text": "Namekian Heritage only. Physical attack doing 3 life cards of damage. You may have up to 8 copies of this card in your Life Deck.",
     "Set": "Cell Saga",
-    "index": "L",
+    "GT": "No",
+	"index": "L",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f24b703f-0da9-43ac-9df9-1f554bdd508b.png"
   },
@@ -317,7 +339,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "M",
+    "GT": "No",
+	"index": "M",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9a598f50-0cf7-456c-b524-5f50f7461d64.png"
   },
@@ -331,7 +354,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack. If successful, also raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "N",
+    "GT": "No",
+	"index": "N",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "49936be8-2e84-4653-91f3-f3dc860593d6.png"
   },
@@ -345,7 +369,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "O",
+    "GT": "No",
+	"index": "O",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8c3a9c38-abf1-471d-84e7-37840db8210d.png"
   },
@@ -359,7 +384,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "P",
+    "GT": "No",
+	"index": "P",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "916271f7-61d6-427f-a742-f0dc1ad998ee.png"
   },
@@ -373,7 +399,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "Q",
+    "GT": "No",
+	"index": "Q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "cfbd9e8e-1206-4666-9e2f-5b9763654f40.png"
   },
@@ -387,7 +414,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "R",
+    "GT": "No",
+	"index": "R",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "269f1df9-8e05-43f2-9ddd-f686945c4836.png"
   },
@@ -401,7 +429,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "S",
+    "GT": "No",
+	"index": "S",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "899b588c-1ad3-4895-ab4d-37f520782e80.png"
   },
@@ -415,7 +444,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 2 life cards and 2 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "T",
+    "GT": "No",
+	"index": "T",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "675119fe-230f-4d08-a86c-a762ff7fcdac.png"
   },
@@ -429,7 +459,8 @@
     "Limit per Deck": "3",
     "Text": "Stops an energy attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "U",
+    "GT": "No",
+	"index": "U",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2a94cc43-276e-416b-9825-f8f10e91f8bb.png"
   },
@@ -443,7 +474,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "V",
+    "GT": "No",
+	"index": "V",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "525d08b8-72ca-4a6d-9c06-91ff974299fe.png"
   },
@@ -457,7 +489,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 power stages of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "W",
+    "GT": "No",
+	"index": "W",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "cf9626c2-6964-4ddc-a1cb-3ff8e4ffef7b.png"
   },
@@ -471,7 +504,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "X",
+    "GT": "No",
+	"index": "X",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d0c8064f-32f7-453c-8550-a3e0af6f092a.png"
   },
@@ -485,7 +519,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "Y",
+    "GT": "No",
+	"index": "Y",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "85d75e3c-acee-43af-ad73-4b1055747eab.png"
   },
@@ -499,7 +534,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "Z",
+    "GT": "No",
+	"index": "Z",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5e969a85-6bae-44a0-b32f-8fd7884e1b6f.png"
   },
@@ -513,7 +549,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "a",
+    "GT": "No",
+	"index": "a",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "83cbfe4f-4bf3-43d5-9254-c7e81407c1fd.png"
   },
@@ -527,7 +564,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 life cards of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "b",
+    "GT": "No",
+	"index": "b",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2a7b803b-8588-484d-98cd-7b0892b52de9.png"
   },
@@ -541,7 +579,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. Lower your opponent's anger 3 levels.",
     "Set": "Cell Saga",
-    "index": "c",
+    "GT": "No",
+	"index": "c",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0c5b60f4-97a2-4624-a689-18c50dd3b7b2.png"
   },
@@ -555,7 +594,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. You may shuffle a Dragon Ball in play back into the owner's Life Deck.",
     "Set": "Cell Saga",
-    "index": "d",
+    "GT": "No",
+	"index": "d",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2e33a3dc-368e-47c4-83cb-ecfc6ede0bff.png"
   },
@@ -569,7 +609,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Physical attack doing +5 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "e",
+    "GT": "No",
+	"index": "e",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e719d229-f30f-4a91-8742-72ec40cca20b.png"
   },
@@ -583,7 +624,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Gain 3 power stages.",
     "Set": "Cell Saga",
-    "index": "f",
+    "GT": "No",
+	"index": "f",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d63e2eec-0cae-41bf-9154-09ff87b9e3f8.png"
   },
@@ -597,7 +639,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 3 life cards of damage. If successful, gain 2 power stages.",
     "Set": "Cell Saga",
-    "index": "g",
+    "GT": "No",
+	"index": "g",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5976ae54-a7fe-4c5a-ba43-3b0aa9fe7e22.png"
   },
@@ -611,7 +654,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "h",
+    "GT": "No",
+	"index": "h",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "80cbed6b-08c2-4542-a30e-99c59aa3c563.png"
   },
@@ -625,7 +669,8 @@
     "Limit per Deck": "3",
     "Text": "Stops an energy attack. Gain 3 power stages.",
     "Set": "Cell Saga",
-    "index": "i",
+    "GT": "No",
+	"index": "i",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "670c459a-66f6-4159-8b61-7f2b5b8a8b8e.png"
   },
@@ -639,7 +684,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Gain 5 power stages. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "j",
+    "GT": "No",
+	"index": "j",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0ce72297-67ad-4a24-b79c-baa29daaea13.png"
   },
@@ -653,7 +699,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Lower your opponent's anger 1 level. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "k",
+    "GT": "No",
+	"index": "k",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5e36ca8f-b8ec-4351-97b9-214ac4825a88.png"
   },
@@ -667,7 +714,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 power stages of damage. Costs 1 power stage to perform.",
     "Set": "Cell Saga",
-    "index": "l",
+    "GT": "No",
+	"index": "l",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a61dee64-3a9b-4e6c-a8eb-5805c3d00d2b.png"
   },
@@ -681,7 +729,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. Place the bottom 2 cards from your discard pile at the bottom of your Life Deck.",
     "Set": "Cell Saga",
-    "index": "m",
+    "GT": "No",
+	"index": "m",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "be0e0102-0c3c-4804-a237-e039809b8be7.png"
   },
@@ -695,7 +744,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Physical attack doing +4 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "n",
+    "GT": "No",
+	"index": "n",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b4f261a2-4e1d-45c1-b951-135d75da3175.png"
   },
@@ -709,7 +759,8 @@
     "Limit per Deck": "3",
     "Text": "Stops an energy attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "o",
+    "GT": "No",
+	"index": "o",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1b2264e1-9f3d-4201-acea-1ea9089d3da4.png"
   },
@@ -723,7 +774,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 6 life cards of damage. Your opponent may not use Energy Combat cards to stop this attack.",
     "Set": "Cell Saga",
-    "index": "p",
+    "GT": "No",
+	"index": "p",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2e6477a5-27bc-48f8-8549-9430e3d4f3e1.png"
   },
@@ -737,7 +789,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. You may discard a card from your hand when performing this attack to do +8 power stages of damage instead.",
     "Set": "Cell Saga",
-    "index": "q",
+    "GT": "No",
+	"index": "q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0df0711c-5a51-406d-a6d5-21dd98c998c5.png"
   },
@@ -751,7 +804,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 5 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "r",
+    "GT": "No",
+	"index": "r",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f51e89fa-2972-4416-ac9b-a4e1063a4248.png"
   },
@@ -765,7 +819,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 3 life cards of damage. Costs 0 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "s",
+    "GT": "No",
+	"index": "s",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8ae808c8-cd74-43b8-bae1-2164eb56543b.png"
   },
@@ -779,7 +834,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "t",
+    "GT": "No",
+	"index": "t",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "aa7d9c29-425b-4906-a6d6-3048a75efb40.png"
   },
@@ -793,7 +849,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Lower your opponent's anger 1 level. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "u",
+    "GT": "No",
+	"index": "u",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a1952984-392d-43ce-a823-8f007a574797.png"
   },
@@ -807,7 +864,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 6 life cards of damage. Costs 3 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "v",
+    "GT": "No",
+	"index": "v",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "311effd7-334c-4217-b391-5983c9b4168c.png"
   },
@@ -821,7 +879,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "w",
+    "GT": "No",
+	"index": "w",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c480438a-6c60-4b63-a0bf-6e56c9ae53bd.png"
   },
@@ -835,7 +894,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Physical attack doing +5 power stages of damage. If successful, your opponent discards the top 2 cards from his Life Deck.",
     "Set": "Cell Saga",
-    "index": "x",
+    "GT": "No",
+	"index": "x",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "4361ed6f-e1ac-4716-b815-4053764ed8ee.png"
   },
@@ -849,7 +909,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing +3 power stages of damage. Costs 3 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "y",
+    "GT": "No",
+	"index": "y",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b71d95c3-911e-4115-82f6-1de8cf22a81a.png"
   },
@@ -863,7 +924,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Remove the top 10 cards from your opponent's discard pile from the game. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "z",
+    "GT": "No",
+	"index": "z",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "84702c39-b688-417a-9c88-bdabfe413527.png"
   },
@@ -877,7 +939,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing +2 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "10",
+    "GT": "No",
+	"index": "10",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "07ddfeec-37b3-45da-9743-fe2e2f3015fb.png"
   },
@@ -891,7 +954,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "11",
+    "GT": "No",
+	"index": "11",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9744bd70-9df7-4237-a8b0-2e42d2767f63.png"
   },
@@ -905,7 +969,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Place the bottom card of your discard pile on the bottom of your Life Deck. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "12",
+    "GT": "No",
+	"index": "12",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3d608ad4-f37a-4c05-90f6-1e472cef5dfd.png"
   },
@@ -919,7 +984,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Discard one of your opponent's Non-Combat cards.",
     "Set": "Cell Saga",
-    "index": "13",
+    "GT": "No",
+	"index": "13",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0051b7ba-5297-42a0-872b-7bf44263f4ad.png"
   },
@@ -933,7 +999,8 @@
     "Limit per Deck": "3",
     "Text": "After you receive damage from a successful energy attack, search your Life Deck for an Ally and place it in play at 4 power stages above 0.",
     "Set": "Cell Saga",
-    "index": "14",
+    "GT": "No",
+	"index": "14",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "356c6421-e591-47c6-9d8e-c6edabed5b9e.png"
   },
@@ -947,7 +1014,8 @@
     "Limit per Deck": "3",
     "Text": "Look at your opponent's hand. If your opponent's Main Personality has \"Android\" in the card title, choose and discard a card from his hand.",
     "Set": "Cell Saga",
-    "index": "15",
+    "GT": "No",
+	"index": "15",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f8513736-10d8-4418-88c1-e265ae1131c9.png"
   },
@@ -961,7 +1029,8 @@
     "Limit per Deck": "4",
     "Text": "Draw a card. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "16",
+    "GT": "No",
+	"index": "16",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "da91d72c-79a3-4aaf-8eaf-ab80ebed888f.png"
   },
@@ -975,7 +1044,8 @@
     "Limit per Deck": "3",
     "Text": "Remove an Ally in play from the game. If your Main Personality is Android 17 or Android 18, remove 2 Allies from the game instead.",
     "Set": "Cell Saga",
-    "index": "17",
+    "GT": "No",
+	"index": "17",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "85ce2f87-fef3-4e0a-96ce-01ea7273355b.png"
   },
@@ -989,7 +1059,8 @@
     "Limit per Deck": "4",
     "Text": "Look at the top 6 cards of your opponent's Life Deck and put them back on top in any order.",
     "Set": "Cell Saga",
-    "index": "18",
+    "GT": "No",
+	"index": "18",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e4e14493-d751-4862-aafa-369cdd2a8de2.png"
   },
@@ -1003,7 +1074,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. Raise any personality in play to its highest power stage.",
     "Set": "Cell Saga",
-    "index": "19",
+    "GT": "No",
+	"index": "19",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e2f29c00-6f0f-43f2-8d89-914def8eec55.png"
   },
@@ -1017,7 +1089,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. Draw the top 3 cards from your discard pile.",
     "Set": "Cell Saga",
-    "index": "1A",
+    "GT": "No",
+	"index": "1A",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7c8bf4f8-0279-4ec5-ac21-d1cc3cca971a.png"
   },
@@ -1031,7 +1104,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. Discard up to 3 Allies in play.",
     "Set": "Cell Saga",
-    "index": "1B",
+    "GT": "No",
+	"index": "1B",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e0769cff-8230-4293-a829-c67af3f5a3c5.png"
   },
@@ -1045,7 +1119,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. Pick up to 5 cards from your discard pile and shuffle them into your Life Deck.",
     "Set": "Cell Saga",
-    "index": "1C",
+    "GT": "No",
+	"index": "1C",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9386be89-9524-4f44-aad2-659f42a3797d.png"
   },
@@ -1059,7 +1134,8 @@
     "Limit per Deck": "3",
     "Text": "Your opponent loses 4 power stags to a minimum of 0.",
     "Set": "Cell Saga",
-    "index": "1D",
+    "GT": "No",
+	"index": "1D",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "fb80070c-c3b6-4160-ac7d-0c6dcca10106.png"
   },
@@ -1073,7 +1149,8 @@
     "Limit per Deck": "4",
     "Text": "When entering combat as the defender, you may draw the bottom 3 cards from your discard pile instead of drawing 3 cards from your Life Deck.",
     "Set": "Cell Saga",
-    "index": "1E",
+    "GT": "No",
+	"index": "1E",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "85d3dab7-49c4-4708-b082-7bf53f028fee.png"
   },
@@ -1087,7 +1164,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical or energy attack. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1F",
+    "GT": "No",
+	"index": "1F",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1ba42093-0e2e-4669-82d9-0d131c180491.png"
   },
@@ -1101,7 +1179,8 @@
     "Limit per Deck": "3",
     "Text": "Until the end of the game, all of your successful attacks do +1 power stage of damage. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1G",
+    "GT": "No",
+	"index": "1G",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "fe73dd10-5d45-4b1e-80b6-dbf786176fb4.png"
   },
@@ -1115,7 +1194,8 @@
     "Limit per Deck": "4",
     "Text": "The next physical attack you perform this Combat does +4 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "1H",
+    "GT": "No",
+	"index": "1H",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0b51bf68-af01-442a-8e48-5e11b10547d0.png"
   },
@@ -1129,7 +1209,8 @@
     "Limit per Deck": "3",
     "Text": "All of your physical attacks do +2 power stages of damage for the remainder of Combat.",
     "Set": "Cell Saga",
-    "index": "1I",
+    "GT": "No",
+	"index": "1I",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e87e337f-9869-4b35-ad75-3a4159ffdf97.png"
   },
@@ -1143,7 +1224,8 @@
     "Limit per Deck": "4",
     "Text": "Cell only. If Android 17 or Android 18 is in play and they are not a Main Personality, remove one of them from the game. Raise Cell to his highest power stage.",
     "Set": "Cell Saga",
-    "index": "1J",
+    "GT": "No",
+	"index": "1J",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "44fe0a99-f203-4fbb-8c51-834a8832a39a.png"
   },
@@ -1157,7 +1239,8 @@
     "Limit per Deck": "3",
     "Text": "Search your discard pile for an Ally and place it in play at 2 power stages above 0.",
     "Set": "Cell Saga",
-    "index": "1K",
+    "GT": "No",
+	"index": "1K",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b6e0f246-2916-4e70-aecc-4c2d4500e429.png"
   },
@@ -1172,7 +1255,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "1L",
+    "GT": "No",
+	"index": "1L",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "97cdbd9e-424a-4f55-8bc8-a795cbb366e0.png"
   },
@@ -1187,7 +1271,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All energy attacks performed by Yamcha do +2 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "1M",
+    "GT": "No",
+	"index": "1M",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f4b8062a-9788-4351-a99d-6bcde5f20e64.png"
   },
@@ -1202,7 +1287,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. Costs 1 power stage to perform.",
     "Set": "Cell Saga",
-    "index": "1N",
+    "GT": "No",
+	"index": "1N",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d7155160-0808-47da-909f-8c2c9b07ad7e.png"
   },
@@ -1217,7 +1303,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack. If successful, raise or lower your opponent's anger 3 levels.",
     "Set": "Cell Saga",
-    "index": "1O",
+    "GT": "No",
+	"index": "1O",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "fbc552c1-31b3-4ee7-a26e-ffaeff7e26d1.png"
   },
@@ -1232,7 +1319,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack. If successful, lower your opponent's anger to 0.",
     "Set": "Cell Saga",
-    "index": "1P",
+    "GT": "No",
+	"index": "1P",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2bc405cd-a296-445d-886e-931e18ad28e9.png"
   },
@@ -1247,7 +1335,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. Costs 0 power stages to perform. If you declared a Blue Tokui-Waza, lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "1Q",
+    "GT": "No",
+	"index": "1Q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8f138393-06c2-4db3-8d9a-3428cad8b37a.png"
   },
@@ -1262,7 +1351,8 @@
     "Limit per Deck": "1",
     "Text": "Stops an energy attack. If you declared an Orange Tokui-Waza, gain 3 power stages.",
     "Set": "Cell Saga",
-    "index": "1R",
+    "GT": "No",
+	"index": "1R",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "cce08ce4-3071-4e37-8915-d4e82caff54c.png"
   },
@@ -1276,7 +1366,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 2 life cards of damage. Stays in play to be used 2 more times this Combat. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1S",
+    "GT": "No",
+	"index": "1S",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2718472c-58e6-488d-bf24-892b20a74918.png"
   },
@@ -1290,7 +1381,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. If you declared Tokui-Waza, stop your opponent's next physical attack in his next \"Attacker Attacks!\" phase.",
     "Set": "Cell Saga",
-    "index": "1T",
+    "GT": "No",
+	"index": "1T",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "04677fbe-62bf-49fd-9c09-db9da2d4a4a7.png"
   },
@@ -1304,7 +1396,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack. If successful, your opponent may not play Physical Combat cards for the remainder of Combat.",
     "Set": "Cell Saga",
-    "index": "1U",
+    "GT": "No",
+	"index": "1U",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "55357a31-f324-4e53-945a-0fb9e2849bfb.png"
   },
@@ -1318,7 +1411,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 life cards of damage. If successful, draw the top card from your discard pile. Lower your opponent's anger 2 levels. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1V",
+    "GT": "No",
+	"index": "1V",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8380a10d-5e53-4744-8c4f-0f2dc9e6b944.png"
   },
@@ -1333,7 +1427,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Defense Shield: Stops the first unstopped physical attack performed against you. When entering combat, if you declared an Orange Tokui-Waza gain 5 power stages.",
     "Set": "Cell Saga",
-    "index": "1W",
+    "GT": "No",
+	"index": "1W",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c781f5b6-3833-4d29-8fe7-6c85ad481124.png"
   },
@@ -1347,7 +1442,8 @@
     "Limit per Deck": "3",
     "Text": "Namekian Heritage only. Stops an energy attack. Shuffle the top and bottom cards from your discard pile into your Life Deck.",
     "Set": "Cell Saga",
-    "index": "1X",
+    "GT": "No",
+	"index": "1X",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2310e071-468d-4a3a-9904-40d5fe53136b.png"
   },
@@ -1362,7 +1458,8 @@
     "Limit per Deck": "1",
     "Text": "At the end of Combat, you may search your Life Deck for a Non-Combat card and place it in play. If you declared a Blue Tokui-Waza, lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "1Y",
+    "GT": "No",
+	"index": "1Y",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "130547de-484d-4756-935c-2ae31db151ce.png"
   },
@@ -1377,7 +1474,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. Costs 0 power stages to perform. Draw a card. If you declared an Orange Tokui-Waza, draw another card.",
     "Set": "Cell Saga",
-    "index": "1Z",
+    "GT": "No",
+	"index": "1Z",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5e3e9c61-2568-415f-a9a9-eef768ef97a3.png"
   },
@@ -1392,7 +1490,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 3 life cards of damage. If you declared a Blue Tokui-Waza, this attack does +1 power stage of damage for each 1 of your opponent's anger levels below 0.",
     "Set": "Cell Saga",
-    "index": "1a",
+    "GT": "No",
+	"index": "1a",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "6fd77fce-95a7-4601-81ce-18c14d6147b7.png"
   },
@@ -1406,7 +1505,8 @@
     "Limit per Deck": "3",
     "Text": "Once per turn, in place of an attack look at the top 3 cards of your Life Deck, put 1 of them in your hand and remove the other 2 from the game.",
     "Set": "Cell Saga",
-    "index": "1b",
+    "GT": "No",
+	"index": "1b",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "cdd0b3cb-ef44-41d0-9ca1-f67f9fec501c.png"
   },
@@ -1420,7 +1520,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 6 life cards of damage. Raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "1c",
+    "GT": "No",
+	"index": "1c",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d66f706a-6e6e-405e-b5dc-c37d5a6ed1ac.png"
   },
@@ -1434,7 +1535,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 7 life cards of damage. Discard a card from your hand. If successful, remove all Non-Combat cards, Battlegrounds, and Allies from the game. Your opponent may draw up to 3 cards.",
     "Set": "Cell Saga",
-    "index": "1d",
+    "GT": "No",
+	"index": "1d",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c9c052ad-049d-4f8c-8227-8c7cb879594f.png"
   },
@@ -1449,7 +1551,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, remove an opponent's Drill card in play from the game.",
     "Set": "Cell Saga",
-    "index": "1e",
+    "GT": "No",
+	"index": "1e",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a9681068-e37a-4d56-9a98-724930237614.png"
   },
@@ -1463,7 +1566,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +5 power stages of damage. If successful, lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "1f",
+    "GT": "No",
+	"index": "1f",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f7faefef-552f-48e1-b89f-e6a1ece29dce.png"
   },
@@ -1477,7 +1581,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. If successful, also raise your Main Personality to its highest power stage. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1g",
+    "GT": "No",
+	"index": "1g",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5e957f3e-8187-4d93-b4af-c62b5565c093.png"
   },
@@ -1491,7 +1596,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack or remove all of the Combat cards in your opponent's discard pile from the game.",
     "Set": "Cell Saga",
-    "index": "1h",
+    "GT": "No",
+	"index": "1h",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3aaef0aa-bb05-4d54-9237-ac87aeeb09c5.png"
   },
@@ -1505,7 +1611,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Place this card are the bottom of your Life Deck after use.",
     "Set": "Cell Saga",
-    "index": "1i",
+    "GT": "No",
+	"index": "1i",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e7299a3d-55cc-436b-a25b-0e3d350bef71.png"
   },
@@ -1519,7 +1626,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 10 life cards of damage. Costs 4 power stages to perform. If successful, remove the top 3 cards of your Life Deck from the game. If this attack is stopped, discard your hand. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1j",
+    "GT": "No",
+	"index": "1j",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a75a14e2-ccbd-4c93-81ea-c7f8849cba54.png"
   },
@@ -1534,7 +1642,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. At the end of Combat, search your Life Deck for an Ally and place it in play at 6 power stages above 0.",
     "Set": "Cell Saga",
-    "index": "1k",
+    "GT": "No",
+	"index": "1k",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "35b34260-b416-4d43-96aa-cc61abe207ce.png"
   },
@@ -1548,7 +1657,8 @@
     "Limit per Deck": "4",
     "Text": "Krillin only. Choose up to 2 Allies from your Life Deck and place them in play at their highest power stage. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1l",
+    "GT": "No",
+	"index": "1l",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2cf816ae-8b89-4548-b462-46ca2eaf73ab.png"
   },
@@ -1562,7 +1672,8 @@
     "Limit per Deck": "3",
     "Text": "Namekian Heritage only. Shuffle the top or bottom 3 cards from your discard pile into your Life Deck.",
     "Set": "Cell Saga",
-    "index": "1m",
+    "GT": "No",
+	"index": "1m",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "526e2f26-e61d-4920-902a-fd331f23a82c.png"
   },
@@ -1576,7 +1687,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 life cards of damage. If Piccolo and Nail are in play, this attack does 8 life cards of damage instead. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1n",
+    "GT": "No",
+	"index": "1n",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b1991246-8346-4c6b-b32d-1bc0597c2066.png"
   },
@@ -1590,7 +1702,8 @@
     "Limit per Deck": "3",
     "Text": "Allies cannot attack, block, or use their powers for the remainder of Combat. Damage may not be redirected to Allies for the remainder of Combat.",
     "Set": "Cell Saga",
-    "index": "1o",
+    "GT": "No",
+	"index": "1o",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "460892e5-6643-460b-a1ab-1a9bbf43a996.png"
   },
@@ -1605,7 +1718,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, remove all of your opponent's Non-Combat cards in play from the game.",
     "Set": "Cell Saga",
-    "index": "1p",
+    "GT": "No",
+	"index": "1p",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e40d0dfe-e08d-4a8a-99ac-98a9d0a55456.png"
   },
@@ -1619,7 +1733,8 @@
     "Limit per Deck": "3",
     "Text": "Raise any personality in play to its highest power stage. The next energy attack that personality performs this Combat costs 0 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "1q",
+    "GT": "No",
+	"index": "1q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "43fdac4f-6518-4f30-b8ac-4eebf6c2f9ed.png"
   },
@@ -1633,7 +1748,8 @@
     "Limit per Deck": "3",
     "Text": "Krillin, Piccolo, and Trunks may not perform physical or energy attacks, stop attacks performed against them, or use their powers for the remainder of Combat. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "1r",
+    "GT": "No",
+	"index": "1r",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2697494b-82b2-420d-be69-d59129c4ebf8.png"
   },
@@ -1647,7 +1763,8 @@
     "Limit per Deck": "3",
     "Text": "All attacks performed by your Allies do +2 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "1s",
+    "GT": "No",
+	"index": "1s",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1eb6e5cb-2847-467b-b28f-7a6f65650d85.png"
   },
@@ -1661,7 +1778,8 @@
     "Limit per Deck": "1",
     "Text": "Use at the end of a turn. If your opponent's Main Personality is at level 4, lower your opponent's Main Personality 1 personality level. Limit 1 per deck.",
     "Set": "Cell Saga",
-    "index": "1t",
+    "GT": "No",
+	"index": "1t",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d2c68a2e-52f2-41b7-8d5a-279eb2383497.png"
   },
@@ -1675,7 +1793,8 @@
     "Limit per Deck": "3",
     "Text": "When entering Combat as the defender, look at the top 5 cards from your Life Deck and put them back on top in any order.",
     "Set": "Cell Saga",
-    "index": "1u",
+    "GT": "No",
+	"index": "1u",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ac93866c-b240-40a3-8ba4-210fe5e4a831.png"
   },
@@ -1689,7 +1808,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack. If successful, draw a card.",
     "Set": "Cell Saga",
-    "index": "1v",
+    "GT": "No",
+	"index": "1v",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "6639c3c3-3faf-469c-a3df-586b0e9b17b1.png"
   },
@@ -1703,7 +1823,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. Set all of your opponent's personalities to 4 power stages above 0.",
     "Set": "Cell Saga",
-    "index": "1w",
+    "GT": "No",
+	"index": "1w",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "eb2dbe3e-c952-4c93-8167-67a425561c6b.png"
   },
@@ -1717,7 +1838,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to its highest power stage. Choose 3 cards from your discard pile and place them on top of your Life Deck.",
     "Set": "Cell Saga",
-    "index": "1x",
+    "GT": "No",
+	"index": "1x",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "89e05969-87d5-462e-9093-ba69ed005686.png"
   },
@@ -1731,7 +1853,8 @@
     "Limit per Deck": "4",
     "Text": "Cell only. Raise your Main Personality to its highest power stage. Lower all of your opponent's Allies to 0 power stages.",
     "Set": "Cell Saga",
-    "index": "1y",
+    "GT": "No",
+	"index": "1y",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "992d18d3-c723-4aa6-bec0-47de208ba9d8.png"
   },
@@ -1745,7 +1868,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. You may choose to have one of your Allies lose 3 power stages to do an additional +5 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "1z",
+    "GT": "No",
+	"index": "1z",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0aaef3de-047b-457d-9d4d-f58f8a50cbc2.png"
   },
@@ -1759,7 +1883,8 @@
     "Limit per Deck": "3",
     "Text": "Remove one Battleground in play from the game. You may search your Life Deck for any Battleground and place it into play to replace it. There must be a Battleground in play to use this card.",
     "Set": "Cell Saga",
-    "index": "20",
+    "GT": "No",
+	"index": "20",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a148db4c-9b53-4996-bbe0-3d779c9eb283.png"
   },
@@ -1773,7 +1898,8 @@
     "Limit per Deck": "1",
     "Text": "Once per Combat, you may discard a card from your hand to stop a physical or energy attack. If that card is a Blue Style card, lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "21",
+    "GT": "No",
+	"index": "21",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "39c4940b-6567-4ac2-8fad-07f360910058.png"
   },
@@ -1788,7 +1914,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Your opponents may not perform energy attacks.",
     "Set": "Cell Saga",
-    "index": "22",
+    "GT": "No",
+	"index": "22",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "084338f1-9f86-417b-bc00-8c5d327941c8.png"
   },
@@ -1802,7 +1929,8 @@
     "Limit per Deck": "3",
     "Text": "Set all personalities with the word \"Android\" in their card title to 0 power stages. They may not gain power stages until the beginning of your next turn.",
     "Set": "Cell Saga",
-    "index": "23",
+    "GT": "No",
+	"index": "23",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "76a2eec5-3955-4d6a-ad90-0fe61258f34e.png"
   },
@@ -1816,7 +1944,8 @@
     "Limit per Deck": "1",
     "Text": "Once per Combat, in place of an attack, you may discard a card from your hand. If that card is a Black Style card, discard a card at random from your opponent's hand. If your discard is not a Black Style card, your opponent chooses and discards a card.",
     "Set": "Cell Saga",
-    "index": "24",
+    "GT": "No",
+	"index": "24",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1dca96a4-b7d8-41cb-a67a-88fd31ddf5fd.png"
   },
@@ -1830,7 +1959,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, discard a life card. If that card is a Saiyan Style card, draw 2 cards. If that card is not a Saiyan Style card, draw 1 card.",
     "Set": "Cell Saga",
-    "index": "25",
+    "GT": "No",
+	"index": "25",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "fdd0ed6f-1b8e-4727-b8ff-4e66b7b151ee.png"
   },
@@ -1844,7 +1974,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, you may remove the top card from your discard pile from the game to have all your physical attacks do +1 power stage of damage for the remainder of Combat. If that card is a Red Style card, all of your physical attacks do +3 instead.",
     "Set": "Cell Saga",
-    "index": "26",
+    "GT": "No",
+	"index": "26",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c7e01a8f-3950-4940-b7e5-adec296f9cc8.png"
   },
@@ -1859,7 +1990,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack. Place the bottom 3 cards of your discard pile on the bottom of your Life Deck.",
     "Set": "Cell Saga",
-    "index": "27",
+    "GT": "No",
+	"index": "27",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "98942bae-0115-486f-bf71-1d42b69ab6fd.png"
   },
@@ -1874,7 +2006,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +6 power stages of damage. Lower your opponent's anger 3 levels. If \"The Car\" is in play, this attack also does 5 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "28",
+    "GT": "No",
+	"index": "28",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "dc7e7491-d25d-4032-b850-7a04be44948f.png"
   },
@@ -1889,7 +2022,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 life cards of damage. This power may be used twice per Combat.",
     "Set": "Cell Saga",
-    "index": "29",
+    "GT": "No",
+	"index": "29",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "509b8d39-a004-495d-b338-bac225b6fbff.png"
   },
@@ -1904,7 +2038,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 power stages and 3 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "2A",
+    "GT": "No",
+	"index": "2A",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c6136a38-c732-473c-ba26-bdea68f3972a.png"
   },
@@ -1919,7 +2054,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 12 life cards of damage. Costs 0 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "2B",
+    "GT": "No",
+	"index": "2B",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3dde015d-9ca9-47da-9727-ee380c663e95.png"
   },
@@ -1934,7 +2070,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 9 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "2C",
+    "GT": "No",
+	"index": "2C",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d4e02884-c5e4-47e0-b555-b3995e6f0ff4.png"
   },
@@ -1949,7 +2086,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 4 life cards and 4 power stages of damage. Costs 0 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "2D",
+    "GT": "No",
+	"index": "2D",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "96f24596-9824-4412-8261-22fa75d74757.png"
   },
@@ -1964,7 +2102,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If successful, power Krillin up to full. If you declared a Blue Tokui-Waza, lower your opponent's anger to 0.",
     "Set": "Cell Saga",
-    "index": "2E",
+    "GT": "No",
+	"index": "2E",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "eaa7f863-7fb6-4512-9fb6-f6efaf66cb83.png"
   },
@@ -1978,7 +2117,8 @@
     "Limit per Deck": "1",
     "Text": "All of your energy attacks do +1 life card of damage. If you perform a successful energy attack with an Orange Style card, your opponent can't play a Physical Combat card during his next \"Attacker Attacks!\" phase.",
     "Set": "Cell Saga",
-    "index": "2F",
+    "GT": "No",
+	"index": "2F",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ebfb59a5-13a3-41a7-8dc0-76f89e922565.png"
   },
@@ -1992,7 +2132,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, shuffle the top card from your discard pile into your Life Deck. If that card is a Namekian Style card, draw a card.",
     "Set": "Cell Saga",
-    "index": "2G",
+    "GT": "No",
+	"index": "2G",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ebd62966-88cd-4b78-b937-22693393ddd9.png"
   },
@@ -2006,7 +2147,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. If successful, and you declared a Tokui-Waza, remove your opponent's discard pile from the game.",
     "Set": "Cell Saga",
-    "index": "2H",
+    "GT": "No",
+	"index": "2H",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "aee5a870-e07b-41af-97b7-00f9dac0231f.png"
   },
@@ -2020,7 +2162,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 1 life card of damage. If successful, and the top card of your opponent's discard pile is not a physical attack, your opponent discards the top 5 cards of his Life Deck.",
     "Set": "Cell Saga",
-    "index": "2I",
+    "GT": "No",
+	"index": "2I",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "00b1098e-d694-42da-bb9d-3bb2181aa770.png"
   },
@@ -2034,7 +2177,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. Your opponent cannot take life cards or power stages of damage from this attack. You may use this Drill twice per Combat.",
     "Set": "Cell Saga",
-    "index": "2J",
+    "GT": "No",
+	"index": "2J",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8df63f54-7776-4803-8983-d1410cb95812.png"
   },
@@ -2048,7 +2192,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 power stages of damage. Costs 2 power stages to perform. If successful, you opponent also discards X life cards. X = 5 minus his anger level.",
     "Set": "Cell Saga",
-    "index": "2K",
+    "GT": "No",
+	"index": "2K",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "63e24f01-95b3-4ba8-bb26-1c9caddf9452.png"
   },
@@ -2062,7 +2207,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. If successful, and you declared a Tokui-Waza, remove up to 2 of your opponent's Non-Combat cards from the game. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "2L",
+    "GT": "No",
+	"index": "2L",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3b6e9cd2-35a7-441f-9d94-7a63153def16.png"
   },
@@ -2076,7 +2222,8 @@
     "Limit per Deck": "1",
     "Text": "All successful physical attacks performed against you do a maximum of 3 power stages of damage. Limit 1 per deck.",
     "Set": "Cell Saga",
-    "index": "2M",
+    "GT": "No",
+	"index": "2M",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7aca6f48-80fc-4ef1-a6d8-2f2d43ae26da.png"
   },
@@ -2090,7 +2237,8 @@
     "Limit per Deck": "3",
     "Text": "Your Main Personality loses 4 power stages. All attacks you perform for the remainder of Combat do +3 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "2N",
+    "GT": "No",
+	"index": "2N",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "80d2f495-6f03-4529-8293-22e735f301e8.png"
   },
@@ -2104,7 +2252,8 @@
     "Limit per Deck": "3",
     "Text": "Raise your Main Personality to its highest power stage. Draw a card and show it to your opponent. If that card is a Namekian Style card, choose 2 cards from your discard pile and place them on the bottom of your Life Deck. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "2O",
+    "GT": "No",
+	"index": "2O",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "eb13360d-f9ac-41cf-9e85-e6c7a2b4c4d8.png"
   },
@@ -2118,7 +2267,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +1 power stage of damage for every Ally you have in play.",
     "Set": "Cell Saga",
-    "index": "2P",
+    "GT": "No",
+	"index": "2P",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ac04bcd9-bad8-4676-ab92-7511d1a6db7a.png"
   },
@@ -2132,7 +2282,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If you declared a Tokui-Waza, for every life card of damage this attack deals, choose a card from your discard pile and place it on the bottom of your Life Deck. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "2Q",
+    "GT": "No",
+	"index": "2Q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "86564054-c5dc-4a76-873e-30b74a7073ed.png"
   },
@@ -2146,7 +2297,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing 7 power stages of damage. Discard 2 life cards from the top of your Life Deck.",
     "Set": "Cell Saga",
-    "index": "2R",
+    "GT": "No",
+	"index": "2R",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "326c3f7b-a128-48b9-9093-a478e1c18805.png"
   },
@@ -2160,7 +2312,8 @@
     "Limit per Deck": "1",
     "Text": "Draw the bottom card from your discard pile. If that card is a Namekian Style card, you may search your Life Deck for an Energy Combat card and place it in your hand. Remove from the game after use. Limit 1 per deck.",
     "Set": "Cell Saga",
-    "index": "2S",
+    "GT": "No",
+	"index": "2S",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e781dbb3-66b8-425e-907c-25881d71bade.png"
   },
@@ -2175,7 +2328,8 @@
     "Limit per Deck": "1",
     "Text": "Defense Shield: When defending in Combat, stop the first unstopped attack performed against you. When entering Combat, draw a card.",
     "Set": "Cell Saga",
-    "index": "2T",
+    "GT": "No",
+	"index": "2T",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9afd6f2b-8572-454a-9285-438a73b56d2a.png"
   },
@@ -2189,7 +2343,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. If successful, every Ally your opponent has in play loses 4 power stages.",
     "Set": "Cell Saga",
-    "index": "2U",
+    "GT": "No",
+	"index": "2U",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "bd1e293f-5df2-43ed-8df4-40ff43d27f0e.png"
   },
@@ -2203,7 +2358,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 power stages of damage. Lower your opponent's anger to 0. Your opponent cannot gain any anger until the beginning of his next turn.",
     "Set": "Cell Saga",
-    "index": "2V",
+    "GT": "No",
+	"index": "2V",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b902ea2c-da63-4556-a756-db415c4d0780.png"
   },
@@ -2217,7 +2373,8 @@
     "Limit per Deck": "3",
     "Text": "Search your Life Deck for up to 7 Allies and put them into play at 3 power stages above 0. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "2W",
+    "GT": "No",
+	"index": "2W",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ad6ad416-d883-4bf8-bb57-845565c8d6d3.png"
   },
@@ -2231,7 +2388,8 @@
     "Limit per Deck": "2",
     "Text": "Remove all Allies in play from the game. Limit 2 per deck. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "2X",
+    "GT": "No",
+	"index": "2X",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f8cb926c-d94d-4a41-b687-b1fd95aeb56a.png"
   },
@@ -2246,7 +2404,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +9 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "2Y",
+    "GT": "No",
+	"index": "2Y",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "04c6dcd7-ea22-42a8-84f1-aa0bcd3d80e3.png"
   },
@@ -2261,7 +2420,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages or damage and 5 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "2Z",
+    "GT": "No",
+	"index": "2Z",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7e967b38-4f71-4cc5-8cb5-60173f16fc65.png"
   },
@@ -2276,7 +2436,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, draw a card. If that card is a Goku named card, and if Chi-Chi and Gohan are in play, draw another card.",
     "Set": "Cell Saga",
-    "index": "2a",
+    "GT": "No",
+	"index": "2a",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9a97084c-ecde-41c6-b30b-7ca1024410de.png"
   },
@@ -2291,7 +2452,8 @@
     "Limit per Deck": "1",
     "Text": "Lower your opponent's anger 1 level. Draw the bottom card from your discard pile.",
     "Set": "Cell Saga",
-    "index": "2b",
+    "GT": "No",
+	"index": "2b",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f20b9164-75e0-46c3-9901-61b8128b8a7b.png"
   },
@@ -2306,7 +2468,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage and 3 life cards of damage. Lower your opponent's anger 1 level.",
     "Set": "Cell Saga",
-    "index": "2c",
+    "GT": "No",
+	"index": "2c",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "03b66f91-2cbe-4796-b12e-7002a9c47988.png"
   },
@@ -2321,7 +2484,8 @@
     "Limit per Deck": "1",
     "Text": "Power: Draw a Card, Use this ability only if you entered combat as the defender.",
     "Set": "Cell Saga",
-    "index": "2d",
+    "GT": "No",
+	"index": "2d",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "4fb357fc-1661-442f-bc7d-6820cb0d4a4c.png"
   },
@@ -2336,7 +2500,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, search your Life Deck or a Physical Combat, or Energy Combat card, show it to your opponent, and place it in your hand.",
     "Set": "Cell Saga",
-    "index": "2e",
+    "GT": "No",
+	"index": "2e",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d617e3ae-f1b0-469d-bd04-8b8b461d1384.png"
   },
@@ -2351,7 +2516,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +7 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "2f",
+    "GT": "No",
+	"index": "2f",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "aac9673d-b263-4f76-808b-f5bb46d964d1.png"
   },
@@ -2366,7 +2532,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. Costs 1 power stage to perform.",
     "Set": "Cell Saga",
-    "index": "2g",
+    "GT": "No",
+	"index": "2g",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3a61ca1f-e604-4180-a75a-aa5e0f18df85.png"
   },
@@ -2381,7 +2548,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. If successful, lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "2h",
+    "GT": "No",
+	"index": "2h",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7618c683-71ac-4c39-8db9-7abff737285d.png"
   },
@@ -2396,7 +2564,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +1 power stage of damage for every Vegeta named card in your discard pile.",
     "Set": "Cell Saga",
-    "index": "2i",
+    "GT": "No",
+	"index": "2i",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "91f7fd16-e7c5-465d-846e-ca86d79aa9df.png"
   },
@@ -2411,7 +2580,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack. Choose a card from your discard pile and shuffle it into your Life Deck.",
     "Set": "Cell Saga",
-    "index": "2j",
+    "GT": "No",
+	"index": "2j",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1de23bdc-95a6-41c2-b36a-4e383a963975.png"
   },
@@ -2426,7 +2596,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, draw the bottom card from your discard pile. This must be the first attack you perform during Combat.",
     "Set": "Cell Saga",
-    "index": "2k",
+    "GT": "No",
+	"index": "2k",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "88f03d7f-dd29-4b55-801c-ead36375b92d.png"
   },
@@ -2441,7 +2612,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +6 power stages of damage. If successful, draw the bottom card of your discard pile.",
     "Set": "Cell Saga",
-    "index": "2l",
+    "GT": "No",
+	"index": "2l",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "d727e463-cbff-4741-82a0-42caf8eba6f9.png"
   },
@@ -2456,7 +2628,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Stops the first energy attack performed against you during Combat.",
     "Set": "Cell Saga",
-    "index": "2m",
+    "GT": "No",
+	"index": "2m",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b07756c4-b75a-446c-b264-89474d5e7d45.png"
   },
@@ -2471,7 +2644,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +2 power stages of damage. You may use this power twice per Combat.",
     "Set": "Cell Saga",
-    "index": "2n",
+    "GT": "No",
+	"index": "2n",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "e56e5338-81bc-4c62-b302-5d32c04e03bc.png"
   },
@@ -2486,7 +2660,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. If successful, your opponent may not perform energy attacks for the remainder of Combat.",
     "Set": "Cell Saga",
-    "index": "2o",
+    "GT": "No",
+	"index": "2o",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c0c907f5-8aac-4f6b-9da1-442ea15e7bb2.png"
   },
@@ -2501,7 +2676,8 @@
     "Limit per Deck": "1",
     "Text": "When you enter Combat as the attacker, your opponent draws 1 less card.",
     "Set": "Cell Saga",
-    "index": "2p",
+    "GT": "No",
+	"index": "2p",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "1f7e0b00-95e0-4ccf-8656-b621eedacb21.png"
   },
@@ -2516,7 +2692,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Defense Shield: Stops the first unstopped energy attack. Gain 3 power stages after every successful attack you perform.",
     "Set": "Cell Saga",
-    "index": "2q",
+    "GT": "No",
+	"index": "2q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5e65025e-506b-45b9-a067-93d9322514a1.png"
   },
@@ -2531,7 +2708,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All successful physical attacks performed against you do a maximum of 3 power stages of damage. All successful energy attacks performed against you do a maximum of 3 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "2r",
+    "GT": "No",
+	"index": "2r",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "be188d6e-53b3-4d16-abb4-4b672163321e.png"
   },
@@ -2546,7 +2724,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. Search your Life Deck for a copy of \"The Car\" and place it in play.",
     "Set": "Cell Saga",
-    "index": "2s",
+    "GT": "No",
+	"index": "2s",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "08741c3b-cb9d-45ce-a39c-ca4433ad5ecc.png"
   },
@@ -2561,7 +2740,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. If \"The Car\" is in play, this attack does +6 power stages of damage instead.",
     "Set": "Cell Saga",
-    "index": "2t",
+    "GT": "No",
+	"index": "2t",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9b8f0981-8040-49b8-85e0-1d282594f796.png"
   },
@@ -2576,7 +2756,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 6 life cards of damage. If \"The Car\" is in play, this attack also does 3 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "2u",
+    "GT": "No",
+	"index": "2u",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8f108803-7704-4ee7-bc17-970c12ce1f7e.png"
   },
@@ -2591,7 +2772,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat as the attacker, look at the top 6 cards from your Life Deck and place them back on top in any order, then draw a card.",
     "Set": "Cell Saga",
-    "index": "2v",
+    "GT": "No",
+	"index": "2v",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0e0825aa-a5e5-4d01-a314-9ea972560124.png"
   },
@@ -2606,7 +2788,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: No modifiers are added to physical attacks performed against Android 18.",
     "Set": "Cell Saga",
-    "index": "2w",
+    "GT": "No",
+	"index": "2w",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3be4d666-3ed5-4541-a206-e60e6aa0c15e.png"
   },
@@ -2621,7 +2804,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 7 life cards of damage. If \"The Car\" is in play, this attack also does 3 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "2x",
+    "GT": "No",
+	"index": "2x",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0cf49b10-958d-4484-8de9-bf3aea09f33f.png"
   },
@@ -2636,7 +2820,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing +1 life card of damage for every Android personality card in play.",
     "Set": "Cell Saga",
-    "index": "2y",
+    "GT": "No",
+	"index": "2y",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "44a018d5-e109-452c-8d74-3ccdf123979e.png"
   },
@@ -2651,7 +2836,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your attacks do +1 life card of damage for every personality in play with the word \"Android\" in the card title.",
     "Set": "Cell Saga",
-    "index": "2z",
+    "GT": "No",
+	"index": "2z",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "7d7c3076-c0ea-4d7e-aa98-353a53c5c49d.png"
   },
@@ -2666,7 +2852,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 life cards of damage for every personality in play with the word \"Android\" in the title. This power may be used twice per Combat.",
     "Set": "Cell Saga",
-    "index": "30",
+    "GT": "No",
+	"index": "30",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "43def1bd-01f1-4403-b125-2dcc02ce5e7c.png"
   },
@@ -2681,7 +2868,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "31",
+    "GT": "No",
+	"index": "31",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "8fd6fe3f-ae43-4d64-9943-4d1cfbc34d5f.png"
   },
@@ -2696,7 +2884,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, search your Life Deck or a Physical Combat, or Energy Combat card, show it to your opponent, and place it in your hand.",
     "Set": "Cell Saga",
-    "index": "32",
+    "GT": "No",
+	"index": "32",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "faf996b1-354b-4264-9f46-ec64bc496830.png"
   },
@@ -2711,7 +2900,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 7 life cards of damage. If Android 17 or Android 18 is in play this attack also does 3 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "33",
+    "GT": "No",
+	"index": "33",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "0df24310-3ffd-44f2-ab71-c43fc886c9e2.png"
   },
@@ -2726,7 +2916,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, draw a card and show it to your opponent. If it is a Physical or Energy Combat card, your opponent discards 3 cards from the top of his Life Deck.",
     "Set": "Cell Saga",
-    "index": "34",
+    "GT": "No",
+	"index": "34",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9fd7194d-325a-472c-9bff-646f7dc1526e.png"
   },
@@ -2741,7 +2932,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. You may remove a Non-Combat card in play from the game.",
     "Set": "Cell Saga",
-    "index": "35",
+    "GT": "No",
+	"index": "35",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "95242d12-ea56-4414-a395-5f11df8c1502.png"
   },
@@ -2756,7 +2948,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, look at your opponent's hand, then choose and discard 1 Non-Dragon Ball card.",
     "Set": "Cell Saga",
-    "index": "36",
+    "GT": "No",
+	"index": "36",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "ace4cec2-303e-4f4f-a72e-1a0a488c4653.png"
   },
@@ -2771,7 +2964,8 @@
     "Limit per Deck": "1",
     "Text": "Place the top card from your discard pile at the bottom of your Life Deck. Draw a card.",
     "Set": "Cell Saga",
-    "index": "37",
+    "GT": "No",
+	"index": "37",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "640d3362-8639-4f07-9cd1-19f4e6cad607.png"
   },
@@ -2786,7 +2980,8 @@
     "Limit per Deck": "1",
     "Text": "Stops an energy attack. This power may be used twice per Combat.",
     "Set": "Cell Saga",
-    "index": "38",
+    "GT": "No",
+	"index": "38",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "29776f71-768f-4bff-8158-f65b5a113611.png"
   },
@@ -2801,7 +2996,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat as the attacker, your opponent loses 3 power stages.",
     "Set": "Cell Saga",
-    "index": "39",
+    "GT": "No",
+	"index": "39",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "bdf9ea0a-2d08-4e93-8ebf-2d5af1f4713b.png"
   },
@@ -2816,7 +3012,8 @@
     "Limit per Deck": "1",
     "Text": "Draw a card. If \"The Car\" is in play, draw another card.",
     "Set": "Cell Saga",
-    "index": "3A",
+    "GT": "No",
+	"index": "3A",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b1ef550c-1185-458b-ad64-b0e97efdcd58.png"
   },
@@ -2831,7 +3028,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 6 life cards of damage. If \"The Car\" is in play this attack also does +4 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "3B",
+    "GT": "No",
+	"index": "3B",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "eed3f813-df23-4c7c-a639-7fdbae637067.png"
   },
@@ -2846,7 +3044,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 8 life cards of damage. Costs 0 power stages to perform.",
     "Set": "Cell Saga",
-    "index": "3C",
+    "GT": "No",
+	"index": "3C",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "3b667c64-76bf-47e3-baf9-8cf6f70b49a8.png"
   },
@@ -2861,7 +3060,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. If successful, raise your anger 1 level.",
     "Set": "Cell Saga",
-    "index": "3D",
+    "GT": "No",
+	"index": "3D",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "c090a33a-ead8-455b-8c67-ddb494401d37.png"
   },
@@ -2875,7 +3075,8 @@
     "Limit per Deck": "4",
     "Text": "Use when entering Combat, all of your opponent's personalities lose 2 power stages. Remove from the game after use.",
     "Set": "Cell Saga",
-    "index": "3E",
+    "GT": "No",
+	"index": "3E",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "2a9e436e-506d-4bb9-85db-63d66611683d.png"
   },
@@ -2889,7 +3090,8 @@
     "Limit per Deck": "4",
     "Text": "All attacks cost +1 power stage to perform. All successful attacks do +2 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "3F",
+    "GT": "No",
+	"index": "3F",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a28c1dff-944e-452b-84cc-b5576b014dd3.png"
   },
@@ -2903,7 +3105,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack Doing 5 life cards of damage. If your opponent has 10 or less life cards in his Life Deck, this attack does 10 life cards of damage instead.",
     "Set": "Cell Saga",
-    "index": "3G",
+    "GT": "No",
+	"index": "3G",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "aa48a8ca-fa8a-439a-a617-226130ceb64c.png"
   },
@@ -2917,7 +3120,8 @@
     "Limit per Deck": "3",
     "Text": "Villains only. If Cell is anywhere in play, choose 3 Allies from your Life Deck and put them into play at 5 power stages above 0.",
     "Set": "Cell Saga",
-    "index": "3H",
+    "GT": "No",
+	"index": "3H",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "28e47360-d943-4b4b-8937-491efbfe3ca9.png"
   },
@@ -2931,7 +3135,8 @@
     "Limit per Deck": "3",
     "Text": "All attacks performed by Allies do +2 power stages of damage.",
     "Set": "Cell Saga",
-    "index": "3I",
+    "GT": "No",
+	"index": "3I",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "bd94c72f-2aa9-48c4-af6f-c49f2bf2e07a.png"
   },
@@ -2945,7 +3150,8 @@
     "Limit per Deck": "4",
     "Text": "Cell Only. For the remainder of Combat, all your attacks performed by Cell do +3 life cards of damage.",
     "Set": "Cell Saga",
-    "index": "3J",
+    "GT": "No",
+	"index": "3J",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "eb979ac0-a8fb-4b98-ab24-28964f197d61.png"
   },
@@ -2959,7 +3165,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 12 life cards of damage. If successful and you don't defeat your opponent, you lose the game. Remove from the game after use. Limit 1 per deck, unless your Main Personality is Cell.",
     "Set": "Cell Saga",
-    "index": "3K",
+    "GT": "No",
+	"index": "3K",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "9d63f20b-2098-4f37-bd36-438677dc732e.png"
   },
@@ -2973,7 +3180,8 @@
     "Limit per Deck": "4",
     "Text": "Whenever your opponent places a Battleground in play, he discards the top 3 cards from his Life Deck.",
     "Set": "Cell Saga",
-    "index": "3L",
+    "GT": "No",
+	"index": "3L",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "67311512-481f-47af-b66a-0f000cbf5c43.png"
   },
@@ -2987,7 +3195,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. If your opponent has more power stages than you, raise your Main Personality to his highest power stage and shuffle the bottom card from your discard pile into your Life Deck. Lower your opponent's anger 2 levels.",
     "Set": "Cell Saga",
-    "index": "3M",
+    "GT": "No",
+	"index": "3M",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "abd96c11-0d94-45d1-9803-5f68b120de37.png"
   },
@@ -3001,7 +3210,8 @@
     "Limit per Deck": "3",
     "Text": "Gain 5 power stages. Choose 2 cards from your discard pile and shuffle them into your Life Deck.",
     "Set": "Cell Saga",
-    "index": "3N",
+    "GT": "No",
+	"index": "3N",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "12dca61e-b1d5-4726-9b07-93e6a66be61f.png"
   },
@@ -3015,7 +3225,8 @@
     "Limit per Deck": "3",
     "Text": "Villains only. Energy attack doing 6 power stages of damage. Costs 1 power stage to perform.",
     "Set": "Cell Saga",
-    "index": "3O",
+    "GT": "No",
+	"index": "3O",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "5da2bc65-f561-4d54-9f0a-b67304a6b3d7.png"
   },
@@ -3029,7 +3240,8 @@
     "Limit per Deck": "3",
     "Text": "Discard any Battleground in play. Search all life decks and discard all Battlegrounds.",
     "Set": "Cell Saga",
-    "index": "3P",
+    "GT": "No",
+	"index": "3P",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "f3914c12-2a0a-478c-a778-9d40ffc0d58b.png"
   },
@@ -3043,7 +3255,8 @@
     "Limit per Deck": "1",
     "Text": "Use when needed. When your opponent reaches 5 or more anger, set his anger and power stages to 0. Limit 1 per deck.",
     "Set": "Cell Saga",
-    "index": "3Q",
+    "GT": "No",
+	"index": "3Q",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "cfcb58b9-4d76-4348-922f-23bd30e9a2dc.png"
   },
@@ -3057,7 +3270,8 @@
     "Limit per Deck": "1",
     "Text": "Draw a card. If that card has \"Trunks\" in the card title, draw another card. Limit 1 per deck.",
     "Set": "Cell Saga",
-    "index": "3R",
+    "GT": "No",
+	"index": "3R",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "b29fe7fa-d1d9-4e0f-b4bf-15ce2298f2eb.png"
   },
@@ -3071,7 +3285,8 @@
     "Limit per Deck": "3",
     "Text": "Android 18 only. Choose 2 Allies from your Life Deck and put them into play at their highest power stage.",
     "Set": "Cell Saga",
-    "index": "3S",
+    "GT": "No",
+	"index": "3S",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "a777ae49-311c-42d8-a116-c1f73eb27de6.png"
   },
@@ -3085,7 +3300,8 @@
     "Limit per Deck": "4",
     "Text": "Your opponent may not use Combat cards for the remainder of Combat.",
     "Set": "Cell Saga",
-    "index": "3T",
+    "GT": "No",
+	"index": "3T",
     "set_id": "0c196c03-ea0a-4287-a973-0d25bd017c0d",
     "image": "80e0dc02-5aa1-419d-89d2-4afc36864aa5.png"
   }

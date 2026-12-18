@@ -9,7 +9,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage or stops a focused energy attack. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "dK",
+    "GT": "No",
+	"index": "dK",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "ed59294a-4b37-4196-9a24-b8cce2d8a115.png"
   },
@@ -23,7 +24,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack or energy attack. If you did not declare a Tokui-Waza, the next attack you perform this Combat does -2 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "dL",
+    "GT": "No",
+	"index": "dL",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d29ff3c5-5c51-4519-89f0-89f47e648137.png"
   },
@@ -37,7 +39,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Your opponent's Main Personality loses 1 power stage. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dM",
+    "GT": "No",
+	"index": "dM",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "ee5f24f7-428b-475e-8e8f-310ae990c1e5.png"
   },
@@ -51,7 +54,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If successful and you declared a Tokui-Waza, discard a Non-Combat card in play.",
     "Set": "World Games Saga",
-    "index": "dN",
+    "GT": "No",
+	"index": "dN",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8ab0ae56-3555-449f-a7e8-1558b3de7d35.png"
   },
@@ -65,7 +69,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 power stages and 2 life cards of damage. If used by Hercule, this attack stays on the table to be used 1 more time this Combat. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "dO",
+    "GT": "No",
+	"index": "dO",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6860b244-503b-4e87-ad23-bc203b87a592.png"
   },
@@ -80,7 +85,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dP",
+    "GT": "No",
+	"index": "dP",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5d8f80ed-eada-48da-b7c5-e48b9e684099.png"
   },
@@ -94,7 +100,8 @@
     "Limit per Deck": "3",
     "Text": "Prevent 5 power stages of damage from a physical attack. Discard an Ally in play. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dQ",
+    "GT": "No",
+	"index": "dQ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "43d034a6-1c57-4e60-8ae2-8f9ad720fdd1.png"
   },
@@ -108,7 +115,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +5 power stages of damage. If you declared a Tokui-Waza and your Main Personality is Pikkon, you may use this card to stop a physical attack instead. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dR",
+    "GT": "No",
+	"index": "dR",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a309aa7c-452c-4c6a-8d27-9bc06224c88b.png"
   },
@@ -122,7 +130,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If \"Red Flying Kick\" is in your discard pile, gain 5 power stages. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dS",
+    "GT": "No",
+	"index": "dS",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "66b45dfd-b750-4f3b-9861-fc3917f6c43f.png"
   },
@@ -136,7 +145,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack and stops a physical attack performed by your opponent during his next \"Attacker Attacks\" phase. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dT",
+    "GT": "No",
+	"index": "dT",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0956be6a-5859-4be3-92b3-9bf3d141f024.png"
   },
@@ -150,7 +160,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If successful and you declared a Tokui-Waza, raise your anger 1 level. The next energy attack you perform this Combat costs 0 power stages to perform.",
     "Set": "World Games Saga",
-    "index": "dU",
+    "GT": "No",
+	"index": "dU",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "46a7d0e0-8bae-4335-b436-4a77d4b6d2c2.png"
   },
@@ -164,7 +175,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +5 power stages of damage. If successful and \"Red Trap\" is in play, discard all Non-Combat cards in play.",
     "Set": "World Games Saga",
-    "index": "dV",
+    "GT": "No",
+	"index": "dV",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "bf81e5c3-a886-4489-a11a-86a53302b901.png"
   },
@@ -178,7 +190,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 5 life cards of damage. If you declared a Tokui-Waza and your opponent declared a Red Tokui-Waza, raise your anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "dW",
+    "GT": "No",
+	"index": "dW",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "96a555af-7387-49f4-aef5-2858df9bc424.png"
   },
@@ -192,7 +205,8 @@
     "Limit per Deck": "4",
     "Text": "Focused energy attack doing 8 life cards of damage. You can only perform this attack if you have no cards in your discard pile.",
     "Set": "World Games Saga",
-    "index": "dX",
+    "GT": "No",
+	"index": "dX",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8e6195af-02e7-4b3c-ad57-1d69ca071c51.png"
   },
@@ -206,7 +220,8 @@
     "Limit per Deck": "1",
     "Text": "Draw 3 cards. Place the top card of your discard pile at the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "dY",
+    "GT": "No",
+	"index": "dY",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "664f4214-1a01-47f4-bd82-8f5ef22e538c.png"
   },
@@ -220,7 +235,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared a Saiyan Tokui-Waza, draw the bottom card of your discard pile. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "dZ",
+    "GT": "No",
+	"index": "dZ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9800bcb3-5a3b-41c6-bb1d-e2a5a00681d5.png"
   },
@@ -234,7 +250,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If stopped, place the top card of your discard pile at the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "da",
+    "GT": "No",
+	"index": "da",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "52e9bbdb-f361-4eeb-b2b0-7c0c254e2c92.png"
   },
@@ -248,7 +265,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. If you declared a Tokui-Waza, shuffle this card back into your Life Deck.",
     "Set": "World Games Saga",
-    "index": "db",
+    "GT": "No",
+	"index": "db",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a34fc659-42c0-4579-90bf-64b6e94dc1c1.png"
   },
@@ -262,7 +280,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If successful and you declared a Tokui-Waza, draw the bottom card of your discard pile. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "dc",
+    "GT": "No",
+	"index": "dc",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "30518fb6-dfa8-46bb-91ae-39257d803b68.png"
   },
@@ -276,7 +295,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If successful and you declared a Tokui-Waza, remove a Non-Combat card in play from the game.",
     "Set": "World Games Saga",
-    "index": "dd",
+    "GT": "No",
+	"index": "dd",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "2ca9f452-f416-4c63-b95d-e5ab9c14d82d.png"
   },
@@ -290,7 +310,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. You may discard any amount of cards from your hand. For every 2 cards discarded, look at your opponent's hand and choose a card. The chosen card(s) are discarded.",
     "Set": "World Games Saga",
-    "index": "de",
+    "GT": "No",
+	"index": "de",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "606222e2-9914-4563-9647-a8270a7674bb.png"
   },
@@ -304,7 +325,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If successful, raise your Main Personality to its highest power stage. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "df",
+    "GT": "No",
+	"index": "df",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7d135087-2590-433e-af27-f2e247a66cce.png"
   },
@@ -318,7 +340,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dg",
+    "GT": "No",
+	"index": "dg",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "cb61b3cd-7fcf-4d83-aac1-36cfd79423b9.png"
   },
@@ -332,7 +355,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If successful, discard an opponent's Ally in play.",
     "Set": "World Games Saga",
-    "index": "dh",
+    "GT": "No",
+	"index": "dh",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "75b2884c-ccd8-4aeb-b545-2368f60bab95.png"
   },
@@ -346,7 +370,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. The next physical attack you perform this Combat does +1 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "di",
+    "GT": "No",
+	"index": "di",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "20b3ce57-ab87-4495-aca3-d244709ca8cc.png"
   },
@@ -360,7 +385,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. If you declared a Tokui-Waza, your next energy attack this Combat costs -2 power stages to perform to a minimum of 0.",
     "Set": "World Games Saga",
-    "index": "dj",
+    "GT": "No",
+	"index": "dj",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8bcac8d1-d942-48db-8fdc-55eac78f6d39.png"
   },
@@ -375,7 +401,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Stops an energy attack. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dk",
+    "GT": "No",
+	"index": "dk",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "eee91ec9-9c0c-43ae-b866-29250a5de9f5.png"
   },
@@ -389,7 +416,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If \"Blue Flying Kick\" is in your discard pile, gain 5 power stages. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dl",
+    "GT": "No",
+	"index": "dl",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9940b990-0f77-4f42-808b-0ba60e6e5568.png"
   },
@@ -404,7 +432,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Energy attack. Lower your opponent's anger 1 level. If used by Goku, gain 2 power stages.",
     "Set": "World Games Saga",
-    "index": "dm",
+    "GT": "No",
+	"index": "dm",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "fab36aed-02d2-4749-bb7a-8ff61b080b13.png"
   },
@@ -418,7 +447,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 3 life cards of damage. Costs 1 power stage to perform. If performed by Kid Trunks, this attack does 5 life cards of damage instead. Lower your opponent's anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "dn",
+    "GT": "No",
+	"index": "dn",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6e9121ae-d8d1-413b-84cc-dc1f258390c1.png"
   },
@@ -433,7 +463,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Discard an ally in play. If Goten or Kid Trunks are in play, discard 2 Allies instead.",
     "Set": "World Games Saga",
-    "index": "do",
+    "GT": "No",
+	"index": "do",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "b1e4cba1-5592-462e-9e6e-6690db2038dd.png"
   },
@@ -447,7 +478,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Stops an energy attack performed during your opponent's next \"Attacker Attacks\" phase. This card can stop focused attacks.",
     "Set": "World Games Saga",
-    "index": "dp",
+    "GT": "No",
+	"index": "dp",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4639ff04-0dfd-40f5-bcb5-b643fd6be1d9.png"
   },
@@ -462,7 +494,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Energy attack. If successful, place this card at the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "dq",
+    "GT": "No",
+	"index": "dq",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e1ac758c-1a3d-40a7-830c-53a1563730ad.png"
   },
@@ -476,7 +509,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. If successful, prevent 3 life cards of damage from the next attack performed against you this Combat.",
     "Set": "World Games Saga",
-    "index": "dr",
+    "GT": "No",
+	"index": "dr",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5b06b5d7-02df-4863-99d4-1428d0371626.png"
   },
@@ -490,7 +524,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 5 power stages of damage. Raise your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "ds",
+    "GT": "No",
+	"index": "ds",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "32c61149-1985-46f6-a0d4-36023fdc5a62.png"
   },
@@ -504,7 +539,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 power stages of damage. If you declared a Tokui-Waza, this attack does 5 power stages of damage instead. Raise your opponent's anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "dt",
+    "GT": "No",
+	"index": "dt",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f7f0e65b-ac18-4714-9d23-68e618f9d11e.png"
   },
@@ -518,7 +554,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +5 power stages of damage. Lower your anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "du",
+    "GT": "No",
+	"index": "du",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d56742b6-4e05-4562-acac-4f71ba677eca.png"
   },
@@ -532,7 +569,8 @@
     "Limit per Deck": "3",
     "Text": "All attacks with \"Majin\" in the title do +3 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "dv",
+    "GT": "No",
+	"index": "dv",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1e3986be-3772-4fd2-9d14-c20f40292046.png"
   },
@@ -547,7 +585,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Energy attack doing 6 life cards of damage. Discard the top 2 cards of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "dw",
+    "GT": "No",
+	"index": "dw",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4a625d97-9513-4626-baf9-7ca3511cb11e.png"
   },
@@ -561,7 +600,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +2 power stages of damage for each Non-Combat card your opponent has in play. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "dx",
+    "GT": "No",
+	"index": "dx",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6b367a39-2e79-49ba-8671-e42c55824685.png"
   },
@@ -575,7 +615,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 life cards of damage. If successful and you declared a Tokui-Waza, discard all Non-Combat cards in play. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "dy",
+    "GT": "No",
+	"index": "dy",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0a8040c7-6a53-48b1-a949-51b63ef6ed64.png"
   },
@@ -589,7 +630,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. Gain 10 power stages. If you declared a Tokui-Waza and your opponent declared an Orange Tokui-Waza, this card stays on the table to be used 1 more time this Combat. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "dz",
+    "GT": "No",
+	"index": "dz",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c8e7d99f-0082-44d2-8337-3f9f3977f032.png"
   },
@@ -603,7 +645,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared an Orange Tokui-Waza, discard 2 Non-Combat cards in play.",
     "Set": "World Games Saga",
-    "index": "e0",
+    "GT": "No",
+	"index": "e0",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c6157566-a360-4cb1-aa82-57e7d046370f.png"
   },
@@ -617,7 +660,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Energy attack doing 5 life cards of damage. If Videl is in play, remove the top 5 cards of your opponent's discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "e1",
+    "GT": "No",
+	"index": "e1",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "062953ec-6a3f-4bbe-a8ae-4891b427c08b.png"
   },
@@ -631,7 +675,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 5 life cards of damage. If you declared a Tokui-Waza and your opponent declared an Orange Tokui-Waza, this attack also does +3 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "e2",
+    "GT": "No",
+	"index": "e2",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d59e2eed-4a16-4656-b8c6-17906b20a6a4.png"
   },
@@ -645,7 +690,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +10 power stages of damage. This must be the first card you use during Combat. If successful, you cannot perform physical attacks for the remainder of Combat. If stopped, discard the top 5 cards of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "e3",
+    "GT": "No",
+	"index": "e3",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "337b4c1a-b840-45d9-87f1-36845b7a854c.png"
   },
@@ -659,7 +705,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 2 power stages of damage. Costs 1 power stage to perform. If you did not declare a Tokui-Waza, this attack stays on the table to be used 2 more times this Combat. If stopped, raise your Main Personality to its highest power stage.",
     "Set": "World Games Saga",
-    "index": "e4",
+    "GT": "No",
+	"index": "e4",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "dfbe66dc-dbc4-449a-a214-5fd039f36802.png"
   },
@@ -673,7 +720,8 @@
     "Limit per Deck": "4",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If this attack is performed against a Majin, discard one of your opponent's Drills in play and raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "e5",
+    "GT": "No",
+	"index": "e5",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "fac769ca-bbb4-4a43-aa91-d42b7ddd5104.png"
   },
@@ -687,7 +735,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. Raise your anger 1 level. If successful, stops all energy attacks for the remainder of Combat.",
     "Set": "World Games Saga",
-    "index": "e6",
+    "GT": "No",
+	"index": "e6",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "405effa3-3a09-4d5c-b1ee-0de0d3420909.png"
   },
@@ -701,7 +750,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. Raise your anger 1 level. If successful, you may search your Life Deck for a Battleground and place it into play.",
     "Set": "World Games Saga",
-    "index": "e7",
+    "GT": "No",
+	"index": "e7",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a6c0ebe3-2e12-413a-9e0f-12917a1e2a5d.png"
   },
@@ -715,7 +765,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Energy attack doing 6 life cards of damage. If stopped, remove the top 2 cards of your opponent's Life Deck from the game.",
     "Set": "World Games Saga",
-    "index": "e8",
+    "GT": "No",
+	"index": "e8",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "68dc1452-c8dd-4379-8058-472e1f01689d.png"
   },
@@ -729,7 +780,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared a Red Tokui-Waza, raise your anger 2 levels. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "e9",
+    "GT": "No",
+	"index": "e9",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0dbf2dc4-18d7-4d35-934a-210c5f6ca8db.png"
   },
@@ -743,7 +795,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack. Raise your anger 1 level for each Dragon Ball your opponent controls.",
     "Set": "World Games Saga",
-    "index": "eA",
+    "GT": "No",
+	"index": "eA",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4df1e987-b673-4f30-b674-52a391e7374e.png"
   },
@@ -757,7 +810,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. All energy attacks you perform for the remainder of Combat cost -1 power stages to perform to a minimum of 0 and do +1 power stages of damage for each Ally your opponent has in play. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "eB",
+    "GT": "No",
+	"index": "eB",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9c378672-1863-456e-8aaf-8cbb257b6d2f.png"
   },
@@ -771,7 +825,8 @@
     "Limit per Deck": "4",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If this attack is performed against a Majin, this attack does +7 life cards of damage instead. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "eC",
+    "GT": "No",
+	"index": "eC",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3d27935d-3e9b-41aa-94db-147d43e5eef8.png"
   },
@@ -785,7 +840,8 @@
     "Limit per Deck": "4",
     "Text": "Chapuchai only. Physical attack doing 1 life card of damage. This attack stays on the table to be used 4 more times this Combat. Damage from this attack cannot be modified. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eD",
+    "GT": "No",
+	"index": "eD",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0355431e-e5fb-421f-8ae0-b78bf54fbf19.png"
   },
@@ -799,7 +855,8 @@
     "Limit per Deck": "4",
     "Text": "If this Drill is discarded from your hand, place it into play instead. Whenever an opponent's card makes you discard a card from your hand, draw a card afterward.",
     "Set": "World Games Saga",
-    "index": "eE",
+    "GT": "No",
+	"index": "eE",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1c7a5348-9815-4351-bf6a-351ae4db013c.png"
   },
@@ -813,7 +870,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +6 power stages of damage. If stopped, gain 3 power stages and place this card at the bottom of your Life Deck. Unless your Main Personality is Hercule, limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "eF",
+    "GT": "No",
+	"index": "eF",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "be31d7a9-c1f8-4194-8e8d-7000b4eb6f5a.png"
   },
@@ -827,7 +885,8 @@
     "Limit per Deck": "1",
     "Text": "Sensei Deck only. All attacks performed against a Majin do +1 power stages of damage. All successful physical attacks you perform remove the bottom card of your opponent's Life Deck from the game before damage is dealt. Limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "eG",
+    "GT": "No",
+	"index": "eG",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "97beccf4-4e42-40c0-959f-76c254fa22cd.png"
   },
@@ -841,7 +900,8 @@
     "Limit per Deck": "3",
     "Text": "Master Roshi only. Energy attack doing 6 life cards of damage. If successful, all energy attacks performed by your Allies do +1 power stages of damage for the remainder of Combat.",
     "Set": "World Games Saga",
-    "index": "eH",
+    "GT": "No",
+	"index": "eH",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "43e81b02-6bc4-4e22-b40d-d5ae3727e90b.png"
   },
@@ -855,7 +915,8 @@
     "Limit per Deck": "1",
     "Text": "Goten only. Attach this card to your Main Personality. All physical attacks this personality performs do +1 power stages of damage, and if successful, lower your opponent's anger 1 level. Limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "eI",
+    "GT": "No",
+	"index": "eI",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1146a463-be07-4ae8-98bf-eb5466aa5411.png"
   },
@@ -869,7 +930,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing +3 power stages of damage or stops a physical attack.",
     "Set": "World Games Saga",
-    "index": "eJ",
+    "GT": "No",
+	"index": "eJ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f556562b-0c19-4208-a230-7282a675cb58.png"
   },
@@ -883,7 +945,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Choose one of your opponent's personality in play. That personality loses 5 power stages. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eK",
+    "GT": "No",
+	"index": "eK",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d6ae6b08-662d-447f-b9c5-825b00a94eb8.png"
   },
@@ -897,7 +960,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing +7 power stages of damage. If successful, raise your anger 1 level. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eL",
+    "GT": "No",
+	"index": "eL",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6f75999e-85c0-4f85-a8e7-4110a00eafb9.png"
   },
@@ -911,7 +975,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing 8 power stages of damage. If performed against Videl, this is a focused physical attack. Raise your anger 1 level. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eM",
+    "GT": "No",
+	"index": "eM",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d5c27020-4e70-4ec6-a413-adf7621a1816.png"
   },
@@ -925,7 +990,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 power stages of damage. If you declared a Tokui-Waza, this attack stays on the table to be used 2 more times this Combat. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eN",
+    "GT": "No",
+	"index": "eN",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3c90f53a-4d30-452b-8fa8-bf9ba67a4f18.png"
   },
@@ -939,7 +1005,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. If successful, discard a Non-Combat card in play. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eO",
+    "GT": "No",
+	"index": "eO",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0795df23-074b-48be-afd8-64194a204f32.png"
   },
@@ -953,7 +1020,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. If you declared a Tokui-Waza raise your Main Personality to its highest power stage and place the bottom card of your discard pile at the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "eP",
+    "GT": "No",
+	"index": "eP",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5e213775-5182-4f5d-b480-74f3defe992d.png"
   },
@@ -967,7 +1035,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 6 life cards of damage. If successful, place the bottom 3 cards of your discard pile at the bottom of your Life Deck. If stopped, remove the bottom 2 cards of your discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "eQ",
+    "GT": "No",
+	"index": "eQ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "31d1eb3c-b90c-4ff5-9af6-b5dcb8354959.png"
   },
@@ -981,7 +1050,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. Costs 1 power stage to perform. If successful, shuffle the top card of your discard pile back into your Life Deck.",
     "Set": "World Games Saga",
-    "index": "eR",
+    "GT": "No",
+	"index": "eR",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1f423296-4dda-42a9-ad0b-3b5da5d225e5.png"
   },
@@ -995,7 +1065,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing 3 power stages of damage. If your opponent declared a Saiyan Tokui-Waza, this attack does 7 power stages of damage instead. If your declared a Tokui-Waza, shuffle this card back into your Life Deck after use.",
     "Set": "World Games Saga",
-    "index": "eS",
+    "GT": "No",
+	"index": "eS",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "96c9b52b-bc97-4e19-9a9b-1ccec3dee2e2.png"
   },
@@ -1009,7 +1080,8 @@
     "Limit per Deck": "3",
     "Text": "Focused energy attack doing 5 life cards of damage. Lower your opponent's anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "eT",
+    "GT": "No",
+	"index": "eT",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a5ea48bb-5a55-4b64-9685-f11e4999c3fa.png"
   },
@@ -1023,7 +1095,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If you declared a Tokui-Waza, this attack is a focused physical attack. If successful, gain 3 power stages.",
     "Set": "World Games Saga",
-    "index": "eU",
+    "GT": "No",
+	"index": "eU",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "06c12295-16d5-4a0b-93cd-cf4a372a036c.png"
   },
@@ -1037,7 +1110,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +5 power stages of damage. Gain 4 power stages. If performed against a Majin, this attack is a focused physical attack.",
     "Set": "World Games Saga",
-    "index": "eV",
+    "GT": "No",
+	"index": "eV",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "58788ceb-7756-41df-bc0f-baf2a06aaf28.png"
   },
@@ -1051,7 +1125,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Costs 4 power stages to perform. If stopped, your opponent discards the top 4 cards of his Life Deck. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eW",
+    "GT": "No",
+	"index": "eW",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "14ff7fa4-9e5b-4289-989d-18e4fa4469a3.png"
   },
@@ -1065,7 +1140,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing 1 life card of damage. If successful and you declared a Tokui-Waza, discard all of your opponent's Allies in play.",
     "Set": "World Games Saga",
-    "index": "eX",
+    "GT": "No",
+	"index": "eX",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1ed19fc8-c147-4328-81e0-4e4e22a112ea.png"
   },
@@ -1079,7 +1155,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. All of your physical attacks do +2 power stages of damage for the remainder of Combat. Take a Dragon Ball in play your opponent controls and place it at the bottom of its owner's Life Deck.",
     "Set": "World Games Saga",
-    "index": "eY",
+    "GT": "No",
+	"index": "eY",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "cff6f28f-dbe7-4969-a6b7-df0302ddb7f8.png"
   },
@@ -1093,7 +1170,8 @@
     "Limit per Deck": "4",
     "Text": "Stops a physical or energy attack. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eZ",
+    "GT": "No",
+	"index": "eZ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "460d5b23-36b3-42e3-8c67-f75e2dcd2d08.png"
   },
@@ -1107,7 +1185,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Physical attack doing 5 power stages of damage. If successful, place the bottom 3 cards of your discard pile at the bottom of your Life Deck. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "ea",
+    "GT": "No",
+	"index": "ea",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "21125eb9-5e90-42f0-9325-8a57c18ed4f9.png"
   },
@@ -1121,7 +1200,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. If you declared a Tokui-Waza, this attack does 6 power stages of damage and raises your anger 1 level. Unless your Main Personality is Pikkon, remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eb",
+    "GT": "No",
+	"index": "eb",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7c42b19f-edc7-4556-a56b-f34f3dbf6801.png"
   },
@@ -1135,7 +1215,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared a Black Tokui-Waza, this card may also perform a physical attack doing 3 power stages of damage during your next \"Attacker Attacks\" phase.",
     "Set": "World Games Saga",
-    "index": "ec",
+    "GT": "No",
+	"index": "ec",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c9f29736-bc90-43b9-9274-de64cd0c582d.png"
   },
@@ -1149,7 +1230,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 life cards of damage. If successful and you declared a Tokui-Waza, all energy attacks cost +2 power stages to perform for the remainder of Combat.",
     "Set": "World Games Saga",
-    "index": "ed",
+    "GT": "No",
+	"index": "ed",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "473bdfd5-a291-435a-bb68-81d1aa09e58e.png"
   },
@@ -1163,7 +1245,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 1 power stage of damage for each Blue Style card in your discard pile. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "ee",
+    "GT": "No",
+	"index": "ee",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0cb47a9e-1bf5-4665-bd9c-57140e342aad.png"
   },
@@ -1178,7 +1261,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. You can only use this card after you have taken 5 or more life cards of damage from 1 attack this Combat. If you declared a Tokui-Waza, search your discard pile for up to 3 Allies and place them in play at their highest power stage.",
     "Set": "World Games Saga",
-    "index": "ef",
+    "GT": "No",
+	"index": "ef",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "b8f9dbb7-4215-494a-8d4d-6770f9d7a509.png"
   },
@@ -1192,7 +1276,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If successful and you declared a Tokui-Waza, the next physical attack you perform this Combat does +2 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "eg",
+    "GT": "No",
+	"index": "eg",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3a8cf438-860e-4c19-8bae-8db166a1f3a3.png"
   },
@@ -1206,7 +1291,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +6 power stages of damage. If successful, discard a card at random from your hand. You must have at least 1 other card in your hand to perform this attack.",
     "Set": "World Games Saga",
-    "index": "eh",
+    "GT": "No",
+	"index": "eh",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e3ad733e-6a70-46fb-af18-fc8da431c063.png"
   },
@@ -1220,7 +1306,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +8 power stages of damage. Your opponent does not take life cards of damage from this attack. If stopped, remove the top 2 cards of your discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "ei",
+    "GT": "No",
+	"index": "ei",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1d12583a-c8f6-49f6-999a-5ee50b291e93.png"
   },
@@ -1234,7 +1321,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If your opponent declared a Black Tokui-Waza, this attack stays on the table to be used 1 more time this Combat. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "ej",
+    "GT": "No",
+	"index": "ej",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9215e4a0-cf6b-455e-abaa-0a0b0d2cee12.png"
   },
@@ -1249,7 +1337,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Endurance 1. Raise your Main Personality to its highest power stage. Shuffle a Dragon Ball your opponent controls in play into its owner's Life Deck.",
     "Set": "World Games Saga",
-    "index": "ek",
+    "GT": "No",
+	"index": "ek",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "70588205-c66b-4163-b97f-682e460716be.png"
   },
@@ -1263,7 +1352,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 1 power stage of damage for each Non-Combat card you have in play. Lower your opponent's anger 1 level. If successful, discard one of your Non-Combat cards in play. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "el",
+    "GT": "No",
+	"index": "el",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "91fa51ae-3a82-446a-a613-39839c189e9c.png"
   },
@@ -1277,7 +1367,8 @@
     "Limit per Deck": "4",
     "Text": "Whenever you play a Named Card, gain 3 power stages.",
     "Set": "World Games Saga",
-    "index": "em",
+    "GT": "No",
+	"index": "em",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8fc37756-0051-48db-ab33-1dbe140aedd0.png"
   },
@@ -1291,7 +1382,8 @@
     "Limit per Deck": "4",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If this attack is performed against a Majin, all of your physical attacks do +1 life cards of damage for the remainder of Combat.",
     "Set": "World Games Saga",
-    "index": "en",
+    "GT": "No",
+	"index": "en",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9b0df3f1-32ff-41a7-be88-6d44e4817e93.png"
   },
@@ -1305,7 +1397,8 @@
     "Limit per Deck": "4",
     "Text": "Stops a focused physical attack or stops a focused energy attack. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "eo",
+    "GT": "No",
+	"index": "eo",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a120bf3d-4442-4aeb-9316-8be7c066ff66.png"
   },
@@ -1319,7 +1412,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared a Blue Tokui-Waza, the next energy attack you perform this Combat is a focused energy attack. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "ep",
+    "GT": "No",
+	"index": "ep",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "721f8c94-0704-4658-8304-8f9f6f8e4c73.png"
   },
@@ -1333,7 +1427,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. Raise your anger 1 level. If you declared a Tokui-Waza, this card stays on the table to be used 1 more time this Combat.",
     "Set": "World Games Saga",
-    "index": "eq",
+    "GT": "No",
+	"index": "eq",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "13eed70f-88e5-41f8-ad31-54c5f4db6b29.png"
   },
@@ -1347,7 +1442,8 @@
     "Limit per Deck": "3",
     "Text": "Once per Combat, immediately after you deal life cards of damage with a Red Style energy attack, place the bottom 2 cards of your discard pile at the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "er",
+    "GT": "No",
+	"index": "er",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "caca0ccd-0995-4a42-8c87-f5c0d6ec21d1.png"
   },
@@ -1361,7 +1457,8 @@
     "Limit per Deck": "3",
     "Text": "All of your energy attacks cost -1 power stages to perform to a minimum of 1 and do +2 life cards of damage for the remainder of Combat. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "es",
+    "GT": "No",
+	"index": "es",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e7e61fe5-a1a0-4f6c-ac24-cffab347e43b.png"
   },
@@ -1375,7 +1472,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 3 life cards of damage for each Dragon Ball your opponent controls. If your opponent declared a Blue Tokui-Waza, this attack is a focused energy attack.",
     "Set": "World Games Saga",
-    "index": "et",
+    "GT": "No",
+	"index": "et",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a2c9de27-f8c4-42fe-8d43-5577011d957c.png"
   },
@@ -1390,7 +1488,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, you may search your Life Deck for any card and discard it.",
     "Set": "World Games Saga",
-    "index": "eu",
+    "GT": "No",
+	"index": "eu",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "744c52e2-ae35-4cf9-a089-ea9c8355223e.png"
   },
@@ -1404,7 +1503,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If successful and you delcared a Tokui-Waza, lower your opponent's anger to 0.",
     "Set": "World Games Saga",
-    "index": "ev",
+    "GT": "No",
+	"index": "ev",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "42f337c1-a854-4374-bf78-6ba47695892e.png"
   },
@@ -1418,7 +1518,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. Costs 1 power stage to perform. If successful, lower your opponent's anger to 0.",
     "Set": "World Games Saga",
-    "index": "ew",
+    "GT": "No",
+	"index": "ew",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "060f3ab1-d119-4dc0-ae3d-b73805ee9efc.png"
   },
@@ -1432,7 +1533,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 6 life cards of damage. If your opponent declared a Blue Tokui-Waza, this attack is a focused energy attack and lowers your opponent's anger 2 levels. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "ex",
+    "GT": "No",
+	"index": "ex",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c7235c0e-f9f4-4443-ab03-f77f0b43a30f.png"
   },
@@ -1446,7 +1548,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Attach this card to your opponent's Main Personality after successfully performing an energy attack. That player cannot use Non-Combat cards while this card is attached. Remove from the game when that opponent performs a successful attack.",
     "Set": "World Games Saga",
-    "index": "ey",
+    "GT": "No",
+	"index": "ey",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "11c72ff6-b3b8-4fce-a59d-59c597610db6.png"
   },
@@ -1460,7 +1563,8 @@
     "Limit per Deck": "4",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If performed against a Majin, this attack does +6 power stages of damage instead and lowers your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "ez",
+    "GT": "No",
+	"index": "ez",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "006be53e-7cfe-4373-a759-40a2d6b6cef4.png"
   },
@@ -1474,7 +1578,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 5 life cards of damage. If performed against the Ginyu Force, this card stays on the table to be used 1 more time this Combat. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "f0",
+    "GT": "No",
+	"index": "f0",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c52adb0d-4dbe-4fb8-8601-94f9b38754bd.png"
   },
@@ -1488,7 +1593,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Stops a physical attack. If used by Goten, prevent 2 life cards of damag from the next attack performed against you this Combat.",
     "Set": "World Games Saga",
-    "index": "f1",
+    "GT": "No",
+	"index": "f1",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "57f30d68-15ea-465f-8f53-43b5db8da4b2.png"
   },
@@ -1502,7 +1608,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing 3 power stages of damage. If your opponent declared a Namekian Tokui-Waza, lower your opponent's Main Personality to 0 power stages.",
     "Set": "World Games Saga",
-    "index": "f2",
+    "GT": "No",
+	"index": "f2",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "608533cb-d9e7-4416-83de-2ee1a4bc7d6b.png"
   },
@@ -1516,7 +1623,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Stops a focused physical attack or stops a focused energy attack. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "f3",
+    "GT": "No",
+	"index": "f3",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4019228b-4006-4351-b66b-2cee9269e4e9.png"
   },
@@ -1530,7 +1638,8 @@
     "Limit per Deck": "3",
     "Text": "All \"Saiyan Heritage only\" cards that perform attacks do +2 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "f4",
+    "GT": "No",
+	"index": "f4",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1f519845-d2a6-4bc4-99e0-091ac4bab91c.png"
   },
@@ -1544,7 +1653,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. If successful, shuffle this card back into your Life Deck after use. If you declared a Tokui-Waza, the next energy attack you perform this Combat costs 0 power stages to perform.",
     "Set": "World Games Saga",
-    "index": "f5",
+    "GT": "No",
+	"index": "f5",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "93b9064f-2543-486e-ab75-ff763b91f000.png"
   },
@@ -1558,7 +1668,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 5 life cards of damage. If you and your opponent declared a Tokui-Waza, prevent 5 life cards of damage from the next attack performed against you this Combat. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "f6",
+    "GT": "No",
+	"index": "f6",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "68f8fb54-6bc0-41fc-b13e-aca64ae64f16.png"
   },
@@ -1572,7 +1683,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If successful, and you declared a Tokui-Waza, shuffle this card back into your Life Deck.",
     "Set": "World Games Saga",
-    "index": "f7",
+    "GT": "No",
+	"index": "f7",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f64f1dae-d5c4-4a0b-a278-35c5a899c382.png"
   },
@@ -1586,7 +1698,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared a Namekian Tokui-Waza, your opponent may not gain power stages until the beginning of his next turn. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "f8",
+    "GT": "No",
+	"index": "f8",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7f4e5073-3003-4690-b98c-f94013f240ff.png"
   },
@@ -1600,7 +1713,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If the bottom card of your discard pile is a Saiyan Style card, prevent 4 power stages of damage from the next attack performed against you this Combat.",
     "Set": "World Games Saga",
-    "index": "f9",
+    "GT": "No",
+	"index": "f9",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "70da6644-fdd5-4bc8-9122-d041a2308f59.png"
   },
@@ -1614,7 +1728,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If performed against Pikkon, this attack does +7 power stages of damage instead. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "fA",
+    "GT": "No",
+	"index": "fA",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "14f16244-f66f-49bf-bbfa-93ea46b87f8f.png"
   },
@@ -1628,7 +1743,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck Only. Physical attack doing 6 life cards of damage. If your opponent's Main Personality is a Majin, this is a focused physical attack. Lower your opponent's anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "fB",
+    "GT": "No",
+	"index": "fB",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "b66e6e59-98a9-4f66-87a3-d5e11cfe821e.png"
   },
@@ -1642,7 +1758,8 @@
     "Limit per Deck": "3",
     "Text": "Focused physical attack doing +7 power stages of damage. If successful, you may not use a card during your next \"Defender Defends\" phase. Lower your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "fC",
+    "GT": "No",
+	"index": "fC",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6c65b06e-c705-47d9-8477-e8ab99b06a72.png"
   },
@@ -1656,7 +1773,8 @@
     "Limit per Deck": "1",
     "Text": "Discard 2 Non-Combat cards in play. If Gohan or Videl are in play, discard 1 Non-Combat card in play instead. Limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "fD",
+    "GT": "No",
+	"index": "fD",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8a51dbe3-ca3b-49f3-8cba-8764e7a3a37d.png"
   },
@@ -1670,7 +1788,8 @@
     "Limit per Deck": "1",
     "Text": "All of your attacks gain, \"If successful discard a Drill in play.\" All of your Black Style physical attacks gain, \"If successful, you may discard a Non-Combat card\" instead.",
     "Set": "World Games Saga",
-    "index": "fE",
+    "GT": "No",
+	"index": "fE",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a61278d3-cd5e-4676-91c1-05f37ae1009b.png"
   },
@@ -1684,7 +1803,8 @@
     "Limit per Deck": "1",
     "Text": "All energy attacks you perform do +1 life cards of damage. All Blue Style energy attacks gain, \"If successful, raise your anger 1 level.\"",
     "Set": "World Games Saga",
-    "index": "fF",
+    "GT": "No",
+	"index": "fF",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "bc524dc9-403e-46b7-8639-db0296eb8092.png"
   },
@@ -1698,7 +1818,8 @@
     "Limit per Deck": "3",
     "Text": "All focused attacks cost +3 power stages to perform.",
     "Set": "World Games Saga",
-    "index": "fG",
+    "GT": "No",
+	"index": "fG",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a40e15b5-2980-4ade-85ca-2f7bd08b67eb.png"
   },
@@ -1713,7 +1834,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 4 power stages of damage. If successful, prevent 4 power stages of damage from the next attack performed against you this Combat.",
     "Set": "World Games Saga",
-    "index": "fH",
+    "GT": "No",
+	"index": "fH",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7824573c-7589-4a5d-89c5-de8678cd1ae1.png"
   },
@@ -1728,7 +1850,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. Place the bottom 2 cards of your discard pile at the bottom of your Life Deck. You may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "fI",
+    "GT": "No",
+	"index": "fI",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "dd6f6314-f744-4f50-81c6-006637d99070.png"
   },
@@ -1743,7 +1866,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 3 power stages of damage. If successful, remove a Drill in play from the game. If you did not declare a Tokui-Waza, you may use this power three times per Combat.",
     "Set": "World Games Saga",
-    "index": "fJ",
+    "GT": "No",
+	"index": "fJ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "438a6119-eda1-446a-8bf2-8305070c5c9b.png"
   },
@@ -1757,7 +1881,8 @@
     "Limit per Deck": "1",
     "Text": "Once per game during any Non-Combat Step, raise your Main Personality to its highest power stage.",
     "Set": "World Games Saga",
-    "index": "fK",
+    "GT": "No",
+	"index": "fK",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a1967d03-ecc0-4210-b665-47f240f619dc.png"
   },
@@ -1771,7 +1896,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, remove the top card of your discard pile from the game. If it's a Named card that matches your Main Personality, name a non-Dragon Ball card. Your opponent searches his Life Deck and discards a copy of that card.",
     "Set": "World Games Saga",
-    "index": "fL",
+    "GT": "No",
+	"index": "fL",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "05e9ae58-1a98-4edc-8c45-badc21b57345.png"
   },
@@ -1786,7 +1912,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. If you declared a Tokui-Waza, Combat cards may not be played for the remainder of Combat.",
     "Set": "World Games Saga",
-    "index": "fM",
+    "GT": "No",
+	"index": "fM",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "913987c9-ea84-4e16-a8c2-f322ca5f2f03.png"
   },
@@ -1801,7 +1928,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. If you declared a Tokui-Waza, draw the bottom card of your discard pile.",
     "Set": "World Games Saga",
-    "index": "fN",
+    "GT": "No",
+	"index": "fN",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "efd03ab6-e15b-4364-9056-0c7d9caea008.png"
   },
@@ -1816,7 +1944,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: The first physical attack Froug performs in Combat does +6 power stages of damage. All successful physical attacks performed against Froug do -3 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "fO",
+    "GT": "No",
+	"index": "fO",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8df8f5a3-8708-45c5-a6ea-6cfddd5084a0.png"
   },
@@ -1831,7 +1960,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing X power stages of damage and costs X power stages to perform. You choose the amount of X when you perform this attack.",
     "Set": "World Games Saga",
-    "index": "fP",
+    "GT": "No",
+	"index": "fP",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "fa3c63ae-cd42-4805-9f3f-2c9447f735dd.png"
   },
@@ -1846,7 +1976,8 @@
     "Limit per Deck": "1",
     "Text": "Once per game, you may search either your Life Deck or your discard pile for up to 5 Drills and place them into play.",
     "Set": "World Games Saga",
-    "index": "fQ",
+    "GT": "No",
+	"index": "fQ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "65ea7c3a-1640-429f-ac61-7097fa43ae5b.png"
   },
@@ -1861,7 +1992,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All your attacks do +1 power stages of damage. Grand Kai does not need to take control of Combat to use this power.",
     "Set": "World Games Saga",
-    "index": "fR",
+    "GT": "No",
+	"index": "fR",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5187b2d7-330d-4874-b399-da70289b137a.png"
   },
@@ -1875,7 +2007,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 power stages of damage. If successful and you declared a Tokui-Waza, lower your opponent's Main Personality 1 personality level. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "fS",
+    "GT": "No",
+	"index": "fS",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4d5d0afd-ecd4-43db-84e7-a96403cf6f11.png"
   },
@@ -1890,7 +2023,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If your discard pile has more cards than your opponent's when you first perform this attack, you may perform this attack twice per Combat.",
     "Set": "World Games Saga",
-    "index": "fT",
+    "GT": "No",
+	"index": "fT",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "ad02b695-04b5-43e4-9a62-bb9b75a36f28.png"
   },
@@ -1905,7 +2039,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All energy attacks you perform do +1 power stages of damage for every Named card in your discard pile. At the beginning of your turn, remove 2 Named cards in your discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "fU",
+    "GT": "No",
+	"index": "fU",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "ef757755-82de-4b41-b05b-27981e6eed9c.png"
   },
@@ -1920,7 +2055,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your physical attacks do +2 power stages of damage. All your physical attacks performed against Videl do +3 power stages of damage instead.",
     "Set": "World Games Saga",
-    "index": "fV",
+    "GT": "No",
+	"index": "fV",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "2eb61f2c-fd4d-40f4-97ab-baa6941cf1cc.png"
   },
@@ -1935,7 +2071,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 power stages of damage. Lower your opponent's anger 1 level. If you declared a Tokui-Waza, you may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "fW",
+    "GT": "No",
+	"index": "fW",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "254c9aba-b99f-4607-9fa0-777ee4f3c094.png"
   },
@@ -1950,7 +2087,8 @@
     "Limit per Deck": "1",
     "Text": "Place the bottom 3 cards of your discard pile at the bottom of your Life Deck. If you declared a Tokui-Waza, your opponent removes the top 3 cards of his discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "fX",
+    "GT": "No",
+	"index": "fX",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "82f02fee-0133-40a1-8795-9bfcdff83af2.png"
   },
@@ -1964,7 +2102,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, draw the bottom card of your Life Deck. If it is a Namekian Style card, you may show it to your opponent and draw another card from the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "fY",
+    "GT": "No",
+	"index": "fY",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "143dc994-5844-4d8b-9be7-6b22d02236f0.png"
   },
@@ -1978,7 +2117,8 @@
     "Limit per Deck": "1",
     "Text": "Twice per game during your Non-Combat Step, you may choose an opponent. That opponent cannot use his Mastery for the remainder of the turn.",
     "Set": "World Games Saga",
-    "index": "fZ",
+    "GT": "No",
+	"index": "fZ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4bc8bb0a-67a9-47ac-9f6a-fe7a78c0a363.png"
   },
@@ -1993,7 +2133,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +8 power stages of damage. If successful, remove your opponent's discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "fa",
+    "GT": "No",
+	"index": "fa",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4b2de5a6-506d-44e7-9c8c-621d85ec8a13.png"
   },
@@ -2007,7 +2148,8 @@
     "Limit per Deck": "1",
     "Text": "All of your physical attacks do +2 power stages of damage. If you perform a successful Orange Style physical attack, all other physical attacks you perform for the remainder of Combat do an additional +1 life cards of damage.",
     "Set": "World Games Saga",
-    "index": "fb",
+    "GT": "No",
+	"index": "fb",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5996cbf5-f67c-4aed-b73b-8c03876ecb4d.png"
   },
@@ -2022,7 +2164,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, remove the bottom card of your opponent's discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "fc",
+    "GT": "No",
+	"index": "fc",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5e864115-8b77-4b94-ab9a-5fca4a054961.png"
   },
@@ -2037,7 +2180,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing +3 power stages of damage. If successful, remove the top or bottom 3 cards of your opponent's discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "fd",
+    "GT": "No",
+	"index": "fd",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "240b90ff-a195-43e5-bcbd-f5a8c21c9bca.png"
   },
@@ -2052,7 +2196,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 15 life cards of damage -1 life card for every card in your opponent's discard pile, to a minimum of 0.",
     "Set": "World Games Saga",
-    "index": "fe",
+    "GT": "No",
+	"index": "fe",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4ce9eb86-694f-452e-a4a5-075535ee7c86.png"
   },
@@ -2067,7 +2212,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All energy attacks performed by Pikkon gain \"If successful, remove a Non-Combat card in play from the game.\"",
     "Set": "World Games Saga",
-    "index": "ff",
+    "GT": "No",
+	"index": "ff",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "38aef8fc-2df8-4652-9e42-8d9fdbe8a845.png"
   },
@@ -2081,7 +2227,8 @@
     "Limit per Deck": "1",
     "Text": "Whenever you perform an energy attack, lower your opponent's anger 1 level. If your opponent stops one of your Red Style energy attacks, he discards the top 2 cards of his Life Deck.",
     "Set": "World Games Saga",
-    "index": "fg",
+    "GT": "No",
+	"index": "fg",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "762210a1-dd3c-46a6-9841-097c0fcc90f5.png"
   },
@@ -2095,7 +2242,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, draw a card. If it is a Saiyan Style card, you may show it to your opponent and prevent 4 power stages and 4 life cards of damage from the first attack performed against you. Otherwise, prevent 4 power stages of damage from the first attack performed against you.",
     "Set": "World Games Saga",
-    "index": "fh",
+    "GT": "No",
+	"index": "fh",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "998c67c7-e5bc-412c-8f21-e41ece4e8ea2.png"
   },
@@ -2109,7 +2257,8 @@
     "Limit per Deck": "1",
     "Text": "Once per game during your Non-Combat Step, you may search your Life Deck for a level 1 Ally and place it in play at 3 power stages above 0.",
     "Set": "World Games Saga",
-    "index": "fi",
+    "GT": "No",
+	"index": "fi",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c59d33e6-eff5-4e2a-a726-7ca055f438b6.png"
   },
@@ -2124,7 +2273,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: If Tapkar has not used any other personality powers this turn when entering Combat as the defender, remove the top 4 cards of your Life Deck from the game, draw 2 cards, and raise your anger 3 levels.",
     "Set": "World Games Saga",
-    "index": "fj",
+    "GT": "No",
+	"index": "fj",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f6946f06-11c5-4eee-8e99-937c03a8c09f.png"
   },
@@ -2139,7 +2289,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: If Tapkar has not used any other personality powers this turn when entering Combat as the defender, remove the top 6 cards of your Life Deck from the game, draw 3 cards, and raise your anger 4 levels.",
     "Set": "World Games Saga",
-    "index": "fk",
+    "GT": "No",
+	"index": "fk",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3c49d9aa-5982-43b0-a6e5-d28ab34495cb.png"
   },
@@ -2154,7 +2305,8 @@
     "Limit per Deck": "1",
     "Text": "(You cannot win with the Most Powerful Personality Victory.) Constant Combat Power: If Tapkar has not used any other personality powers this turn when entering Combat as the defender, remove the top 8 cards of your Life Deck from the game, draw 3 cards, and raise your anger 5 levels.",
     "Set": "World Games Saga",
-    "index": "fl",
+    "GT": "No",
+	"index": "fl",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "ae449914-db43-453d-98c3-d27b01b0bb49.png"
   },
@@ -2169,7 +2321,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. If \"Arqua's Arena\" is in play, raise Arqua to his highest power stage.",
     "Set": "World Games Saga",
-    "index": "fm",
+    "GT": "No",
+	"index": "fm",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "726fb78d-d0a3-4ae6-9ed1-e1918e0ec038.png"
   },
@@ -2184,7 +2337,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 4 power stages of damage. If \"Arqua's Arena\" is in play, you may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "fn",
+    "GT": "No",
+	"index": "fn",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "03b41383-2ad6-4fcc-a6e5-2e14d0653005.png"
   },
@@ -2199,7 +2353,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your physical attacks do +2 power stages of damage. If \"Arqua's Arena\" is in play, all of your attacks do an additional +3 power stages of damage.",
     "Set": "World Games Saga",
-    "index": "fo",
+    "GT": "No",
+	"index": "fo",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9efeadf8-1417-478b-999a-0d50a91f0fc2.png"
   },
@@ -2213,7 +2368,8 @@
     "Limit per Deck": "1",
     "Text": "Once per game during your \"Attacker Attacks\" phase, you may remove up to 2 Non-Combat cards in play from the game.",
     "Set": "World Games Saga",
-    "index": "fp",
+    "GT": "No",
+	"index": "fp",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "218ec79a-eeee-4642-a30d-8fc69a657144.png"
   },
@@ -2227,7 +2383,8 @@
     "Limit per Deck": "3",
     "Text": "Allies may not take control of Combat.",
     "Set": "World Games Saga",
-    "index": "fq",
+    "GT": "No",
+	"index": "fq",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "27d5d944-2638-40f8-be4d-4541038d6a60.png"
   },
@@ -2241,7 +2398,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. The first physical attack you perform in Combat does +1 power stage of damage for each card in your removed from the game pile, to a maximum of +10. You may only have 1 copy of this Drill in play at a time.",
     "Set": "World Games Saga",
-    "index": "fr",
+    "GT": "No",
+	"index": "fr",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "18815d5f-035d-4fce-8e58-d37d4c3d6a16.png"
   },
@@ -2256,7 +2414,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing 1 life card of damage for each Non-Combat card in play and in your discard pile. This must be the first attack you perform during Combat.",
     "Set": "World Games Saga",
-    "index": "fs",
+    "GT": "No",
+	"index": "fs",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7338e01c-2649-43b5-9194-9f270f27184a.png"
   },
@@ -2270,7 +2429,8 @@
     "Limit per Deck": "4",
     "Text": "Sensei Deck only. Energy attack doing 7 life cards of damage. If successful, name 3 different cards. Search your opponent's Life Deck for 1 copy of each of these cards and remove them from the game. If stopped, remove your discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "ft",
+    "GT": "No",
+	"index": "ft",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "396ab939-899e-4cdf-84bc-8026ef6761dc.png"
   },
@@ -2285,7 +2445,8 @@
     "Limit per Deck": "1",
     "Text": "Focused energy attack doing 1 life card of damage. If successful, remove the bottom 5 cards of your opponent's Life Deck from the game.",
     "Set": "World Games Saga",
-    "index": "fu",
+    "GT": "No",
+	"index": "fu",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "bdc77870-1e9b-4a99-940b-63c6f22a9192.png"
   },
@@ -2300,7 +2461,8 @@
     "Limit per Deck": "1",
     "Text": "You may search your Life Deck for up to 3 Vegeta Named cards and discard them. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "fv",
+    "GT": "No",
+	"index": "fv",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7aaae68f-f676-4587-91c6-52d660742180.png"
   },
@@ -2315,7 +2477,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 1 power stage of damage for every Vegeta Named card in your discard pile. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "fw",
+    "GT": "No",
+	"index": "fw",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "47aa086a-36a8-4961-bf48-26a74f3eda3e.png"
   },
@@ -2330,7 +2493,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, shuffle 3 Vegeta Named cards from your discard pile back into your Life Deck and lower your opponwnt's anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "fx",
+    "GT": "No",
+	"index": "fx",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4c0c1efc-7ce7-4034-bb00-f00069327253.png"
   },
@@ -2345,7 +2509,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Any Vegeta Named cards that say \"Remove from the game after use\" now say \"Discard after use\" instead.",
     "Set": "World Games Saga",
-    "index": "fy",
+    "GT": "No",
+	"index": "fy",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0c3adca6-b414-4329-b048-b5594a49c51d.png"
   },
@@ -2360,7 +2525,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If successful, search your Life Deck for Videl's level 1 and place her into play at 5 power stages above 0.",
     "Set": "World Games Saga",
-    "index": "fz",
+    "GT": "No",
+	"index": "fz",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c30b4b5d-4563-486c-85f3-b5a9a8863dad.png"
   },
@@ -2375,7 +2541,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Your Allies in play cannot be removed from the game. If Videl is in play as your Ally, your Allies power up 1 extra stage during the Power Up Step.",
     "Set": "World Games Saga",
-    "index": "g0",
+    "GT": "No",
+	"index": "g0",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "577cb61d-00a0-449a-b597-4d481b3f2cb0.png"
   },
@@ -2390,7 +2557,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 8 life cards of damage. Costs 3 power stages to perform. If Videl is in play as your Ally, shuffle any Allies in your discard pile back into your Life Deck.",
     "Set": "World Games Saga",
-    "index": "g1",
+    "GT": "No",
+	"index": "g1",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a96209cf-e26c-4a83-af14-1f41981aac77.png"
   },
@@ -2405,7 +2573,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 1 power stage of damage for each personality it play. Raise Gohan to his highest power stage. If Videl is in play as your Ally, place the top card of your discard pile on the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "g2",
+    "GT": "No",
+	"index": "g2",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4933f284-7363-401e-9eda-d06b72a02a61.png"
   },
@@ -2420,7 +2589,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When entering Combat, search your discard pile for a Non-Combat card, place it into your hand. Lower your opponent's anger 1 level.",
     "Set": "World Games Saga",
-    "index": "g3",
+    "GT": "No",
+	"index": "g3",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1cd9e47c-fd20-4e36-8d42-287cc922385b.png"
   },
@@ -2435,7 +2605,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: The first physical attack Goku performs does +1 power stages of damage for each Non-Combat card you have in play.",
     "Set": "World Games Saga",
-    "index": "g4",
+    "GT": "No",
+	"index": "g4",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a0e3dbf9-b83c-472b-881c-862b81c51eb9.png"
   },
@@ -2450,7 +2621,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 1 life card of damage for each Non-Combat card you have in play. If you declared a Tokui-Waza raise Goku to his highest power stage.",
     "Set": "World Games Saga",
-    "index": "g5",
+    "GT": "No",
+	"index": "g5",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d578d7aa-f0aa-438f-b4fd-beb377e25bbf.png"
   },
@@ -2465,7 +2637,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. If you declared a Tokui-Waza, search your Life Deck for a Freestyle Drill and place it in your hand.",
     "Set": "World Games Saga",
-    "index": "g6",
+    "GT": "No",
+	"index": "g6",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e0438bf3-5619-4c79-9384-ac3ddd793482.png"
   },
@@ -2480,7 +2653,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 power stages of damage. If stopped, raise Goten to his highest power stage.",
     "Set": "World Games Saga",
-    "index": "g7",
+    "GT": "No",
+	"index": "g7",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "278f9ebf-be2f-4602-86f9-5886f1ce5ea0.png"
   },
@@ -2495,7 +2669,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 life cards of damage. If successful, raise your anger 1 level. If you did not declare a Tokui-Waza, you may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "g8",
+    "GT": "No",
+	"index": "g8",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "001c785f-754d-4535-801d-fed41acab9b5.png"
   },
@@ -2510,7 +2685,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. Remove 2 cards in your discard pile from the game. If successful, draw the bottom 2 cards of your discard pile.",
     "Set": "World Games Saga",
-    "index": "g9",
+    "GT": "No",
+	"index": "g9",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "550d9f06-c712-4827-b9c4-56fa000d42e9.png"
   },
@@ -2525,7 +2701,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 7 power stages of damage. You must remove the top 2 cards of your discard pile from the game to perform this attack.",
     "Set": "World Games Saga",
-    "index": "gA",
+    "GT": "No",
+	"index": "gA",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4955776b-cfe3-4a66-8214-cc973d66ab01.png"
   },
@@ -2540,7 +2717,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If stopped, raise Kid Trunks to his highest power stage.",
     "Set": "World Games Saga",
-    "index": "gB",
+    "GT": "No",
+	"index": "gB",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "dc0aed7e-2780-4c7a-885d-39328f07b3e1.png"
   },
@@ -2555,7 +2733,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, raise your anger 1 level. If you declared a Tokui-Waza, you may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "gC",
+    "GT": "No",
+	"index": "gC",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f12d54dc-a7ed-4b49-bd85-9d49ac902f50.png"
   },
@@ -2570,7 +2749,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. Choose 2 cards in your discard pile and remove them from the game. If successful, draw the bottom 2 cards of your discard pile.",
     "Set": "World Games Saga",
-    "index": "gD",
+    "GT": "No",
+	"index": "gD",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3b849438-210d-4c43-ac93-97506f21878e.png"
   },
@@ -2585,7 +2765,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 7 life cards of damage. Discard the top 2 cards of your Life Deck. If successful, gain 2 power stages.",
     "Set": "World Games Saga",
-    "index": "gE",
+    "GT": "No",
+	"index": "gE",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e2a30dc8-cc88-4ce2-9dbd-caa485b01f66.png"
   },
@@ -2600,7 +2781,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 7 life cards of damage. If stopped, discard the top 3 cards of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "gF",
+    "GT": "No",
+	"index": "gF",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f2b70552-2a92-4769-80f5-769c21f4ab04.png"
   },
@@ -2615,7 +2797,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 9 power stages of damage. If successful, discard an Ally in play. If stopped, discard the top 3 cards of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "gG",
+    "GT": "No",
+	"index": "gG",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "845d2b18-309b-487c-9dca-1bcb761002b6.png"
   },
@@ -2630,7 +2813,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 10 power stages of damage. If successful, shuffle the bottom 3 cards of your discard pile back into your Life Deck. If stopped, discard the top 3 cards of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "gH",
+    "GT": "No",
+	"index": "gH",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "52701d0c-3f5e-4ed1-9480-5d11770f996c.png"
   },
@@ -2645,7 +2829,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 power stages of damage. If stopped, discard the top 2 cards of your Life Deck. If you declared a Tokui-Waza, this power may be used twice per Combat.",
     "Set": "World Games Saga",
-    "index": "gI",
+    "GT": "No",
+	"index": "gI",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "4fc3e018-c3ea-4e73-8674-37e91d6527b3.png"
   },
@@ -2660,7 +2845,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, discard the top card of your Life Deck. If it is a Physical Combat card, you may place it into your hand.",
     "Set": "World Games Saga",
-    "index": "gJ",
+    "GT": "No",
+	"index": "gJ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "abb1b482-ff91-496c-82ba-01df5ca94630.png"
   },
@@ -2675,7 +2861,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat as the attacker, choose up to 2 cards in your discard pile. Your opponent chooses one to be removed from the game, and the other is placed into your hand.",
     "Set": "World Games Saga",
-    "index": "gK",
+    "GT": "No",
+	"index": "gK",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "451106eb-0c24-4f2a-84bb-99d985ab3dc5.png"
   },
@@ -2690,7 +2877,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your Freestyle attacks do +1 life cards of damage. The first physical attack you perform during Combat becomes a focused physical attack.",
     "Set": "World Games Saga",
-    "index": "gL",
+    "GT": "No",
+	"index": "gL",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "83d2d656-7647-46c6-839c-5834d9517ac2.png"
   },
@@ -2705,7 +2893,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your Freestyle attacks do +2 life cards of damage.",
     "Set": "World Games Saga",
-    "index": "gM",
+    "GT": "No",
+	"index": "gM",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d268519c-a39b-4516-bcda-a0984823db34.png"
   },
@@ -2720,7 +2909,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +1 power stages of damage for every card in your hand.",
     "Set": "World Games Saga",
-    "index": "gN",
+    "GT": "No",
+	"index": "gN",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8a6fb5e7-1bf4-4c72-9424-2984c344c359.png"
   },
@@ -2735,7 +2925,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 6 life cards of damage. If successful and you declared a Tokui-Waza, skip your opponent's next \"Attacker Attacks\" phase.",
     "Set": "World Games Saga",
-    "index": "gO",
+    "GT": "No",
+	"index": "gO",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "0c07ff62-1cc0-4651-a733-5ed79e311d06.png"
   },
@@ -2750,7 +2941,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 8 power stages of damage. Remove a Non-Combat card in play from the game. You must be able to remove a Non-Combat card in play in order to use this power.",
     "Set": "World Games Saga",
-    "index": "gP",
+    "GT": "No",
+	"index": "gP",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9c2217f9-f73c-4801-9d02-5a0226226a00.png"
   },
@@ -2765,7 +2957,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. If you did not declare a Tokui-Waza, search your discard pile for a Martial Arts Styled card and shuffle it into your Life Deck.",
     "Set": "World Games Saga",
-    "index": "gQ",
+    "GT": "No",
+	"index": "gQ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "a16e8234-ccbc-45f6-a86d-e83c6c57c2b1.png"
   },
@@ -2780,7 +2973,8 @@
     "Limit per Deck": "1",
     "Text": "Place the bottom 3 cards of your discard pile at the bottom of your Life Deck.",
     "Set": "World Games Saga",
-    "index": "gR",
+    "GT": "No",
+	"index": "gR",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c555d91d-f198-4bee-b139-9900da1afd60.png"
   },
@@ -2795,7 +2989,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 8 life cards of damage. Remove 2 cards in your discard pile from the game. Gain 1 power stage for each remaining card in your discard pile.",
     "Set": "World Games Saga",
-    "index": "gS",
+    "GT": "No",
+	"index": "gS",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "2e029c17-d3a2-4bd6-a7c0-b78361110ef5.png"
   },
@@ -2810,7 +3005,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 8 life cards of damage. If you have no cards left in your discard pile the first time each combat you perform this attack, you may use this power twice per Combat. Lower your opponent's anger 3 levels.",
     "Set": "World Games Saga",
-    "index": "gT",
+    "GT": "No",
+	"index": "gT",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "cc80441b-b895-43c6-b53c-c113308d3d47.png"
   },
@@ -2825,7 +3021,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Any cards in your discard pile cannot be removed from the game.",
     "Set": "World Games Saga",
-    "index": "gU",
+    "GT": "No",
+	"index": "gU",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3c5888e6-d078-4ee8-b542-9cefe6cc4f4f.png"
   },
@@ -2840,7 +3037,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +2 power stages of damage. If your opponent is a Villain, this attack does +5 power stages of damage instead. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "gV",
+    "GT": "No",
+	"index": "gV",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8c35da60-d4ab-43b5-a8c1-c1a1a14ca187.png"
   },
@@ -2855,7 +3053,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. If you did not declare a Tokui-Waza, you may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "gW",
+    "GT": "No",
+	"index": "gW",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3d5d7031-ab68-4a16-be20-8733d96d9fa6.png"
   },
@@ -2870,7 +3069,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, remove the top card of your opponent's Life Deck from the game. If it is a Physical Combat card, your opponent's Main Personality loses 5 power stages.",
     "Set": "World Games Saga",
-    "index": "gX",
+    "GT": "No",
+	"index": "gX",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f13e5a3b-c22c-4fb8-ab66-e159990d3418.png"
   },
@@ -2885,7 +3085,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing 3 power stages of damage. Raise your anger 1 level. If successful, raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "gY",
+    "GT": "No",
+	"index": "gY",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "402cd5a0-dbd8-4266-9fae-36806bf47230.png"
   },
@@ -2899,7 +3100,8 @@
     "Limit per Deck": "3",
     "Text": "Goku or Majin Vegeta only. Use when entering Combat. Allies and Combat cards may not be played or used for the remainder of Combat. Raise Majin Vegeta and Goku to their highest power stage. Raise your anger 1 level.",
     "Set": "World Games Saga",
-    "index": "gZ",
+    "GT": "No",
+	"index": "gZ",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8686d8dd-6d25-4467-b6fc-8057bd36095c.png"
   },
@@ -2913,7 +3115,8 @@
     "Limit per Deck": "3",
     "Text": "Physical Attack doing +4 power stages of damage. If performed against a Majin, this attack does +7 power stages of damage instead. Lower your opponent's anger 2 levels.",
     "Set": "World Games Saga",
-    "index": "ga",
+    "GT": "No",
+	"index": "ga",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "26ef27cf-2ff8-49f4-8d2b-4b695db5b00b.png"
   },
@@ -2927,7 +3130,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. All of your physical attacks do +3 power stages of damage for the remainder of Combat. Draw a card. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "gb",
+    "GT": "No",
+	"index": "gb",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d3dd0a1c-5870-4bc8-aa46-c00fc601a345.png"
   },
@@ -2941,7 +3145,8 @@
     "Limit per Deck": "1",
     "Text": "Majin only. Attach this card to one of your opponent's perspnalities. When entering Combat, this personality loses 2 power stages and your Main Personality gains 2 power stages. Limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "gc",
+    "GT": "No",
+	"index": "gc",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e6d562c7-bb11-4078-8fe1-11a408dc3041.png"
   },
@@ -2955,7 +3160,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack. If successful, your opponent must pass during his next \"Attacker Attacks\" phase. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "gd",
+    "GT": "No",
+	"index": "gd",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f50f5dd9-0eff-463a-9ad8-2986c4a311f0.png"
   },
@@ -2970,7 +3176,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, look at the top 5 cards of your opponent's Life Deck and place them back in any order. Draw the bottom card of your discard pile.",
     "Set": "World Games Saga",
-    "index": "ge",
+    "GT": "No",
+	"index": "ge",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "718b7316-c3bb-4f1f-a4fb-33cf03112e40.png"
   },
@@ -2985,7 +3192,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. Costs 2 life cards to perform. If successful, discard all Allies in play. If performed against Goku, this is a focused physical attack.",
     "Set": "World Games Saga",
-    "index": "gf",
+    "GT": "No",
+	"index": "gf",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "e25e966f-b7b7-4cf1-899d-7ae630770b5f.png"
   },
@@ -2999,7 +3207,8 @@
     "Limit per Deck": "3",
     "Text": "All focused attacks do +1 power stages and +1 life cards of damage.",
     "Set": "World Games Saga",
-    "index": "gg",
+    "GT": "No",
+	"index": "gg",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "3a65d0c3-2f31-436c-8f52-939128976890.png"
   },
@@ -3014,7 +3223,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing 3 power stages of damage. If Goten is in play you may use this power twice per Combat.",
     "Set": "World Games Saga",
-    "index": "gh",
+    "GT": "No",
+	"index": "gh",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "991078d9-ba91-47d5-8a91-6b71456da073.png"
   },
@@ -3028,7 +3238,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack or energy attack performed by a Majin. This card can stop focused attacks performed by Majins. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "gi",
+    "GT": "No",
+	"index": "gi",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7ca9fe0a-5c59-49f6-9727-2e8b42e71979.png"
   },
@@ -3042,7 +3253,8 @@
     "Limit per Deck": "1",
     "Text": "Sensei Deck Only. Remove a Dragon Ball in play from the game. Limit 1 per deck. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "gj",
+    "GT": "No",
+	"index": "gj",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "101192cf-347e-422f-888b-041e0cffe744.png"
   },
@@ -3056,7 +3268,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Stops a physical or energy attack. This card can stop a focused attack. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "gk",
+    "GT": "No",
+	"index": "gk",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9728014a-0488-4cf3-8ab3-9834d878aef9.png"
   },
@@ -3070,7 +3283,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. When entering Combat, you may remove the bottom card of your opponent's discard pile from the game. If that card is a Freestyle card, gain 3 power stages.",
     "Set": "World Games Saga",
-    "index": "gl",
+    "GT": "No",
+	"index": "gl",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "ca659def-5121-4b12-8d62-6ed46931cddb.png"
   },
@@ -3084,7 +3298,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +3 power stages of damage. If you declared a Tokui-Waza and if your opponent declared an Orange Tokui-Waza, discard all Drills in play. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "gm",
+    "GT": "No",
+	"index": "gm",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "023a9784-0043-42e6-93c0-c3424fdcfd2c.png"
   },
@@ -3098,7 +3313,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 1 power stage of damage for each Non-Combat card your opponent has in play. If you declared a Tokui-Waza, this attack does 2 power stages of damage for each Non-Combat card your opponent has in play instead.",
     "Set": "World Games Saga",
-    "index": "gn",
+    "GT": "No",
+	"index": "gn",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "b3c89fb0-1a3d-4692-93c9-27af11a5b49b.png"
   },
@@ -3112,7 +3328,8 @@
     "Limit per Deck": "4",
     "Text": "Tapkar only. Physical attack doing 1 power stage of damage for each of your cards that is in your removed from the game pile. Remove from the game after use.",
     "Set": "World Games Saga",
-    "index": "go",
+    "GT": "No",
+	"index": "go",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9bf3b3a4-c7c2-411d-9557-7e388fec3e90.png"
   },
@@ -3126,7 +3343,8 @@
     "Limit per Deck": "4",
     "Text": "Videl only. Physical attack doing +5 power stages of damage. Lower your opponent's anger 3 levels. If your opponent's Main Personality is a villain, this attack does +8 power stages of damage instead.",
     "Set": "World Games Saga",
-    "index": "gp",
+    "GT": "No",
+	"index": "gp",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "c5841c72-8c38-468d-9a47-8b74a00a9d22.png"
   },
@@ -3141,7 +3359,8 @@
     "Limit per Deck": "1",
     "Text": "Raise or lower your or your opponent's anger by 1 or 2 levels.",
     "Set": "World Games Saga",
-    "index": "gq",
+    "GT": "No",
+	"index": "gq",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "98cee435-a4be-4e59-85e2-19302f816003.png"
   },
@@ -3156,7 +3375,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Capture a Dragon Ball immediately after damage is dealt from a physical attack you performed that does not use the Physical Attack Table.",
     "Set": "World Games Saga",
-    "index": "gr",
+    "GT": "No",
+	"index": "gr",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "5d086546-3226-4790-a746-7639a0390431.png"
   },
@@ -3170,7 +3390,8 @@
     "Limit per Deck": "1",
     "Text": "Villains only. Discard an Ally in play. Non-Combat cards may not be used for the remainder of Combat. Limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "gs",
+    "GT": "No",
+	"index": "gs",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f68eb14d-53bd-4953-a8a5-83fe0aa205dc.png"
   },
@@ -3184,7 +3405,8 @@
     "Limit per Deck": "1",
     "Text": "Once per Combat, you may prevent 2 power stages of damage from an attack.",
     "Set": "World Games Saga",
-    "index": "gt",
+    "GT": "No",
+	"index": "gt",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6b48e6b6-f8d8-4440-9bd6-d2db57f072a1.png"
   },
@@ -3199,7 +3421,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. If Jeice is your Main Personality, look at the bottom 3 cards of your discard pile. If you find a Level 1 Ally place it in play at 3 power stages above 0 and remove the bottom 2 cards of your discard pile from the game.",
     "Set": "World Games Saga",
-    "index": "gu",
+    "GT": "No",
+	"index": "gu",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "d79ecd7b-573f-422b-a039-1da48f93f294.png"
   },
@@ -3213,7 +3436,8 @@
     "Limit per Deck": "4",
     "Text": "Cell only. Physical attack doing +3 power stages of damage. If successful, discard one of your opponent’s Allies in play and your opponent’s Main Personality loses 1 power stage for each power stage the Ally was at above 0.",
     "Set": "World Games Saga",
-    "index": "gv",
+    "GT": "No",
+	"index": "gv",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "6b216522-d65c-4864-a176-74d25615c17b.png"
   },
@@ -3227,7 +3451,8 @@
     "Limit per Deck": "1",
     "Text": "The next attack you perform does +X power stages of damage. One of your personalities in play gains X power stages. X = number of Allies you have in play. Limit 1 per deck.",
     "Set": "World Games Saga",
-    "index": "gw",
+    "GT": "No",
+	"index": "gw",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "7b6e2584-9578-4c29-863f-ac2d026f6b35.png"
   },
@@ -3242,7 +3467,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All Physical Combat cards in your Life Deck with no Endurance have Endurance 2.",
     "Set": "World Games Saga",
-    "index": "gx",
+    "GT": "No",
+	"index": "gx",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "24868861-6d9c-4bd6-a33c-f70b7c144cbd.png"
   },
@@ -3257,7 +3483,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. If successful and the bottom card of your discard pile is a Goku Named card, you may draw that card into your hand.",
     "Set": "World Games Saga",
-    "index": "gy",
+    "GT": "No",
+	"index": "gy",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "1393926d-90b8-4cf3-90e0-d70b7d9c825b.png"
   },
@@ -3272,7 +3499,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack. If successful, all cards in your Life Deck with no Endurance have Endurance 1 for the remainder of Combat.",
     "Set": "World Games Saga",
-    "index": "gz",
+    "GT": "No",
+	"index": "gz",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "8bc0001f-0db3-4e19-9b7e-2c156e979760.png"
   },
@@ -3287,7 +3515,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Any attacks Vegeta performs that allow him to gain anger do +3 life cards of damage.",
     "Set": "World Games Saga",
-    "index": "h0",
+    "GT": "No",
+	"index": "h0",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9a07705b-8279-4fa8-b103-c085204eaba0.png"
   },
@@ -3302,7 +3531,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Hercule may play and use \"Villains only\" cards.",
     "Set": "World Games Saga",
-    "index": "h1",
+    "GT": "No",
+	"index": "h1",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "9bebaddd-b8d5-49fb-af33-da7619b7aa3e.png"
   },
@@ -3316,7 +3546,8 @@
     "Limit per Deck": "3",
     "Text": "Discard a Non-Combat card in play. Lower your opponent's anger 1 level. Gain 3 power stages.",
     "Set": "World Games Saga",
-    "index": "h2",
+    "GT": "No",
+	"index": "h2",
     "set_id": "e3be0e00-441e-4dea-b9ae-7577dba4a100",
     "image": "f9dbbded-99db-49d7-a5c4-15ff42e76f9a.png"
   }

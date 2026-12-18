@@ -8,7 +8,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 8 life cards of damage. Your opponent cannot use the Endurance on the first 2 life cards of damage from this attack. For the rest of Combat, your attacks from Android 17 Named cards do +2 life cards.",
     "Set": "Super 17 Saga",
-    "index": "V1",
+    "GT": "Yes",
+	"index": "V1",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f2a1f340-0b8d-4994-b5bd-a2aa69bc9b97.png"
   },
@@ -21,7 +22,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 9 life cards of damage. For the rest of Combat, your opponent cannot discard any of your Android 18 Named cards in play.",
     "Set": "Super 17 Saga",
-    "index": "V2",
+    "GT": "Yes",
+	"index": "V2",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "94065517-9c02-40b1-bde4-4eec89e07655.png"
   },
@@ -34,7 +36,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Once per Combat, if you use a Setup during your Attack Phase, your opponent skips his next Attack Phase.",
     "Set": "Super 17 Saga",
-    "index": "V3",
+    "GT": "Yes",
+	"index": "V3",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "b6e9121f-891b-4176-83e9-5d35303bb262.png"
   },
@@ -47,7 +50,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Discard 2 of your Non-Combat cards in play: For each Ally you have in play, you may play 2 Allies from your Discard Pile. These Allies can be a higher level than your MP, and they can skip levels when overlaying.",
     "Set": "Super 17 Saga",
-    "index": "V4",
+    "GT": "Yes",
+	"index": "V4",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fc87e493-41e6-4de5-8b8a-603ff6a7ddcf.png"
   },
@@ -60,7 +64,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Remove the bottom 5 cards in your opponent's Discard Pile from the game. If you removed 4 or fewer cards in this way, remove the rest of the 5 cards from the bottom of your opponent's Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "V5",
+    "GT": "Yes",
+	"index": "V5",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "d1a5e26f-ab9b-425e-b25a-8cfffcee17bf.png"
   },
@@ -73,7 +78,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +3 power stages of damage. If successful, your opponent discards X cards from his hand. X = Your MP's level - 2, to a minimum of 1.",
     "Set": "Super 17 Saga",
-    "index": "V6",
+    "GT": "Yes",
+	"index": "V6",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ef4e7616-1dda-4f60-8846-3224e5ffe3b8.png"
   },
@@ -86,7 +92,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Your opponent discards a card at random from his hand.",
     "Set": "Super 17 Saga",
-    "index": "V7",
+    "GT": "Yes",
+	"index": "V7",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "09b7919d-623c-4376-8bca-ce1fca5e7a92.png"
   },
@@ -99,7 +106,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 3: Energy attack doing 10 life cards of damage. Empower 3. If successful, discard 1 of your opponent's Allies or Non-Combat cards in play.",
     "Set": "Super 17 Saga",
-    "index": "V8",
+    "GT": "Yes",
+	"index": "V8",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f3eb4534-27cd-41a5-ac5d-52dd5b5b3cbb.png"
   },
@@ -112,7 +120,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 4: Energy attack doing 8 life cards of damage. For the rest of Combat, when you use a card to discard (or remove from the game) a card from your opponent's hand or Discard Pile, remove the top 3 cards of his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "V9",
+    "GT": "Yes",
+	"index": "V9",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "55451e4a-872a-4a57-982b-19fd1367cfc2.png"
   },
@@ -125,7 +134,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing 6 power stages of damage. Empower 4. Your opponent reveals his hand and discards any Setups in his hand. Remove the bottom 3 cards of your opponent's Discard Pile from the game.",
     "Set": "Super 17 Saga",
-    "index": "VA",
+    "GT": "Yes",
+	"index": "VA",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3f0eb388-f516-420b-b3f3-b189d8c75360.png"
   },
@@ -138,7 +148,8 @@
     "Limit per Deck": "3",
     "Text": "Stop a physical attack. For the rest of Combat, when you discard (or remove from the game) any cards from your opponent's Life Deck or hand, stop your opponent's next physical attack this Combat. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "VB",
+    "GT": "Yes",
+	"index": "VB",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "29ab1800-042b-4c09-b455-5bd096340125.png"
   },
@@ -151,7 +162,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 5: Energy attack doing 8 life cards of damage. Empower 4. If you have discarded (or removed from the game) a card from your opponent's hand or Life Deck for a card with \"Black Frieza's\" in the title and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "VC",
+    "GT": "Yes",
+	"index": "VC",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "a61df472-27ca-4dfa-9b04-1088e0ffc4f3.png"
   },
@@ -164,7 +176,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Physical attack doing +4 power stages of damage. Empower 4. For the rest of Combat, your other attacks again \"If successful, your opponent shuffles his hand into his Life Deck and draws 2 cards.\"",
     "Set": "Super 17 Saga",
-    "index": "VD",
+    "GT": "Yes",
+	"index": "VD",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "12117e40-dce7-4933-9210-1fd5f939a96c.png"
   },
@@ -177,7 +190,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +4 power stages of damage. For the rest of Combat when your opponent discards a non-Dragon Ball card, it is removed from the game instead.",
     "Set": "Super 17 Saga",
-    "index": "VE",
+    "GT": "Yes",
+	"index": "VE",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "88e771d4-b4ac-4f43-9bf5-fd900feca973.png"
   },
@@ -190,7 +204,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 4. (This card counts as 2 cards when discarded for your Mastery.) Choose 1 of your opponent's Allies. Your opponent shuffles the chosen Ally into his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "VF",
+    "GT": "Yes",
+	"index": "VF",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "8a624393-3498-40d6-af96-71e118336acf.png"
   },
@@ -203,7 +218,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +6 power stages of damage. If you have at least 3 Dragon Balls or Blue Setups in play under your control, search your Life Deck for a card with \"Blue Android 18's\" in the title and put it in your hand. If the card you search for is a Non-Combat card, you may play it instead.",
     "Set": "Super 17 Saga",
-    "index": "VG",
+    "GT": "Yes",
+	"index": "VG",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "4fbd83e7-9453-4f84-bc47-cdf8266210c9.png"
   },
@@ -216,7 +232,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 5: Energy attack doing 9 life cards of damage. Empower 5. For the rest of Combat, your opponent's card effects cannot discard (or remove from the game) any of your Setups in play.",
     "Set": "Super 17 Saga",
-    "index": "VH",
+    "GT": "Yes",
+	"index": "VH",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "6ae9da43-45b0-4cc9-8d40-b116e4d1f7bc.png"
   },
@@ -229,7 +246,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +5 power stages of damage. Empower 3. If successful, for the rest of Combat all cards with Endurance in your Life Deck have their Endurance increased by +2.",
     "Set": "Super 17 Saga",
-    "index": "VI",
+    "GT": "Yes",
+	"index": "VI",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "38ef4e0f-bf03-4c4b-ad1a-4742a4c7fd09.png"
   },
@@ -242,7 +260,8 @@
     "Limit per Deck": "3",
     "Text": "4: Energy attack doing 6 life cards of damage. Remain 1. Shuffle a Dragon Ball your opponent controls into its owner's Life Deck. If used by Majin Pui Pui, draw 2 cards, and life cards of damage from this attack are removed from the game instead of discarded.",
     "Set": "Super 17 Saga",
-    "index": "VJ",
+    "GT": "Yes",
+	"index": "VJ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "caea6916-0060-4580-8e9a-d24ecfe41804.png"
   },
@@ -255,7 +274,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 8 life cards of damage. Your attacks from Cell Named cards do +3 life cards for the rest of Combat.",
     "Set": "Super 17 Saga",
-    "index": "VK",
+    "GT": "Yes",
+	"index": "VK",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "44694404-d6e2-4401-8168-3d1fb74afbe2.png"
   },
@@ -268,7 +288,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 2: You may search your Life Deck for any Allies that can be played as an overlay and overlay those Allies.",
     "Set": "Super 17 Saga",
-    "index": "VL",
+    "GT": "Yes",
+	"index": "VL",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "9559df4a-9eae-4a6c-81f0-3b5c36767dd0.png"
   },
@@ -281,7 +302,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. (Use at the end of Combat.) If your MP is at his bottom 2 power stages and you have 2 Allies in play that did not take control of Combat this turn, shuffle 7 cards from your Discard Pile into your Life Deck. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "VM",
+    "GT": "Yes",
+	"index": "VM",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "925b838f-9393-4230-8b44-fefca9f39901.png"
   },
@@ -294,7 +316,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. Remain 2. This card cannot be used by a personality who has already used it this Combat.",
     "Set": "Super 17 Saga",
-    "index": "VN",
+    "GT": "Yes",
+	"index": "VN",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fb926f5f-6857-49fe-a995-74f6ca8b68ab.png"
   },
@@ -307,7 +330,8 @@
     "Limit per Deck": "1",
     "Text": "4: Energy attack doing 10 life cards of damage. For the rest of Combat, the power stages cost on your Frieza Named cards gain -3, to a minimum of 0.",
     "Set": "Super 17 Saga",
-    "index": "VO",
+    "GT": "Yes",
+	"index": "VO",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f9aa60a4-63be-4a10-8d12-d1e4b521a500.png"
   },
@@ -320,7 +344,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. (If this card is discarded from your hand by an opponent's card effect, draw 2 cards.) Physical attack doing 10 power stages of damage. Until your next turn, any cards in your hand, Discard Pile, and Life Deck cannot be discarded or removed from the game by card effects that aren't damage.",
     "Set": "Super 17 Saga",
-    "index": "VP",
+    "GT": "Yes",
+	"index": "VP",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "dd454e65-3ba5-4235-8bc8-8297f25b0a11.png"
   },
@@ -333,7 +358,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Discard 2 cards from your hand: For each Ally with Saiyan Heritage that you have in play that has not taken control of Combat this turn, you may search your Life Deck for a level 1 Ally and play it. Your Allies with Saiyan Heritage cannot take control of Combat for this turn.",
     "Set": "Super 17 Saga",
-    "index": "VQ",
+    "GT": "Yes",
+	"index": "VQ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "291318b0-3643-4ac5-9752-b3474171a62f.png"
   },
@@ -346,7 +372,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Attach this card to your opponent's MP. This card is discarded when your opponent deals at least 3 life cards of damage. While attached, your opponent's MP cannot advance a level.",
     "Set": "Super 17 Saga",
-    "index": "VR",
+    "GT": "Yes",
+	"index": "VR",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fd66d185-78f0-4650-ad63-8f90c5393037.png"
   },
@@ -359,7 +386,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 5: Energy attack doing 10 life cards of damage. Empower 5. Search your Discard Pile for up to 3 Energy Combat cards and put them on top of your Life Deck in any order. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "VS",
+    "GT": "Yes",
+	"index": "VS",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "5cc97013-f9a7-4b3c-947f-029671164f54.png"
   },
@@ -372,7 +400,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 11 life cards of damage. You may pay 4 power stages to have all of the life cards of damage from this attack be removed from the game instead of discarded.",
     "Set": "Super 17 Saga",
-    "index": "VT",
+    "GT": "Yes",
+	"index": "VT",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "16ebb48a-e998-44eb-b46b-0c74aeedcc60.png"
   },
@@ -385,7 +414,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Play any of your level 1 Allies that are in your Discard Pile.",
     "Set": "Super 17 Saga",
-    "index": "VU",
+    "GT": "Yes",
+	"index": "VU",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "efd969e3-a391-4c98-a36f-f4e1d0aa8817.png"
   },
@@ -398,7 +428,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Choose any number of your Allies. Add together the total number of power stages those Allies are above 0. For every 6 power stages in that sum, discard 1 of your opponent's Non-Combats in play. Discard those Allies.",
     "Set": "Super 17 Saga",
-    "index": "VV",
+    "GT": "Yes",
+	"index": "VV",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "78a0e629-1bff-4f26-a52e-1e5d783bcd5f.png"
   },
@@ -411,7 +442,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Play a Drill from your Discard Pile.",
     "Set": "Super 17 Saga",
-    "index": "VW",
+    "GT": "Yes",
+	"index": "VW",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "bd5969b1-87af-4884-b9ff-0d73772b918d.png"
   },
@@ -424,7 +456,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: When your opponent plays or captures a Dragon Ball, you may use the Dragon Ball after he has had a chance to use it even though you don't control it.",
     "Set": "Super 17 Saga",
-    "index": "VX",
+    "GT": "Yes",
+	"index": "VX",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "8c52e12b-5c65-409b-9aa8-82859654f9df.png"
   },
@@ -437,7 +470,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing 11 power stages of damage. The next time this turn that 1 of your Dragon Balls is discarded from your Life Deck, you may play it instead.",
     "Set": "Super 17 Saga",
-    "index": "VY",
+    "GT": "Yes",
+	"index": "VY",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ffe366da-1007-40a0-b1c6-34352fefe508.png"
   },
@@ -450,7 +484,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 4: Energy attack doing 9 power stages of damage. Empower 3. If the bottom 3 cards of your Discard Pile are Red Style cards, discard up to 5 Allies in play.",
     "Set": "Super 17 Saga",
-    "index": "VZ",
+    "GT": "Yes",
+	"index": "VZ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "1d4aa123-c1ad-4327-8f6d-e93dfdb00121.png"
   },
@@ -463,7 +498,8 @@
     "Limit per Deck": "3",
     "Text": "If you control a number of Dragon Balls equal to or greater than your opponent's MP's PUR, advance your MP 1 level.",
     "Set": "Super 17 Saga",
-    "index": "Va",
+    "GT": "Yes",
+	"index": "Va",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ce44a2b5-d4e8-4fe6-9998-8cf556a4c5f0.png"
   },
@@ -476,7 +512,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing 12 power stages of damage. If successful and the bottom 4 cards of your Discard Pile are Red Style cards, you may immediately play an Event without a Starburst from your Discard Pile.",
     "Set": "Super 17 Saga",
-    "index": "Vb",
+    "GT": "Yes",
+	"index": "Vb",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "bfa8af2d-c34a-46f4-b19a-9f097620a45b.png"
   },
@@ -489,7 +526,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing 9 power stages of damage. Empower 4. For the rest of Combat when you play or capture a Dragon Ball, you may use its power twice. The second time you use a Dragon Ball in this way, you do not get to draw any cards. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Vc",
+    "GT": "Yes",
+	"index": "Vc",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "41308e51-6151-4108-b792-6acc35ec9e8a.png"
   },
@@ -502,7 +540,8 @@
     "Limit per Deck": "3",
     "Text": "Capture a Dragon Ball. If used by the Ginyu Force, capture all Dragon Balls your opponent controls.",
     "Set": "Super 17 Saga",
-    "index": "Vd",
+    "GT": "Yes",
+	"index": "Vd",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ceb234e2-03ef-4e8e-b0a4-382ecff2a1f5.png"
   },
@@ -515,7 +554,8 @@
     "Limit per Deck": "3",
     "Text": "You may discard 1 of your opponent's Non-Combat cards for each Dragon Ball you control.",
     "Set": "Super 17 Saga",
-    "index": "Ve",
+    "GT": "Yes",
+	"index": "Ve",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "01f28a57-3d78-4976-90cd-bab8d7b7a075.png"
   },
@@ -528,7 +568,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 5: Energy attack doing 11 life cards of damage. Empower 4. If you control at least 3 Dragon balls or have 3 cards in your hand, search your Life Deck for a card with \"Red Cell's\" in the title and put it in your hand. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Vf",
+    "GT": "Yes",
+	"index": "Vf",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "d1ec21ae-9671-4577-b666-9c292eb523fe.png"
   },
@@ -541,7 +582,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Remove the top card of your opponent's Life Deck from the game.",
     "Set": "Super 17 Saga",
-    "index": "Vg",
+    "GT": "Yes",
+	"index": "Vg",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c5411936-c669-4808-aba1-8763b9500db2.png"
   },
@@ -554,7 +596,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. If successful and your MP is at least level 3, discard PAT Non-Combat cards in play.",
     "Set": "Super 17 Saga",
-    "index": "Vh",
+    "GT": "Yes",
+	"index": "Vh",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "be9c0564-e9dd-43af-9817-f0b9e41dd3d8.png"
   },
@@ -567,7 +610,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Saiyan Heritage only. 5: Energy attack doing 10 life cards of damage. If your opponent has not used a card in his Attack Phase this Combat or if your MP is level 3 or higher, search your Life Deck for a card with \"Saiyan Vegeta's\" in the title and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "Vi",
+    "GT": "Yes",
+	"index": "Vi",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "22eaf9f8-998d-4ca8-a248-703c3da10ef1.png"
   },
@@ -580,7 +624,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Raise your MP to its highest power stage. You may discard 1 of your opponent's Allies in play.",
     "Set": "Super 17 Saga",
-    "index": "Vj",
+    "GT": "Yes",
+	"index": "Vj",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e6d63b06-9807-4147-9e50-65f899873efc.png"
   },
@@ -593,7 +638,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Physical attack doing +5 power stages of damage. Empower 3. If your opponent has not used a card during an Attack Phase this Combat and your opponent is a Villain, triple the Base Damage of this attack.",
     "Set": "Super 17 Saga",
-    "index": "Vk",
+    "GT": "Yes",
+	"index": "Vk",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ddf772d0-23f6-491a-a6c5-2df6a69356e8.png"
   },
@@ -606,7 +652,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Stop an energy attack. For the rest of Combat, when your opponent skips an Attack Phase, he discards the top 2 cards of his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Vl",
+    "GT": "Yes",
+	"index": "Vl",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "676b95ff-d443-412a-b5aa-edabf1d08ec9.png"
   },
@@ -619,7 +666,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Stop a physical attack. If you performed a successful attack that was \"Saiyan Heritage only\" during your previous Attack Phase, search your Life Deck for \"Saiyan Gut Hammer\" and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "Vm",
+    "GT": "Yes",
+	"index": "Vm",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f2daf051-4cff-4279-95d6-2e55d211e3f5.png"
   },
@@ -632,7 +680,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. (The power stage cost of this card gains -2 power stages for each level above 1 the personality performing this attack is at.) Saiyan Heritage only. 12: Energy attack doing 20 life cards of damage.",
     "Set": "Super 17 Saga",
-    "index": "Vn",
+    "GT": "Yes",
+	"index": "Vn",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "53e61e13-d33c-4484-ad8f-d09191b8b806.png"
   },
@@ -645,7 +694,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. For the rest of Combat, you may remove 10 cards in your Discard Pile during your Attack Phase to advance your MP 1 level like it was your Power Up Step. When you advance a level in this way, capture a Dragon Ball.",
     "Set": "Super 17 Saga",
-    "index": "Vo",
+    "GT": "Yes",
+	"index": "Vo",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "07945492-18f0-46e4-ae87-e25b260f1b1f.png"
   },
@@ -658,7 +708,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Remove from the game any of your opponent's cards that are in play because of Remain. Your opponent cannot use any Remain effects until the end of his next turn. Any of your opponent's cards with Remain are still removed from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Vp",
+    "GT": "Yes",
+	"index": "Vp",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f8477dbc-78d1-4bf6-8147-c7712484698a.png"
   },
@@ -671,7 +722,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. Your attacks do +2 life cards for the rest of Combat, and your attacks from Vegeta Named cards do +4 life cards for the rest of Combat instead.",
     "Set": "Super 17 Saga",
-    "index": "Vq",
+    "GT": "Yes",
+	"index": "Vq",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "52cc3d7f-d5b7-4a0c-906a-bc7c4cd7d8c0.png"
   },
@@ -684,7 +736,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Stop any attack. For the rest of Combat, any life cards of damage your opponent's attacks deal are power stages instead until the personality taking the damage reaches the 0 power stage.",
     "Set": "Super 17 Saga",
-    "index": "Vr",
+    "GT": "Yes",
+	"index": "Vr",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "51de6b1d-9515-4ab8-a5c1-b13f289c81a3.png"
   },
@@ -697,7 +750,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: When entering Combat, search your Life Deck for an Android 17 Named card and put it in your hand. When you use another Android 17 Named card, shuffle an Android 17 named card in your Discard Pile into your Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Vs",
+    "GT": "Yes",
+	"index": "Vs",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ec450aee-c7fa-4da9-8e0e-c7086465cba8.png"
   },
@@ -710,7 +764,8 @@
     "Limit per Deck": "1",
     "Text": "4: Energy attack doing 13 life cards of damage. Remove from the game 3 cards in your opponent's Discard Pile. If stopped, search your Life Deck for an Android 17 Named card and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "Vt",
+    "GT": "Yes",
+	"index": "Vt",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "bd5cfa2b-62ce-4539-a74b-290be47260ed.png"
   },
@@ -723,7 +778,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Your opponent cannot discard your Android 18 Named cards in play. Attacks from your Android 18 Named cards do +7 life cards.",
     "Set": "Super 17 Saga",
-    "index": "Vu",
+    "GT": "Yes",
+	"index": "Vu",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "54626603-5b37-4ba4-b267-ba13c22c4574.png"
   },
@@ -736,7 +792,8 @@
     "Limit per Deck": "1",
     "Text": "4: Energy attack doing 2 power stages and 8 life cards of damage. For the rest of Combat, your opponent cannot discard any of your Android 18 Named cards in play. If stopped, the next energy attack you perform this Combat gains \"Remain 1\" or \"Remain +1\".",
     "Set": "Super 17 Saga",
-    "index": "Vv",
+    "GT": "Yes",
+	"index": "Vv",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "af76c468-0f0f-4eb7-a8fa-ca9221e2435e.png"
   },
@@ -749,7 +806,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Your Allies with \"Android\" or \"17\" in the title can take control of Combat even if your MP is 2 power stages above 0 or higher. Twice per Combat, if you use a Setup during your Attack Phase, your opponent skips his next Attack Phase.",
     "Set": "Super 17 Saga",
-    "index": "Vw",
+    "GT": "Yes",
+	"index": "Vw",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c851875a-3b3a-4421-ade7-c7d986a4f109.png"
   },
@@ -762,7 +820,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Once per Combat, you may search your Life Deck for an Ally with \"Android\" or \"17\" in the title and play it. Once per Combat, if you use a Setup during your Attack Phase, your opponent skips his next Attack Phase.",
     "Set": "Super 17 Saga",
-    "index": "Vx",
+    "GT": "Yes",
+	"index": "Vx",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "6de992df-4f77-470a-9093-a9ab8b32323d.png"
   },
@@ -775,7 +834,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Your opponent discards the top card of his Life Deck for each Dragon Ball you control. Your opponent cannot perform an attack during his next Attack Phase.",
     "Set": "Super 17 Saga",
-    "index": "Vy",
+    "GT": "Yes",
+	"index": "Vy",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f5c89b21-7922-46d9-bc66-672f9556f231.png"
   },
@@ -788,7 +848,8 @@
     "Limit per Deck": "3",
     "Text": "Prevent 9 life cards of damage from an energy attack. If you control at least 3 Dragon balls, search the top 5 cards of your Life Deck for a card with a Starburst and put it in your hand. Shuffle your Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Vz",
+    "GT": "Yes",
+	"index": "Vz",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "5922dde0-e3ee-40f0-a800-a3f2c2887ba3.png"
   },
@@ -801,7 +862,8 @@
     "Limit per Deck": "4",
     "Text": "Search your Life Deck for 2 cards with Starbursts and put them in your hand. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "W0",
+    "GT": "Yes",
+	"index": "W0",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3f8f0a7d-2b97-48e3-a144-7990aaa380e1.png"
   },
@@ -814,7 +876,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 4: Energy attack doing 10 life cards of damage. Empower 4. Choose for this attack do either do +2 life card for each Blue Non-Combat card you have in play, or to reveal the top card of your Life Deck and play that card if it's a Setup (if it's not a Setup, put it back).",
     "Set": "Super 17 Saga",
-    "index": "W1",
+    "GT": "Yes",
+	"index": "W1",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "2c39ab9d-9c2a-4969-a568-ee6fc9e06615.png"
   },
@@ -827,7 +890,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Prevent all power stages of damage from a physical attack. For the rest of Combat, your energy attacks do +4 life cards.",
     "Set": "Super 17 Saga",
-    "index": "W2",
+    "GT": "Yes",
+	"index": "W2",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "b00af91d-2916-469f-91c0-56f2b0375fc0.png"
   },
@@ -840,7 +904,8 @@
     "Limit per Deck": "3",
     "Text": "Prevent 2 power stages from your opponent's physical attacks. Prevent 2 life cards from your opponent's energy attacks.",
     "Set": "Super 17 Saga",
-    "index": "W3",
+    "GT": "Yes",
+	"index": "W3",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "75e912c1-c284-47c8-a650-00affc8c4d23.png"
   },
@@ -853,7 +918,8 @@
     "Limit per Deck": "1",
     "Text": "If you have Bulma and Vegeta in play, discard 1 of your opponent's Drills in play.",
     "Set": "Super 17 Saga",
-    "index": "W4",
+    "GT": "Yes",
+	"index": "W4",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3d6f8651-e7d8-4f15-9cee-415c7bbc462f.png"
   },
@@ -866,7 +932,8 @@
     "Limit per Deck": "1",
     "Text": "If you have Bulla and Vegeta in play, discard 1 of your opponent's Setups in play.",
     "Set": "Super 17 Saga",
-    "index": "W5",
+    "GT": "Yes",
+	"index": "W5",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f44cee05-1b0a-41ff-9fdc-37d7eb41cafd.png"
   },
@@ -879,7 +946,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 12 life cards of damage. For the rest of Combat, attacks from your other Cell Named cards do +6 life cards. The next attack you perform this Combat from a Cell Named card gains \"Remain 1.\"",
     "Set": "Super 17 Saga",
-    "index": "W6",
+    "GT": "Yes",
+	"index": "W6",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "1a9d2146-1285-4813-9fab-beae740941b9.png"
   },
@@ -892,7 +960,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 10 life cards of damage. For the rest of Combat, your attacks from Cell Named cards do +4 life cards, and the Endurance on your cards in your Life Deck gains +1.",
     "Set": "Super 17 Saga",
-    "index": "W7",
+    "GT": "Yes",
+	"index": "W7",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f3017be3-9378-4ded-ae48-91fc5a9ddff5.png"
   },
@@ -905,7 +974,8 @@
     "Limit per Deck": "1",
     "Text": "(Chi-Chi does not have to be in control of Combat to use this Constant Power.) Constant Power: When entering Combat, draw the bottom card of your Discard Pile if you have Gohan or Goten in play.",
     "Set": "Super 17 Saga",
-    "index": "W8",
+    "GT": "Yes",
+	"index": "W8",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fbd05153-0bd3-4926-807a-4191b1686dba.png"
   },
@@ -918,7 +988,8 @@
     "Limit per Deck": "1",
     "Text": "Place the bottom 4 cards of your Discard Pile at the bottom of your Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "W9",
+    "GT": "Yes",
+	"index": "W9",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c9800a43-462e-40ff-b2cf-1a5e56d3a8b7.png"
   },
@@ -931,7 +1002,8 @@
     "Limit per Deck": "1",
     "Text": "2: Energy attack doing 3 power stages and 11 life cards of damage. For the rest of Combat, when you perform an attack with a Frieza named card, your opponent discards 2 cards from his hand.",
     "Set": "Super 17 Saga",
-    "index": "WA",
+    "GT": "Yes",
+	"index": "WA",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "08f99b9f-c218-418a-b27f-dfe2227bca64.png"
   },
@@ -944,7 +1016,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 3 power stages and 10 life cards of damage. For the rest of Combat, your Frieza Named cards that perform attacks are put on top of your Life Deck after use instead of being discarded or removed from the game.",
     "Set": "Super 17 Saga",
-    "index": "WB",
+    "GT": "Yes",
+	"index": "WB",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "bfd49ff1-106c-4ea1-8393-dea133503391.png"
   },
@@ -957,7 +1030,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Once per Combat when an energy attack you perform deals at least 5 life cards, you may search your Life Deck for a Setup and place it when you would use any \"If successful\" effects.",
     "Set": "Super 17 Saga",
-    "index": "WC",
+    "GT": "Yes",
+	"index": "WC",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "0b078af8-1d66-425f-8010-41f44bde7d37.png"
   },
@@ -970,7 +1044,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Twice per Combat when you perform an attack, you may choose to triple any PAT on it if your opponent's MP is a Villain.",
     "Set": "Super 17 Saga",
-    "index": "WD",
+    "GT": "Yes",
+	"index": "WD",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3f1c130e-89e6-4fe4-89ce-b11f6a3826be.png"
   },
@@ -983,7 +1058,8 @@
     "Limit per Deck": "3",
     "Text": "For the rest of the turn, your opponent cannot redirect damage, play Allies, have his Allies take control of Combat and/or use his Allies Powers and Constant powers.",
     "Set": "Super 17 Saga",
-    "index": "WE",
+    "GT": "Yes",
+	"index": "WE",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "21ad3482-daf9-4f93-9f0c-adcea5d0d49f.png"
   },
@@ -996,7 +1072,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. (Use when entering Combat as the Defender.) Instead of rearranging the top 6 cards of your Life Deck and drawing 3 cards, you may choose 3 of the bottom 5 cards of your Discard Pile and draw them.",
     "Set": "Super 17 Saga",
-    "index": "WF",
+    "GT": "Yes",
+	"index": "WF",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "7cdc39af-8583-4c53-897a-409220390321.png"
   },
@@ -1009,7 +1086,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 10 life cards of damage. If you have Valese in play, you may remove a Non-Combat card in play from the game.",
     "Set": "Super 17 Saga",
-    "index": "WG",
+    "GT": "Yes",
+	"index": "WG",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "7a98dd73-0b4b-4449-94f5-aeb71cdaaf8e.png"
   },
@@ -1022,7 +1100,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Your attacks do +5 power stages if you performed an attack of a different type in your previous Attack Phase this Combat.",
     "Set": "Super 17 Saga",
-    "index": "WH",
+    "GT": "Yes",
+	"index": "WH",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e2073f61-de32-43a1-b091-1087d82b20bf.png"
   },
@@ -1035,7 +1114,8 @@
     "Limit per Deck": "1",
     "Text": "If you have Android 18 or Krillin in play, you may search your Life Deck for an Android 18 or Krillin Named card and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "WI",
+    "GT": "Yes",
+	"index": "WI",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "51fa4d2a-53c4-4717-aa36-30ab760f920c.png"
   },
@@ -1048,7 +1128,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. After your opponent has taken damage from your first successful energy attack each Combat, he discards one of his Setups in play.",
     "Set": "Super 17 Saga",
-    "index": "WJ",
+    "GT": "Yes",
+	"index": "WJ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "1e709cd4-a172-4bab-81d0-c91de8d73b1b.png"
   },
@@ -1061,7 +1142,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. If you have at least 4 Allies or Orange Drills in play, search your Life Deck for a card with \"Orange Android 17's\" in the title and put it in your hand. Your Non-Combats and Allies cannot be discarded for the rest of Combat.",
     "Set": "Super 17 Saga",
-    "index": "WK",
+    "GT": "Yes",
+	"index": "WK",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "67a71938-4358-45fb-a636-11d590f03afb.png"
   },
@@ -1074,7 +1156,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +4 power stages of damage. For the rest of Combat, when your opponent uses a card with Remain, his card loses the Remain and the next Combat card you use this Combat gains that Remain.",
     "Set": "Super 17 Saga",
-    "index": "WL",
+    "GT": "Yes",
+	"index": "WL",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "b5c21b48-efc9-4975-a095-8a62abbfaca5.png"
   },
@@ -1087,7 +1170,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When your MP performs an energy attack, you may have him pay 6 or more power stages to make your opponent discard a card from his hand to defend against the attack.",
     "Set": "Super 17 Saga",
-    "index": "WM",
+    "GT": "Yes",
+	"index": "WM",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "52aab63a-69c8-4f3f-b8f4-23465d458e4f.png"
   },
@@ -1100,7 +1184,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 3: Energy attack doing 9 life cards of damage. Empower 3. If successful, you may play a Drill from your Discard Pile and gain 3 power stages.",
     "Set": "Super 17 Saga",
-    "index": "WN",
+    "GT": "Yes",
+	"index": "WN",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "642cad54-d431-4852-b4dd-df451866c4a7.png"
   },
@@ -1113,7 +1198,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Any of your physical attacks performed against a Villain do +4 power stages.",
     "Set": "Super 17 Saga",
-    "index": "WO",
+    "GT": "Yes",
+	"index": "WO",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fdfc71d3-42bf-4293-ade9-d4e1a178bb2e.png"
   },
@@ -1126,7 +1212,8 @@
     "Limit per Deck": "1",
     "Text": "3: Energy attack doing 9 power stages of damage. If successful, stop the next energy attack your opponent performs this Combat.",
     "Set": "Super 17 Saga",
-    "index": "WP",
+    "GT": "Yes",
+	"index": "WP",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "1217a261-a18c-44c5-9c7a-fc584dd45244.png"
   },
@@ -1139,7 +1226,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Your opponent plays with his hand face-up on the table. When your opponet plays or captures a Dragon Ball, you may use the Dragon Ball after he has had a chance to use it.",
     "Set": "Super 17 Saga",
-    "index": "WQ",
+    "GT": "Yes",
+	"index": "WQ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "331ba61a-105e-4199-b8bc-dceac850c0e2.png"
   },
@@ -1152,7 +1240,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Your opponent plays with his hand face-up on the table. When your opponent plays or captures a Dragon Ball, you may use the Dragon Ball after he has had a chance to use its power. Your attacks gain \"If successful, increase the Endurance of the cards in your Life Deck by +2 for the rest of Combat.\"",
     "Set": "Super 17 Saga",
-    "index": "WR",
+    "GT": "Yes",
+	"index": "WR",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "8917fe62-b28e-4c94-83dc-e6d1f3f2c993.png"
   },
@@ -1165,7 +1254,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. If you declared a Tokui-Waza, search your Life Deck for a Dragon Ball and play it. For the rest of Combat, all your opponent's personalities' PURs gain +1 for each Dragon Ball you control. You cannot use Red Cell's Evil Plans again this turn. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "WS",
+    "GT": "Yes",
+	"index": "WS",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "06405af6-5bba-4924-9bae-f0a1d1ad4ad2.png"
   },
@@ -1178,7 +1268,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. All of your Red Style attacks do +3 life cards.",
     "Set": "Super 17 Saga",
-    "index": "WT",
+    "GT": "Yes",
+	"index": "WT",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "05141cbc-b3b4-4931-90b5-ded01281aa74.png"
   },
@@ -1191,7 +1282,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. If your MP's PUR is greater than the PUR of your opponent's MP, your Dragon Balls cannot be captured because of damage dealt.",
     "Set": "Super 17 Saga",
-    "index": "WU",
+    "GT": "Yes",
+	"index": "WU",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e7243f90-a08b-49b9-853c-4324d1f3db0c.png"
   },
@@ -1204,7 +1296,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. You may remove 4 fewer cards in your Discard Pile from the game to advance a personality level.",
     "Set": "Super 17 Saga",
-    "index": "WV",
+    "GT": "Yes",
+	"index": "WV",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fe32e144-d45a-4aaa-9fe9-f9eb3caada0a.png"
   },
@@ -1217,7 +1310,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Physical attack doing +4 power stages of damage. If successful, remove 1 of your opponent's Non-Combat cards in play from the game.",
     "Set": "Super 17 Saga",
-    "index": "WW",
+    "GT": "Yes",
+	"index": "WW",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3cf5c3b5-0f54-4ae7-b7a3-7f4817df3096.png"
   },
@@ -1230,7 +1324,8 @@
     "Limit per Deck": "1",
     "Text": "(Super Android 17 isn't Android 17.) Constant Power: You do not remove cards from the game when using their Endurance against energy attacks. After taking damage from an energy attack, remove 7 cards in your MP 1 level.",
     "Set": "Super 17 Saga",
-    "index": "WX",
+    "GT": "Yes",
+	"index": "WX",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "83ebc5b7-7ac1-455c-853b-1909e076cc55.png"
   },
@@ -1243,7 +1338,8 @@
     "Limit per Deck": "1",
     "Text": "(Super Android 17 isn't Android 17.) Constant Power: If this personality is your MP, you may use your MP's lower level Powers and Constant Powers. The power stage cost of your cards gains - X power stages. X = your MP's level.",
     "Set": "Super 17 Saga",
-    "index": "WY",
+    "GT": "Yes",
+	"index": "WY",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "512ea0db-7994-4730-ba26-1c7c2b61493d.png"
   },
@@ -1256,7 +1352,8 @@
     "Limit per Deck": "1",
     "Text": "(Super Android 17 isn't Android 17.) Constant Power: If this personality is your MP, you may use your MP's level 1 power or Constant Power. Your attacks do +3 power stages.",
     "Set": "Super 17 Saga",
-    "index": "WZ",
+    "GT": "Yes",
+	"index": "WZ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "17d120e0-4d29-40d6-b44b-9b978a91b3c9.png"
   },
@@ -1269,7 +1366,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 3. 4: Energy attack doing 12 life cards of damage.",
     "Set": "Super 17 Saga",
-    "index": "Wa",
+    "GT": "Yes",
+	"index": "Wa",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c9935ecf-7bea-4ef3-ac05-8ed364d7173b.png"
   },
@@ -1282,7 +1380,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 4: Energy attack doing 7 life cards of damage. Empower 4. For the rest of Combat, when you use the Empower on an attack, the text following the Empower is not deleted.",
     "Set": "Super 17 Saga",
-    "index": "Wb",
+    "GT": "Yes",
+	"index": "Wb",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3be21ac0-023c-4e78-aa91-a36cad1e5fcf.png"
   },
@@ -1295,7 +1394,8 @@
     "Limit per Deck": "1",
     "Text": "Stop an energy attack. Your opponent's energy attacks cost +3 power stages to perform for the rest of Combat.",
     "Set": "Super 17 Saga",
-    "index": "Wc",
+    "GT": "Yes",
+	"index": "Wc",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c11ea9aa-5582-407a-82eb-2a57fb3e55e9.png"
   },
@@ -1308,7 +1408,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: Once per Combat when you perform an attack with a Vegeta Named card, you may Double the Base Damage of that attack by discarding either 1 card from your hand or 1 of your Non-Combat cards in play.",
     "Set": "Super 17 Saga",
-    "index": "Wd",
+    "GT": "Yes",
+	"index": "Wd",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c6cbf702-3e0a-43d0-9cb1-5b761fd470a8.png"
   },
@@ -1321,7 +1422,8 @@
     "Limit per Deck": "1",
     "Text": "4: Energy attack doing 12 life cards of damage. Search your deck for a Vegeta Named card and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "We",
+    "GT": "Yes",
+	"index": "We",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "0e2aa0c0-d0bc-47b9-8b39-065b4b7cb0fd.png"
   },
@@ -1334,7 +1436,8 @@
     "Limit per Deck": "1",
     "Text": "If you have Gohan in play, your opponent discards the top 5 cards of his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Wf",
+    "GT": "Yes",
+	"index": "Wf",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "a0c00be9-f7bb-4906-adb1-02880b4c441e.png"
   },
@@ -1347,7 +1450,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Villains only. 4: Energy attack doing 10 life cards of damage. Empower 5. This attack cannot be affected by your opponent's personality powers. If used by Android 19 or Majin Pui Pui, remove 2 of your opponent's Non-Combat cards in play from the game.",
     "Set": "Super 17 Saga",
-    "index": "Wg",
+    "GT": "Yes",
+	"index": "Wg",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "10c7eaa5-8af5-435e-a33c-b3e582747ea9.png"
   },
@@ -1360,7 +1464,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +6 power stages of damage. For the rest of Combat, any of your opponent's effects that prevent damage (except Endurance) prevent 5 less power stages and 5 less life cards of damage.",
     "Set": "Super 17 Saga",
-    "index": "Wh",
+    "GT": "Yes",
+	"index": "Wh",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "77505699-e095-4ad0-adc3-76387c9d1bea.png"
   },
@@ -1373,7 +1478,8 @@
     "Limit per Deck": "3",
     "Text": "Stop any attack. Remove the top 4 cards of your opponent's Discard Pile from the game. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Wi",
+    "GT": "Yes",
+	"index": "Wi",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "2a782d42-ad09-46e6-ba5b-75178a4a77a8.png"
   },
@@ -1386,7 +1492,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Look at the bottom 6 cards of your Life Deck and choose up to 3 cards and set them aside. Shuffle your Life Deck, and then put the chosen cards on top of your Life Deck in any order. Your opponent discards a card from his hand.",
     "Set": "Super 17 Saga",
-    "index": "Wj",
+    "GT": "Yes",
+	"index": "Wj",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "3afc494b-c3e6-46e8-afb3-dd39de528b40.png"
   },
@@ -1399,7 +1506,8 @@
     "Limit per Deck": "3",
     "Text": "Gain 5 power stages. For the rest of Combat, when you use a Black Style card to discard (or remove from the game) any cards from your opponent's hand, your opponent discards the top 2 cards of his Life Deck and you gain 2 power stages.",
     "Set": "Super 17 Saga",
-    "index": "Wk",
+    "GT": "Yes",
+	"index": "Wk",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e60184ba-61e7-4e71-b131-aa2618fafa60.png"
   },
@@ -1412,7 +1520,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Your opponent cannot capture any of your Dragon Balls if you have discarded (or removed from the game) a card from his Life Deck earlier this turn with an effect that isn't damage.",
     "Set": "Super 17 Saga",
-    "index": "Wl",
+    "GT": "Yes",
+	"index": "Wl",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "00cf157f-4b94-46c4-8bb3-d61273bb18b2.png"
   },
@@ -1425,7 +1534,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. At the end of each player's turn, that player must discard an amount of cards from the top of his Life Deck equal to the PUR of his MP.",
     "Set": "Super 17 Saga",
-    "index": "Wm",
+    "GT": "Yes",
+	"index": "Wm",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "2c613445-8059-433b-bbb8-0c1f97e13119.png"
   },
@@ -1438,7 +1548,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When you use a Black Style card besides this Drill to discard (or remove from the game) any cards from your opponent's Life Deck, your opponent discards an additional card from the top of his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Wn",
+    "GT": "Yes",
+	"index": "Wn",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e74040fc-2ce2-445d-b9fa-5071378d14cd.png"
   },
@@ -1451,7 +1562,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. For the rest of Combat, all of your Blue Style attacks do +4 life cards.",
     "Set": "Super 17 Saga",
-    "index": "Wo",
+    "GT": "Yes",
+	"index": "Wo",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "4dc25ffb-00fe-4981-b42d-011328432f4e.png"
   },
@@ -1464,7 +1576,8 @@
     "Limit per Deck": "3",
     "Text": "For the rest of Combat, prevent 8 power stages and 8 life cards of damage from your opponent's attacks, and when you prevent all the damage from an attack, you may play a Non-Combat card from your hand. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Wp",
+    "GT": "Yes",
+	"index": "Wp",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "4b757da0-a6dc-4efa-869d-8e32c618ecef.png"
   },
@@ -1477,7 +1590,8 @@
     "Limit per Deck": "3",
     "Text": "For the rest of Combat, prevent 8 power stages and 8 life cards of damage from your opponent's attacks, and your opponent cannot capture any Dragon Balls you control. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Wq",
+    "GT": "Yes",
+	"index": "Wq",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "b71dfc50-064b-4f19-a57b-4c763fb20f81.png"
   },
@@ -1490,7 +1604,8 @@
     "Limit per Deck": "3",
     "Text": "Prevent 8 power stages or 8 life cards of damage from an attack. Remain 1.",
     "Set": "Super 17 Saga",
-    "index": "Wr",
+    "GT": "Yes",
+	"index": "Wr",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "6dff939e-9dbe-4a0b-bdd1-9ad94a216677.png"
   },
@@ -1503,7 +1618,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. All of your energy attacks do +4 life cards.",
     "Set": "Super 17 Saga",
-    "index": "Ws",
+    "GT": "Yes",
+	"index": "Ws",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "07fb148f-76b2-4dec-8dbf-595399ce4cc3.png"
   },
@@ -1516,7 +1632,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Discard the top card of your Life Deck. If it's a Non-Combat or Dragon ball, play it.",
     "Set": "Super 17 Saga",
-    "index": "Wt",
+    "GT": "Yes",
+	"index": "Wt",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "80ed7b4b-dbac-4751-9c27-d64879d85919.png"
   },
@@ -1529,7 +1646,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Constant Power: Your MP's PUR gains +1 for each Blue Setup card you have in play.",
     "Set": "Super 17 Saga",
-    "index": "Wu",
+    "GT": "Yes",
+	"index": "Wu",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f12fa5e0-00ed-488c-a33b-aaa1fa73538c.png"
   },
@@ -1542,7 +1660,8 @@
     "Limit per Deck": "4",
     "Text": "Heroes only. Physical attack doing 7 power stages of damage. If used against a Villain this card gains \"Remain 1\" and does +5 life cards. If used by Chi-Chi, this card is shuffled into your Life Deck after its final Remain is used.",
     "Set": "Super 17 Saga",
-    "index": "Wv",
+    "GT": "Yes",
+	"index": "Wv",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "38637d88-0d03-4c70-8860-076f11d24a81.png"
   },
@@ -1555,7 +1674,8 @@
     "Limit per Deck": "3",
     "Text": "2: Discard a Drill in play. If used by Saibaimen, then for the rest of Combat any attacks your Saibaimen perform do +10 power stages. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "Ww",
+    "GT": "Yes",
+	"index": "Ww",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "5e9b6825-595a-44dc-ac48-2c5c96dde2a3.png"
   },
@@ -1568,7 +1688,8 @@
     "Limit per Deck": "1",
     "Text": "(Use when you would lose the game.) Your opponent's victory is postponed until the start of your next turn. Recheck the victory conditions at that time. Remove from the game after use. Limit 1 per deck.",
     "Set": "Super 17 Saga",
-    "index": "Wx",
+    "GT": "Yes",
+	"index": "Wx",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "68d5f03a-2ee0-4f01-8d3d-02796d285210.png"
   },
@@ -1581,7 +1702,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Your MP's PUR gains +2. When entering Combat, you may shuffle a card with Empower from your hand into your Life Deck to have all of your attacks do +X life cards of damage for the rest of Combat. X = the Empower of the shuffled card.",
     "Set": "Super 17 Saga",
-    "index": "Wy",
+    "GT": "Yes",
+	"index": "Wy",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "907f92ba-3564-49fd-9675-550f8c2112bf.png"
   },
@@ -1594,7 +1716,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Physical attack doing +6 power stages of damage. If successful, you may discard up to 6 cards from the top of your Life Deck to make your opponent discard the same number of cards from the top of his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Wz",
+    "GT": "Yes",
+	"index": "Wz",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "17896321-35c2-4fcf-b286-084848debf9b.png"
   },
@@ -1607,7 +1730,8 @@
     "Limit per Deck": "3",
     "Text": "2: Discard a Setup in play. If used by Nappa, then remove up to 3 of your opponent's Setups and Allies from the game. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "X0",
+    "GT": "Yes",
+	"index": "X0",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "4647002c-0ee3-4095-9f2f-286d728a8a1e.png"
   },
@@ -1620,7 +1744,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Play an Ally of any level from your Discard Pile.",
     "Set": "Super 17 Saga",
-    "index": "X1",
+    "GT": "Yes",
+	"index": "X1",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "bc451f69-b04b-461d-b7cb-f23921073bbe.png"
   },
@@ -1633,7 +1758,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 4: Energy attack doing 10 life cards of damage. Empower 3. If successful, search your Life Deck for 2 different Orange Style Drills and play them. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "X2",
+    "GT": "Yes",
+	"index": "X2",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "39323140-0d15-4c44-8cb1-949601a9b760.png"
   },
@@ -1646,7 +1772,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 4: Energy attack doing 10 life cards of damage. You may pay any amount of power stages. For each power stage paid, this personality gains 1 power stage at the end of Combat, and your opponent's MP immediately loses 1 power stage, to a minimum of 0.",
     "Set": "Super 17 Saga",
-    "index": "X3",
+    "GT": "Yes",
+	"index": "X3",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "fe9ced71-0986-4fd9-9230-1b94367005ad.png"
   },
@@ -1659,7 +1786,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Once per turn during your Attack Phase, you may discard 1 of your Allies in play to search your Life Deck for an Ally and play it at 3 power stages above 0.",
     "Set": "Super 17 Saga",
-    "index": "X4",
+    "GT": "Yes",
+	"index": "X4",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "7846ea80-840b-4dd1-880a-c55e2901f64a.png"
   },
@@ -1672,7 +1800,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. If you have no cards in your hand at the end of your Rejuvenation Step, you may immediately play a Drill from your Discard Pile.",
     "Set": "Super 17 Saga",
-    "index": "X5",
+    "GT": "Yes",
+	"index": "X5",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "8bb05fa7-cafb-4fd7-95f8-726069281caa.png"
   },
@@ -1685,7 +1814,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Stop any attack. Remain 3. For the rest of Combat, this card cannot be used by a personality that has already used it unless you have 4 Orange Drills in play.",
     "Set": "Super 17 Saga",
-    "index": "X6",
+    "GT": "Yes",
+	"index": "X6",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "1d99391b-b78f-4587-b5da-c92f492bb634.png"
   },
@@ -1698,7 +1828,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Your MP's PUR gains +1 for each of your other Orange Style Drills in play.",
     "Set": "Super 17 Saga",
-    "index": "X7",
+    "GT": "Yes",
+	"index": "X7",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "df7c5a2d-cb5f-41fd-b143-6fee6ac52821.png"
   },
@@ -1711,7 +1842,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. All of your attacks do +2 life cards.",
     "Set": "Super 17 Saga",
-    "index": "X8",
+    "GT": "Yes",
+	"index": "X8",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "dc7a80bf-bf18-4a4f-8285-6285dbdcbbbb.png"
   },
@@ -1724,7 +1856,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Physical attack doing +3 power stages. For the rest of Combat, all of your physical attacks do +4 power stages. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "X9",
+    "GT": "Yes",
+	"index": "X9",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "feba0ba6-ab41-48d0-9e46-3cfa4d4dbdf7.png"
   },
@@ -1737,7 +1870,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 9 life cards of damage. If successful, you do not discard cards from your hand during this turn's Rejuvenation Step.",
     "Set": "Super 17 Saga",
-    "index": "XA",
+    "GT": "Yes",
+	"index": "XA",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "dfb7b519-98f4-4a4e-8d9c-faa85edc8e3f.png"
   },
@@ -1750,7 +1884,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Physical attack doing 10 power stages of damage. Discard any amount of cards from your hand. This attack does +X life cards. X = the total Endurance on all of the cards discarded in this way, to a max of 15.",
     "Set": "Super 17 Saga",
-    "index": "XB",
+    "GT": "Yes",
+	"index": "XB",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ed11f742-335a-4ae2-9b94-9996046469de.png"
   },
@@ -1763,7 +1898,8 @@
     "Limit per Deck": "3",
     "Text": "Stop any attack. If all the cards in your Discard Pile are Red Style cards, this card gains \"Remain 1,\" and you may remove any cards in your Discard Pile from the game.",
     "Set": "Super 17 Saga",
-    "index": "XC",
+    "GT": "Yes",
+	"index": "XC",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "6b79fb0c-c538-4354-a8b2-4de7059d8fa7.png"
   },
@@ -1776,7 +1912,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. You may shuffle 3 Allies you control into their owner's Life Deck(s) to advance your MP 1 level.",
     "Set": "Super 17 Saga",
-    "index": "XD",
+    "GT": "Yes",
+	"index": "XD",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "00c415ed-bd19-4492-b231-f009f6ee4ed8.png"
   },
@@ -1789,7 +1926,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Physical attack doing 11 power stages of damage. Until the end of your next turn, your opponent's MP's PUR gains -3.",
     "Set": "Super 17 Saga",
-    "index": "XE",
+    "GT": "Yes",
+	"index": "XE",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "55e4187d-7f40-4a2f-9dc5-f3f3c7e9a586.png"
   },
@@ -1802,7 +1940,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. (Use when entering Combat as the Defender.) Your opponet skips his first Attack Phase this turn. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "XF",
+    "GT": "Yes",
+	"index": "XF",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "26488390-99ee-479d-aa10-790f7789660d.png"
   },
@@ -1815,7 +1954,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 3: Energy attack doing 7 life cards of damage. Your opponent skips his next Attack Phase.",
     "Set": "Super 17 Saga",
-    "index": "XG",
+    "GT": "Yes",
+	"index": "XG",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "867ec3a6-1f32-4fa9-b8f0-e808ab7baef3.png"
   },
@@ -1828,7 +1968,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +6 power stages of damage. Until the end of your next turn, search your Life Deck for X Drills and play them when your MP advances a personality level. X = Your MP's level when this card was used.",
     "Set": "Super 17 Saga",
-    "index": "XH",
+    "GT": "Yes",
+	"index": "XH",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "9aca9e87-fb17-4402-a34f-081d8990ed13.png"
   },
@@ -1841,7 +1982,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Your opponent's MP loses 6 power stages, to a minimum of 0.",
     "Set": "Super 17 Saga",
-    "index": "XI",
+    "GT": "Yes",
+	"index": "XI",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "f349ea75-e706-4384-bbc7-9abd5e44d05d.png"
   },
@@ -1854,7 +1996,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +5 power stages of damage. If successful and you performed an attack in your previous Attack Phase this Combat, discard 1 Setup and 1 Ally in play.",
     "Set": "Super 17 Saga",
-    "index": "XJ",
+    "GT": "Yes",
+	"index": "XJ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "b72e5981-5ab2-4f56-9842-361f651c82fa.png"
   },
@@ -1867,7 +2010,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Saiyan Heritage only. Physical attack doing +5 power stages of damage. If your opponent has not used a card in his Attack Phase this Combat, double the Base Damage of the next physical attack you perform this Combat.",
     "Set": "Super 17 Saga",
-    "index": "XK",
+    "GT": "Yes",
+	"index": "XK",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "dea9121d-db6c-4711-bac5-5511195e59f3.png"
   },
@@ -1880,7 +2024,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing +2 power stages of damage. Raise your MP to his highest power stage. If successful and your MP is at least level 3, Endurance on all your opponent's cards gain -2 for the rest of Combat.",
     "Set": "Super 17 Saga",
-    "index": "XL",
+    "GT": "Yes",
+	"index": "XL",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "b4e67af1-c4c5-4574-9fcc-d2daf27f842d.png"
   },
@@ -1893,7 +2038,8 @@
     "Limit per Deck": "1",
     "Text": "(Super Android 17 isn't Android 17.) Constant Power: If this personality is your MP, you may use your MP's lower level Powers and Constant Powers. Your energy attacks do +X life cards. X = the number of cards in your hand.",
     "Set": "Super 17 Saga",
-    "index": "XM",
+    "GT": "Yes",
+	"index": "XM",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "8b253784-79c2-4202-96b5-b8663e5a0369.png"
   },
@@ -1906,7 +2052,8 @@
     "Limit per Deck": "4",
     "Text": "Stops an energy attack. Remain 100. While this card is in play, the Base Damage from attacks performed against you are doubled. Unless your MP is Super Android 17, limit 1 per deck.",
     "Set": "Super 17 Saga",
-    "index": "XN",
+    "GT": "Yes",
+	"index": "XN",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "bd186e34-62dd-405c-9231-b1031b5031df.png"
   },
@@ -1919,7 +2066,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Stop an energy attack. The next attack you perform this Combat does +6 life cards. Gain 3 power stages.",
     "Set": "Super 17 Saga",
-    "index": "XO",
+    "GT": "Yes",
+	"index": "XO",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c215fec7-c03f-46ba-bdbd-a98bd7c96ea7.png"
   },
@@ -1932,7 +2080,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. Stop the next energy attack your opponent performs this Combat.",
     "Set": "Super 17 Saga",
-    "index": "XP",
+    "GT": "Yes",
+	"index": "XP",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "236d34a8-d844-47ef-a2b0-d1a3f073cdd8.png"
   },
@@ -1945,7 +2094,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. If used by Zarbon or Dodoria, this attack is unstoppable and damage from this attack cannot be prevented. If successful, your opponent cannot use his Mastery for the rest of Combat.",
     "Set": "Super 17 Saga",
-    "index": "XQ",
+    "GT": "Yes",
+	"index": "XQ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "7e54c764-9bf8-4800-970d-3143a662d4e6.png"
   },
@@ -1958,7 +2108,8 @@
     "Limit per Deck": "1",
     "Text": "Search your Life Deck for any 2 cards, including Dragon Balls, without showing them to your opponent. If any of those cards are Allies or Non-Combat cards, you may play them. Otherwise, put them in your hand.",
     "Set": "Super 17 Saga",
-    "index": "XR",
+    "GT": "Yes",
+	"index": "XR",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "07abbf4a-1b8d-4b90-bd4b-53f94cc0d46f.png"
   },
@@ -1971,7 +2122,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance 1. Search your Life Deck for a Combat card and put it in your hand. Remove from the game after use. Limit 1 per deck.",
     "Set": "Super 17 Saga",
-    "index": "XS",
+    "GT": "Yes",
+	"index": "XS",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "4c4e8750-6632-498a-a70c-36a59b1840c8.png"
   },
@@ -1984,7 +2136,8 @@
     "Limit per Deck": "1",
     "Text": "(Super Android 17 isn't Android 17.) Constant Power: If this personality is your MP, you may use your MP's lower level powers and Constant Powers. When entering Combat, search your Life Deck for a card with \"17\" in the title and put it in your hand.",
     "Set": "Super 17 Saga",
-    "index": "XT",
+    "GT": "Yes",
+	"index": "XT",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "6047be11-9cc3-475b-9ccb-73f9272ae0b8.png"
   },
@@ -1997,7 +2150,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance 1. Search your Life Deck for a Non-Combat or Ally and play it. Remove from the game after use. Limit 1 per deck.",
     "Set": "Super 17 Saga",
-    "index": "XU",
+    "GT": "Yes",
+	"index": "XU",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "c4198147-30b5-4e75-a978-1eabcfbd04c1.png"
   },
@@ -2010,7 +2164,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 3: Energy attack doing 8 life cards of damage. You may discard a card from your hand to draw a card. For the rest of Combat, card effects cannot make you skip your Attack Phase. Remove from the game after use.",
     "Set": "Super 17 Saga",
-    "index": "XV",
+    "GT": "Yes",
+	"index": "XV",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "85fe25d9-ab69-48a8-9f80-d1730ac7e7e9.png"
   },
@@ -2023,7 +2178,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Raise your MP to his highest power stage. If you have 7 other Setups in play, advance your MP 1 level.",
     "Set": "Super 17 Saga",
-    "index": "XW",
+    "GT": "Yes",
+	"index": "XW",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "8c0549af-20dd-4ebb-9001-f0220eeb443c.png"
   },
@@ -2036,7 +2192,8 @@
     "Limit per Deck": "3",
     "Text": "Attach to one of your opponent's Allies in play. This card detaches when your opponent has no cards in his hand. While attached, your opponent's Base Damage gains -2 power stages and -2 life cards to a minimum of 0.",
     "Set": "Super 17 Saga",
-    "index": "XX",
+    "GT": "Yes",
+	"index": "XX",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "5236b140-3d77-407a-8aef-16a9260899e5.png"
   },
@@ -2049,7 +2206,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 life cards of damage. You may use this power a second time this Combat.",
     "Set": "Super 17 Saga",
-    "index": "XY",
+    "GT": "Yes",
+	"index": "XY",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "ff85a3dd-c690-4772-ad84-a09c299e9e7b.png"
   },
@@ -2062,7 +2220,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Stop a physical attack. If used by a Villain, put the bottom 3 cards of your Discard Pile at the bottom of your Life Deck and gain 3 power stages.",
     "Set": "Super 17 Saga",
-    "index": "XZ",
+    "GT": "Yes",
+	"index": "XZ",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "28544065-dbec-4f4a-b045-07f748f4907f.png"
   },
@@ -2075,7 +2234,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When a player plays a Dragon Ball, he cannot use its power. When a player uses a card that is removed from the game after it's used, he discards the top 3 cards of his Life Deck.",
     "Set": "Super 17 Saga",
-    "index": "Xa",
+    "GT": "Yes",
+	"index": "Xa",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "d2957a0b-c74c-4930-86db-013d3a8c29a1.png"
   },
@@ -2088,7 +2248,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 4: Energy attack doing 12 life cards of damage. Put this card on top of your Life Deck if you have 3 or more Non-Combat cards in play.",
     "Set": "Super 17 Saga",
-    "index": "Xb",
+    "GT": "Yes",
+	"index": "Xb",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e99bc72e-feea-49d2-9f4b-8fce528a4d44.png"
   },
@@ -2101,7 +2262,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing 12 power stages of damage. For the rest of Combat, your opponent cannot put cards into his hand unless he draws them.",
     "Set": "Super 17 Saga",
-    "index": "Xc",
+    "GT": "Yes",
+	"index": "Xc",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "7f9ae2bc-1436-452b-9678-d52895c1f072.png"
   },
@@ -2114,7 +2276,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. All of your physical attacks do +2 power stages of damage. Your opponent's MP cannot use his top 3 power stages. If he is currently in his top 3 power stages, he loses 3 power stages.",
     "Set": "Super 17 Saga",
-    "index": "Xd",
+    "GT": "Yes",
+	"index": "Xd",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "e854bda5-41c3-4a0e-8f14-9e49484898c6.png"
   },
@@ -2127,7 +2290,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +2 power stages of damage. If successful, the next attack you perform this Combat cannot be stopped.",
     "Set": "Super 17 Saga",
-    "index": "Xe",
+    "GT": "Yes",
+	"index": "Xe",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "81dfe70d-fb34-4c57-813d-eb39190c1979.png"
   },
@@ -2140,7 +2304,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. If stopped, you may play a Drill from your Discard Pile.",
     "Set": "Super 17 Saga",
-    "index": "Xf",
+    "GT": "Yes",
+	"index": "Xf",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "140a1c4b-aeaf-4773-8510-c9de8bf6abde.png"
   },
@@ -2153,7 +2318,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Your opponent's energy attacks cost +2 power stages to perform.",
     "Set": "Super 17 Saga",
-    "index": "Xg",
+    "GT": "Yes",
+	"index": "Xg",
     "set_id": "afb8ad4e-ff1f-4b3d-ac5a-38aea3c3118c",
     "image": "35281559-ed0e-48e8-b495-5ec772169d57.png"
   }

@@ -9,7 +9,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. Raise your anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "D1",
+    "GT": "No",
+	"index": "D1",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "08a4a9e4-7b4a-4e1d-97c1-f2377fc64180.png"
   },
@@ -23,7 +24,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. While you control this Dragon Ball, all of your physical attacks do +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "D2",
+    "GT": "No",
+	"index": "D2",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "51991a42-aec5-4462-b2b9-7ca9904b5fa9.png"
   },
@@ -37,7 +39,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If successful, gain 3 power stages.",
     "Set": "Buu Saga",
-    "index": "D3",
+    "GT": "No",
+	"index": "D3",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6473c91b-fffc-4596-970a-7cf631eb7e44.png"
   },
@@ -51,7 +54,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing +5 power stages of damage. You may discard one of your Non-Combat cards in play to discard 2 of your opponent's Non-Combat cards in play.",
     "Set": "Buu Saga",
-    "index": "D4",
+    "GT": "No",
+	"index": "D4",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e6124d8e-f26a-4def-82b0-bc2f463c35f0.png"
   },
@@ -65,7 +69,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. Stops a physical attack. If used by a personality with \"Kai\" or \"Popo\" in the title, this card can also stop an energy attack. Shuffle into your Life Deck after use.",
     "Set": "Buu Saga",
-    "index": "D5",
+    "GT": "No",
+	"index": "D5",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "829739da-4093-4d0d-bb3c-e8bce6a68a6a.png"
   },
@@ -79,7 +84,8 @@
     "Limit per Deck": "3",
     "Text": "Villains only. Energy attack doing 5 life cards of damage. Empower 2. All Allies lose 3 power stages, to a minimum of 0.",
     "Set": "Buu Saga",
-    "index": "D6",
+    "GT": "No",
+	"index": "D6",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fe484fd1-6aad-44a5-8d15-53283e5e9c4d.png"
   },
@@ -93,7 +99,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. You may search your discard pile for any level 1 Ally and place it into play at 3 power stages above 0. If successful, raise that Ally to his highest power stage. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "D7",
+    "GT": "No",
+	"index": "D7",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e0fb1d37-ae79-47d6-8939-cf0d813658d6.png"
   },
@@ -107,7 +114,8 @@
     "Limit per Deck": "3",
     "Text": "Stops a physical attack. Discard one of your opponent's Allies in play. Lower your opponent's anger 1 level.",
     "Set": "Buu Saga",
-    "index": "D8",
+    "GT": "No",
+	"index": "D8",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0823077c-36d6-4c7f-9501-b0e3bcdccf5a.png"
   },
@@ -122,7 +130,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Physical attack doing +3 power stages of damage. Empower 1. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "D9",
+    "GT": "No",
+	"index": "D9",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2ed2ffe1-598a-4810-a161-c4d3ec941ef3.png"
   },
@@ -136,7 +145,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 3 power stages of damage. You may discard any of your Non-Combat cards in play. For each Non-Combat card discarded, this attack does an additional +3 life cards of damage. If used by Hercule, you can wait to discard Non-Combat cards until after you know if the attack is successful or not. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "DA",
+    "GT": "No",
+	"index": "DA",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c5216267-9a56-4964-b1e9-03fc02990987.png"
   },
@@ -150,7 +160,8 @@
     "Limit per Deck": "3",
     "Text": "Raise your Main Personality to his highest power stage. Choose 2 cards in your discard pile and shuffle them into your Life Deck.",
     "Set": "Buu Saga",
-    "index": "DB",
+    "GT": "No",
+	"index": "DB",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0c53a70e-f1d6-489f-8a22-66a76f105690.png"
   },
@@ -164,7 +175,8 @@
     "Limit per Deck": "3",
     "Text": "Focused physical attack doing +3 power stages of damage. If successful, lower your opponent's anger 3 levels. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "DC",
+    "GT": "No",
+	"index": "DC",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2d9f218d-0b3a-44d3-a4fa-f987b2a16ec2.png"
   },
@@ -178,7 +190,8 @@
     "Limit per Deck": "4",
     "Text": "Focused physical attack. If successful, search your Life Deck for any card with \"Swordplay\" in the title and place it into play. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "DD",
+    "GT": "No",
+	"index": "DD",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0d2ebe9a-04b8-4d56-8c92-e41277a79afc.png"
   },
@@ -192,7 +205,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +2 power stages of damage. If successful, discard up to 4 of your opponent's Allies in play.",
     "Set": "Buu Saga",
-    "index": "DE",
+    "GT": "No",
+	"index": "DE",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "67316318-c04d-4e64-9554-de016783a791.png"
   },
@@ -206,7 +220,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +2 power stages of damage. If successful, discard 2 of your opponent's Non-Combat cards in play.",
     "Set": "Buu Saga",
-    "index": "DF",
+    "GT": "No",
+	"index": "DF",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "7b33552d-4dc9-42bf-9fc5-304fff6214d7.png"
   },
@@ -220,7 +235,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack. If the personality performing this attack has \"Saiyan\" in the title, this attack does an additional +4 life cards of damage and is a focused attack.",
     "Set": "Buu Saga",
-    "index": "DG",
+    "GT": "No",
+	"index": "DG",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ac7054f7-fb5d-4cfc-82e7-52e61538c9a0.png"
   },
@@ -234,7 +250,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Heroes only. Physical attack doing +4 power stages of damage. If your opponent's Main Personality is a Majin, damage from this attack cannot be prevented and discard one of your opponent's Non-Combat, Ally, or Battleground cards in play.",
     "Set": "Buu Saga",
-    "index": "DH",
+    "GT": "No",
+	"index": "DH",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a2c43682-1148-4a4f-84e7-070d46315814.png"
   },
@@ -248,7 +265,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Set all Allies in play to 0. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "DI",
+    "GT": "No",
+	"index": "DI",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a5842585-1db2-4c98-a2e5-0579d937b92b.png"
   },
@@ -262,7 +280,8 @@
     "Limit per Deck": "4",
     "Text": "Choose 2 level 1 Allies in your discard pile and place them into play at their highest power stage.",
     "Set": "Buu Saga",
-    "index": "DJ",
+    "GT": "No",
+	"index": "DJ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fdf79639-68a0-46f3-b332-99b3465fcadd.png"
   },
@@ -276,7 +295,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Energy attack. Empower 2. You may reduce the damage this attack deals by any amount to a minimum of 0. For every life card of damage reduced this way, discard one of your opponent's Drills in play.",
     "Set": "Buu Saga",
-    "index": "DK",
+    "GT": "No",
+	"index": "DK",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "eab72795-f65d-44bd-98eb-c05914b0a946.png"
   },
@@ -290,7 +310,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing +3 power stages of damage. Raise your anger 1 level. If successful, capture a Dragon Ball.",
     "Set": "Buu Saga",
-    "index": "DL",
+    "GT": "No",
+	"index": "DL",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "07b9caf0-22f3-4197-b497-18a08957875c.png"
   },
@@ -305,7 +326,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Physical attack doing +2 power stages of damage. Empower 3. Your Main Personality gains +2 to his PUR until the end of your next turn.",
     "Set": "Buu Saga",
-    "index": "DM",
+    "GT": "No",
+	"index": "DM",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1bcbd351-c6d0-4893-9c4b-175935fcd70a.png"
   },
@@ -320,7 +342,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Stops an energy attack. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "DN",
+    "GT": "No",
+	"index": "DN",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e017a137-2788-48dd-8c0e-976d69096170.png"
   },
@@ -335,7 +358,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Stops an energy attack. For the remainder of Combat, all of your attacks do +2 power stages of damage. Raise your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "DO",
+    "GT": "No",
+	"index": "DO",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a647b05e-404c-46cf-9766-1fe0d4d0d525.png"
   },
@@ -349,7 +373,8 @@
     "Limit per Deck": "3",
     "Text": "When entering Combat, you may look at the top 5 cards of your opponent's Life Deck and place them back in the same order.",
     "Set": "Buu Saga",
-    "index": "DP",
+    "GT": "No",
+	"index": "DP",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "8f3e66f5-2c71-4505-8a29-f7b256fcd3b6.png"
   },
@@ -363,7 +388,8 @@
     "Limit per Deck": "3",
     "Text": "Villains only. Energy attack doing 6 life cards of damage. If stopped, your opponent skips his next \"Attacker Attacks\" phase.",
     "Set": "Buu Saga",
-    "index": "DQ",
+    "GT": "No",
+	"index": "DQ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b023d785-aba4-488a-adfc-03b74c37819c.png"
   },
@@ -378,7 +404,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Heroes only. Energy attack. Empower 2. Raise your anger 1 level. Lower your opponent's anger 1 level.",
     "Set": "Buu Saga",
-    "index": "DR",
+    "GT": "No",
+	"index": "DR",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "97b1b300-43f7-456f-846c-81fa10cebcd7.png"
   },
@@ -393,7 +420,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Stops a physical attack. Your opponent discards the top 2 cards of his Life Deck. Raise your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "DS",
+    "GT": "No",
+	"index": "DS",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "073384d0-327f-41a5-8c16-5dc0458ce40c.png"
   },
@@ -408,7 +436,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Stops a physical attack. Your opponent discards the top card of his Life Deck. Raise your anger 1 level. Gain 5 power stages.",
     "Set": "Buu Saga",
-    "index": "DT",
+    "GT": "No",
+	"index": "DT",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "52edc69e-c5c0-4366-b049-5b6c12462337.png"
   },
@@ -423,7 +452,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Stops a physical attack. Your opponent discards the top 2 cards of his Life Deck. If you declared a Tokui-Waza, remove one of your opponent's Drills in play from the game.",
     "Set": "Buu Saga",
-    "index": "DU",
+    "GT": "No",
+	"index": "DU",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "49abe25a-c99c-4f0f-8fa3-1fb20813a067.png"
   },
@@ -437,7 +467,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 3 life cards of damage. Empower 3. Remove one of your opponent's Allies or Drills in play from the game. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "DV",
+    "GT": "No",
+	"index": "DV",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4df708b9-8343-4ea6-9b7d-123197cabd00.png"
   },
@@ -451,7 +482,8 @@
     "Limit per Deck": "3",
     "Text": "Stops an energy attack. Raise your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "DW",
+    "GT": "No",
+	"index": "DW",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "65e94f22-eaa2-4f2e-aea9-88c788490aa2.png"
   },
@@ -466,7 +498,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Stops an energy attack. The next attack you perform this Combat does +3 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "DX",
+    "GT": "No",
+	"index": "DX",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a9231f63-093d-4383-acf9-a9569bdb357b.png"
   },
@@ -480,7 +513,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. This attack can only be stopped as if it were an energy attack.",
     "Set": "Buu Saga",
-    "index": "DY",
+    "GT": "No",
+	"index": "DY",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "dedf2726-5611-41ea-bdbd-b8ea0c24bcc0.png"
   },
@@ -495,7 +529,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 4. Physical attack doing +3 power stages of damage and +2 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "DZ",
+    "GT": "No",
+	"index": "DZ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "88ef319f-bf30-4941-88c8-2010886b4819.png"
   },
@@ -509,7 +544,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If \"Arqua's Arena\" is in play, this is a focused attack. If performed by Videl and she is your Main Personality, raise your anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "Da",
+    "GT": "No",
+	"index": "Da",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c0e144b8-fada-4272-a7da-c392676975d6.png"
   },
@@ -523,7 +559,8 @@
     "Limit per Deck": "3",
     "Text": "All players are considered to have +4 Allies in play for card effects.",
     "Set": "Buu Saga",
-    "index": "Db",
+    "GT": "No",
+	"index": "Db",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "135e8e95-2e83-4af4-8093-f99d3c29e418.png"
   },
@@ -537,7 +574,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. At the beginning of every turn that you control this Dragon Ball and there is a Battleground or Location in play, you may choose for that Battleground or Location to have a blank power box until the end of the turn.",
     "Set": "Buu Saga",
-    "index": "Dc",
+    "GT": "No",
+	"index": "Dc",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "9e874ffd-4afc-4ed2-a9ef-7052373cae96.png"
   },
@@ -551,7 +589,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. All players with 3 or more Non-Combat cards in play must discard all but 2 of their Non-Combat cards.",
     "Set": "Buu Saga",
-    "index": "Dd",
+    "GT": "No",
+	"index": "Dd",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c602e211-021d-4a9d-8c7e-ce9cf67b5a40.png"
   },
@@ -565,7 +604,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. For the remainder of the game, your Main Personality gains +3 to his PUR while you control this Dragon Ball.",
     "Set": "Buu Saga",
-    "index": "De",
+    "GT": "No",
+	"index": "De",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1cedc7c6-fbca-4f71-a312-db59e40ff5e9.png"
   },
@@ -580,7 +620,8 @@
     "Limit per Deck": "1",
     "Text": "(Bee does not have to be in control of Combat to use this Constant Combat Power: Majin Buu may play Bee as an Ally.) Constant Combat Power: If Majin Buu is a Main Personality, Majin Buu's anger cannot be raised or lowered.",
     "Set": "Buu Saga",
-    "index": "Df",
+    "GT": "No",
+	"index": "Df",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0c5e5bd8-d2be-40c8-ab70-a819f5715203.png"
   },
@@ -594,7 +635,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +3 power stages of damage. Empower 2. If you declared a Tokui-Waza and your opponent declared a Namekian Tokui-Waza, remove the bottom 8 cards of his Life Deck from the game.",
     "Set": "Buu Saga",
-    "index": "Dg",
+    "GT": "No",
+	"index": "Dg",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "500ee271-2077-41fd-95fe-b5ac8848acf4.png"
   },
@@ -608,7 +650,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. Reveal your hand to your opponent. If at least 3 cards in your hand are Black Style cards attach this card to your Main Personality. While attached, you may discard a card from your hand during your \"Attacker Attacks\" phase to discard one of your opponent's Non-Combat, Ally, or Battleground cards in play.",
     "Set": "Buu Saga",
-    "index": "Dh",
+    "GT": "No",
+	"index": "Dh",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "9e7ecc14-3a8b-4384-a7de-bd6ecc05da9c.png"
   },
@@ -623,7 +666,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Endurance 3. Physical attack doing +3 power stages of damage. If you declared a Tokui-Waza and your opponent declared a Namekian Tokui-Waza, then for the remainder of Combat life cards of damage from your attacks are removed from the game instead of discarded. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Di",
+    "GT": "No",
+	"index": "Di",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5dc160bc-288c-41fd-875f-e9663b1602bc.png"
   },
@@ -637,7 +681,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If your opponent's Main Personality is a Majin, this card stays on the table to be used one more time this Combat. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Dj",
+    "GT": "No",
+	"index": "Dj",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c6633c99-af87-42a8-a0ed-615f8d3806ab.png"
   },
@@ -651,7 +696,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 power stages of damage. Empower 3. If successful, your opponent shuffles his hand into his Life Deck and then draws the same number of cards that were in his hand when this attack was performed.",
     "Set": "Buu Saga",
-    "index": "Dk",
+    "GT": "No",
+	"index": "Dk",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "70e74687-e8e3-45fe-9153-16eca0c9f5ac.png"
   },
@@ -666,7 +712,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Look at your opponent's hand. Your opponent skips his next \"Attacker Attacks\" phase. The next attack you perform this Combat does +2 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Dl",
+    "GT": "No",
+	"index": "Dl",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a8199d36-bba9-42ed-9576-27c0aa052a37.png"
   },
@@ -680,7 +727,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If successful, attach to one of your opponent's Non-Combat cards in play. While attached, this Non-Combat card cannot be used.",
     "Set": "Buu Saga",
-    "index": "Dm",
+    "GT": "No",
+	"index": "Dm",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "612ec699-9a04-4c98-8b25-7e7fbdb2c03c.png"
   },
@@ -694,7 +742,8 @@
     "Limit per Deck": "3",
     "Text": "At the beginning of each Discard Step, your Main Personality may pay 1 power stage to make your opponent discard all cards from his hand.",
     "Set": "Buu Saga",
-    "index": "Dn",
+    "GT": "No",
+	"index": "Dn",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "55a292cb-a5e2-4508-98ce-bb35f8213451.png"
   },
@@ -708,7 +757,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +3 power stages of damage. Empower 2. If you declared a Tokui-Waza and your opponent declared a Saiyan Tokui-Waza, you may discard a Non-Combat card in play and stops the next physical or energy attack your opponent performs this Combat.",
     "Set": "Buu Saga",
-    "index": "Do",
+    "GT": "No",
+	"index": "Do",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b506ee4e-e7e3-48a9-9cba-7c1030fa456b.png"
   },
@@ -722,7 +772,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. Physical attack doing +4 power stages of damage. If your opponent's Main Personality does not have a Constant Combat Power, his personality power cannot be used for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "Dp",
+    "GT": "No",
+	"index": "Dp",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5c56be96-0af1-4c45-a05d-f3cd674c8691.png"
   },
@@ -736,7 +787,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Costs 0 power stages to perform. The personality performing this attack may pay any amount of power stages. For every 2 power stages paid, this attack does an additional +1 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Dq",
+    "GT": "No",
+	"index": "Dq",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5aa3f5b4-2842-4b12-b153-fe468706a6ba.png"
   },
@@ -751,7 +803,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Majin only. Energy attack doing 5 life cards of damage. If successful, the next attack you perform with a personality power this Combat is a focused attack.",
     "Set": "Buu Saga",
-    "index": "Dr",
+    "GT": "No",
+	"index": "Dr",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "030adbcb-dd16-491d-b5ba-1f71af0f45aa.png"
   },
@@ -765,7 +818,8 @@
     "Limit per Deck": "3",
     "Text": "Focused physical attack doing +3 power stages of damage. If successful, attach this card to your Main Personality until your opponent successfully deals at least 1 life card of damage to you. While attached, your opponent cannot play or use cards that allow him to look at your hand or Life Deck.",
     "Set": "Buu Saga",
-    "index": "Ds",
+    "GT": "No",
+	"index": "Ds",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "82246f41-89a8-4bbc-b4a2-9542705fef2a.png"
   },
@@ -779,7 +833,8 @@
     "Limit per Deck": "3",
     "Text": "Use when your opponent is about to discard or remove from the game any of your Allies in play. Choose up to 3 of those Allies. The chosen Allies are not discarded or removed from the game.",
     "Set": "Buu Saga",
-    "index": "Dt",
+    "GT": "No",
+	"index": "Dt",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a70d799d-9113-42f3-afed-8e93e7f1d533.png"
   },
@@ -793,7 +848,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. Reveal your hand to your opponent. If at least 3 cards in your hand are Blue Style cards, attach this card to your Main Personality. While attached, you may place Allies into play that are up to 2 personality levels higher than your Main Personality.",
     "Set": "Buu Saga",
-    "index": "Du",
+    "GT": "No",
+	"index": "Du",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "874791d0-f744-4024-b5cc-a1d1d95b699f.png"
   },
@@ -807,7 +863,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +4 power stages of damage. If your opponent's Main Personality is a Majin, prevent 3 life cards of damage from all attacks performed against you for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "Dv",
+    "GT": "No",
+	"index": "Dv",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fa6af51e-5eca-484f-9ad5-0a0f95cb6438.png"
   },
@@ -821,7 +878,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Stops a physical or energy attack. For the remainder of Combat, you may remove any amount of cards in your Sensei deck from the game during your \"Defender Defends\" phase instead of using a Non-Drill card. Prevent 2 life cards of damage from the attack for each card removed. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Dw",
+    "GT": "No",
+	"index": "Dw",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3f626444-3e64-4666-ae64-76066991ab2a.png"
   },
@@ -835,7 +893,8 @@
     "Limit per Deck": "3",
     "Text": "Focused physical attack doing +3 power stages of damage. If successful and you declared a Tokui-Waza, search your opponent's Life Deck for up to 3 Drills with different titles and discard them.",
     "Set": "Buu Saga",
-    "index": "Dx",
+    "GT": "No",
+	"index": "Dx",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1e4df662-9c23-4bf1-8ae7-63cc96b7b96e.png"
   },
@@ -849,7 +908,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Stops a physical attack. If you declared a Tokui-Waza and your opponent declared a Saiyan Tokui-Waza, look at your opponent's hand and choose a Physical Combat card. The chosen card is discarded.",
     "Set": "Buu Saga",
-    "index": "Dy",
+    "GT": "No",
+	"index": "Dy",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1a9f4d3f-7611-4da1-bbf8-8ded4e37dcc1.png"
   },
@@ -863,7 +923,8 @@
     "Limit per Deck": "2",
     "Text": "Discard a Location in play. Remove from the game after use. Limit 2 per deck.",
     "Set": "Buu Saga",
-    "index": "Dz",
+    "GT": "No",
+	"index": "Dz",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d2915f51-ca19-4788-8938-65c73b383bf4.png"
   },
@@ -877,7 +938,8 @@
     "Limit per Deck": "3",
     "Text": "Majin Buu only. Raise Majin Buu to his highest power stage. Shuffle 5 cards from your discard pile into your Life Deck. Raise your anger 1 level. You may remove a \"Majin Buu's Magical Ray\" from your discard pile from the game to shuffle this card into your Life Deck after use.",
     "Set": "Buu Saga",
-    "index": "E0",
+    "GT": "No",
+	"index": "E0",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f307cfc5-7f32-4955-a395-6b3f237a171c.png"
   },
@@ -892,7 +954,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Stops an energy attack. Raise your anger 1 level. Lower your opponent's anger 1 level. You may remove 2 cards in your Sensei Deck from the game to shuffle this card back into your Life Deck after use.",
     "Set": "Buu Saga",
-    "index": "E1",
+    "GT": "No",
+	"index": "E1",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0504278c-9eee-4e2a-9eee-0994be1afbd9.png"
   },
@@ -906,7 +969,8 @@
     "Limit per Deck": "3",
     "Text": "Attach to your \"Goten's Flying Drill\". While attached, this Drill gains \"When entering Combat, you may search your Life Deck for a card with \"Flight\" in the title and place it into your hand.\" You can only have 1 \"Flight Training\" attached at a time.",
     "Set": "Buu Saga",
-    "index": "E2",
+    "GT": "No",
+	"index": "E2",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2021ffe7-e362-4418-96cb-9549a55e87aa.png"
   },
@@ -920,7 +984,8 @@
     "Limit per Deck": "4",
     "Text": "All of your attacks with \"Sword\" in the title do +2 power stages of damage. You may use any \"If successful\" effects on cards with \"Sword\" in the title as if they were secondary effects.",
     "Set": "Buu Saga",
-    "index": "E3",
+    "GT": "No",
+	"index": "E3",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ba5b6763-1e47-43df-bc26-beb51313b4d4.png"
   },
@@ -934,7 +999,8 @@
     "Limit per Deck": "4",
     "Text": "Stops an energy attack. In your next \"Attacker Attacks\" phase, perform the exact same attack that this card stopped, if you have the power stages to pay for your attack.",
     "Set": "Buu Saga",
-    "index": "E4",
+    "GT": "No",
+	"index": "E4",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d7cf592c-344b-4987-836f-236b5cae5dc8.png"
   },
@@ -948,7 +1014,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 5 life cards of damage. Raise your anger 1 level. Lower your opponent's anger 1 level.",
     "Set": "Buu Saga",
-    "index": "E5",
+    "GT": "No",
+	"index": "E5",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f269548f-744a-4cdf-882c-a63b8b0752e5.png"
   },
@@ -962,7 +1029,8 @@
     "Limit per Deck": "3",
     "Text": "Use during your Non-Combat Step. Place one of your level 1 Allies in your discard pile into play at his highest power stage to place the bottom 3 cards of your discard pile at the bottom of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "E6",
+    "GT": "No",
+	"index": "E6",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "59d64e76-05b6-4318-b669-1a242273c36a.png"
   },
@@ -976,7 +1044,8 @@
     "Limit per Deck": "4",
     "Text": "During your Rejuvenation Step, you may place one of the bottom 5 cards of your discard pile on the top of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "E7",
+    "GT": "No",
+	"index": "E7",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "03f89709-0a31-4077-bce9-5807c88c3720.png"
   },
@@ -990,7 +1059,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Heroes only. Physical attack doing +3 life cards of damage. If your opponent's Main Personality is a Majin, stops the next physical or energy attack performed against you this Combat.",
     "Set": "Buu Saga",
-    "index": "E8",
+    "GT": "No",
+	"index": "E8",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f5fd603b-5966-4081-9570-393ec3688348.png"
   },
@@ -1004,7 +1074,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. Energy attack. Empower 3. If your opponent's Main Personality is a Majin and he is at level 2 or above, lower your opponent's Main Personality 1 level.",
     "Set": "Buu Saga",
-    "index": "E9",
+    "GT": "No",
+	"index": "E9",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "8b41c051-b446-4cc0-bddd-756f36824d3d.png"
   },
@@ -1019,7 +1090,8 @@
     "Limit per Deck": "1",
     "Text": "Power: Energy attack doing 3 life cards of damage. This attack does an additional +X life cards of damage. X = Krillin's current PUR. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "EA",
+    "GT": "No",
+	"index": "EA",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c1a9f828-dfa3-43b1-bd77-2f487406b3f2.png"
   },
@@ -1033,7 +1105,8 @@
     "Limit per Deck": "4",
     "Text": "While this Battleground is in play, use Physical Attack Table B instead of the normal Physical Attack Table.",
     "Set": "Buu Saga",
-    "index": "EB",
+    "GT": "No",
+	"index": "EB",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6e7ba5df-134f-401c-90aa-0183e26c8542.png"
   },
@@ -1047,7 +1120,8 @@
     "Limit per Deck": "1",
     "Text": "Majin Buu only. You may use this card during either your \"Attacker Attacks\" phase or \"Defender Defends\" phase. Prevent all damage from all attacks performed against you this Combat. Limit 1 per deck.",
     "Set": "Buu Saga",
-    "index": "EC",
+    "GT": "No",
+	"index": "EC",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f5821603-a6e5-4420-8d84-670955299005.png"
   },
@@ -1061,7 +1135,8 @@
     "Limit per Deck": "4",
     "Text": "Majin Buu only. Energy attack doing 5 life cards of damage. If successful, remove one of your opponent's Allies in play from the game to search your Life Deck for \"Cookie!\" and place it into play. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "ED",
+    "GT": "No",
+	"index": "ED",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "daed8e26-56ce-40bf-836d-ec76b060773e.png"
   },
@@ -1076,7 +1151,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 3. Physical attack doing 3 life cards of damage. Empower 2. If successful, attach this card to one of your opponent's Allies in play. While attached that Ally cannot take control of Combat or have damage redirected to him.",
     "Set": "Buu Saga",
-    "index": "EE",
+    "GT": "No",
+	"index": "EE",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ac93ab8f-6cbb-4d00-9e7d-3669025fb285.png"
   },
@@ -1090,7 +1166,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing +3 power stages of damage. For the remainder of Combat, all of your cards with Empower have their Empower increased by +3. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "EF",
+    "GT": "No",
+	"index": "EF",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a34b8ee7-ff74-4006-bc48-26782b9383eb.png"
   },
@@ -1104,7 +1181,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. Reveal your hand to your opponent. If at least 3 cards in your hand are Namekian Style cards, attach this card to your Main Personality. While attached, you may place the top 3 cards of your discard pile at the bottom of your Life Deck instead of 1 during the Rejuvenation Step.",
     "Set": "Buu Saga",
-    "index": "EG",
+    "GT": "No",
+	"index": "EG",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d0234769-5259-4a87-b31e-04015a86ddb0.png"
   },
@@ -1119,7 +1197,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Physical attack. Empower 4. Discard one of your opponent's Non-Combat, Ally, or Battleground cards in play. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "EH",
+    "GT": "No",
+	"index": "EH",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "446ac895-3def-4700-a5f5-fe04bb0895ef.png"
   },
@@ -1134,7 +1213,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 4. Focused physical attack doing +3 power stages of damage. Empower 3. Your opponent cannot use Defense Shields for the remainder of Combat. Discard up to 3 of your opponent's Allies in play.",
     "Set": "Buu Saga",
-    "index": "EI",
+    "GT": "No",
+	"index": "EI",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "31d1dd07-e029-4608-9589-9236d65f8719.png"
   },
@@ -1148,7 +1228,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. Empower 2. Search the top 4 cards of your Life Deck for a Drill and place it into play if possible. Place the remaining cards on top of your Life Deck in any order.",
     "Set": "Buu Saga",
-    "index": "EJ",
+    "GT": "No",
+	"index": "EJ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "7ec24fc6-2f47-4d5e-992c-a9361b7d8043.png"
   },
@@ -1162,7 +1243,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +2 power stages of damage. Empower 3. If you declared a Tokui-Waza and your opponent declared a Blue Tokui-Waza, then for the remainder of Combat you may capture a Dragon Ball after each successful attack that deals less than 5 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "EK",
+    "GT": "No",
+	"index": "EK",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fef0d09e-cc93-4a21-9e53-608ee9b6d4ec.png"
   },
@@ -1176,7 +1258,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 5 power stages of damage. Raise your anger 1 level. If successful, look at your opponent's hand and choose a card. The chosen card is set aside and cannot be used this Comabt. At the end of Combat, place the card that was set aside into your opponent's hand.",
     "Set": "Buu Saga",
-    "index": "EL",
+    "GT": "No",
+	"index": "EL",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c4fdfa24-53aa-4b5d-91c1-1a8fb8dcdc5b.png"
   },
@@ -1191,7 +1274,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Physical attack doing +4 power stages of damage. All of your other attacks do +1 power stages of damage for the remainder of Combat. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "EM",
+    "GT": "No",
+	"index": "EM",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ffd3677b-75c1-43ef-b183-604153b730f3.png"
   },
@@ -1205,7 +1289,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. Reveal your hand to your opponent. If at least 3 cards in your hand are Orange Style cards, attach this card to your Main Personality. While attached, your Main Personality does not have to pay additional costs for any of your card effects besides their original costs.",
     "Set": "Buu Saga",
-    "index": "EN",
+    "GT": "No",
+	"index": "EN",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fccea43b-7ab5-48a6-b4f7-9fbe446ff0b6.png"
   },
@@ -1219,7 +1304,8 @@
     "Limit per Deck": "3",
     "Text": "Prevent 2 life cards of damage from all attacks performed against you.",
     "Set": "Buu Saga",
-    "index": "EO",
+    "GT": "No",
+	"index": "EO",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a73f710a-0fc7-43c3-8294-faa42bfccb95.png"
   },
@@ -1233,7 +1319,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. Empower 3. All of your other energy attacks do +1 life cards of damage for the remainder of Combat. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "EP",
+    "GT": "No",
+	"index": "EP",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "175db5b8-a731-4817-a325-75fc92aadf5d.png"
   },
@@ -1247,7 +1334,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +3 power stages of damage. Empower 2. If you declared a Tokui-Waza and your opponent declared a Blue Tokui-Waza, for the remainder of Combat your Drills cannot be discarded or removed from the game, and cards that end Combat cannot be used.",
     "Set": "Buu Saga",
-    "index": "EQ",
+    "GT": "No",
+	"index": "EQ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ee32b74a-cefb-4110-8125-efc6d63e1280.png"
   },
@@ -1261,7 +1349,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack doing 5 life cards of damage. Name a card that can perform a physical attack. Search your opponent's Life Deck for all copies of that card and discard them.",
     "Set": "Buu Saga",
-    "index": "ER",
+    "GT": "No",
+	"index": "ER",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c2184ab7-f0e1-4035-9699-44736c7e5061.png"
   },
@@ -1276,7 +1365,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Energy attack doing 5 life cards of damage. For the remainder of Combat, all of your attacks gain \"If successful, your Main Personality gains 2 power stages.\" Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "ES",
+    "GT": "No",
+	"index": "ES",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3aa6c09f-7dfb-401e-8868-fba24493d9cb.png"
   },
@@ -1290,7 +1380,8 @@
     "Limit per Deck": "3",
     "Text": "During your \"Defender Defends\" phase, you may discard one of your Non-Combat cards in play to stop a physical attack.",
     "Set": "Buu Saga",
-    "index": "ET",
+    "GT": "No",
+	"index": "ET",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d6d672da-ce10-405b-b431-c0688de70cec.png"
   },
@@ -1304,7 +1395,8 @@
     "Limit per Deck": "3",
     "Text": "Majin only. Physical attack doing 6 power stages of damage. Any life cards of damage this attack deals are removed from the game instead of discarded. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "EU",
+    "GT": "No",
+	"index": "EU",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fd3bac4e-88e4-4efa-be74-77803374fc57.png"
   },
@@ -1318,7 +1410,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. For the remainder of Combat, all of your focused attacks do an additional +2 power stages of damage. Raise your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "EV",
+    "GT": "No",
+	"index": "EV",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5ccbeb3e-1618-4a79-80c3-8f3853d7591a.png"
   },
@@ -1332,7 +1425,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +2 life cards of damage. Empower 3. If you declared a Tokui-Waza and your opponent declared an Orange Tokui-Waza, your opponent cannot use Non-Combat cards and Allies for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "EW",
+    "GT": "No",
+	"index": "EW",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "7ee8a4c6-ec5d-4ff1-bac1-e13e3774e8da.png"
   },
@@ -1346,7 +1440,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. Reveal your hand to your opponent. If at least 3 cards in your hand are Red Style cards, attach this card to your Main Personality. While attached, all of your attacks do +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "EX",
+    "GT": "No",
+	"index": "EX",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b888c790-c5cf-4fb9-8e3b-1b3aa9e71e71.png"
   },
@@ -1360,7 +1455,8 @@
     "Limit per Deck": "3",
     "Text": "At the beginning of every Discard Step, your Main Personality may pay 1 power stage. If he does, you may discard down to 2 cards instead of 1 for that Discard Step.",
     "Set": "Buu Saga",
-    "index": "EY",
+    "GT": "No",
+	"index": "EY",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3cb0c41c-9750-49ab-bd67-7e34bf3d245b.png"
   },
@@ -1374,7 +1470,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +3 power stages of damage. If you declared a Tokui-Waza, search your opponent's Life Deck for 3 Allies and discard them.",
     "Set": "Buu Saga",
-    "index": "EZ",
+    "GT": "No",
+	"index": "EZ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c79303b8-c5e0-4941-8954-b556a3aefe65.png"
   },
@@ -1388,7 +1485,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. For the remainder of Combat discard the top card of your opponent's Life Deck when your Main Personality performs a physical attack.",
     "Set": "Buu Saga",
-    "index": "Ea",
+    "GT": "No",
+	"index": "Ea",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ff40001b-3477-49c6-871e-104c8ed5d8cb.png"
   },
@@ -1402,7 +1500,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Energy attack doing 3 life cards of damage. Empower 3. If you declared a Tokui-Waza and your opponent declared an Orange Tokui-Waza, you may look at the top 10 cards of your opponent's Life Deck and remove any Drills you find from the game. The remaining cards are shuffled back into his Life Deck.",
     "Set": "Buu Saga",
-    "index": "Eb",
+    "GT": "No",
+	"index": "Eb",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d8bb5155-761e-4fe0-9273-8f8715e6e95a.png"
   },
@@ -1416,7 +1515,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack doing +2 power stages of damage. Empower 3. If you declared a Tokui-Waza and your opponent declared a Black Tokui-Waza, for the remainder of Combat, all of your opponent's cards except for cards that stop attacks cost +2 power stages to use.",
     "Set": "Buu Saga",
-    "index": "Ec",
+    "GT": "No",
+	"index": "Ec",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e1eb6426-1805-407d-aa77-ba5df2402589.png"
   },
@@ -1430,7 +1530,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack doing 3 life cards of damage. Empower 4. Choose any 2 Saiyan Style cards in your discard pile that are not \"Saiyan Energy Bomb\" and place them on top of your Life Deck. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Ed",
+    "GT": "No",
+	"index": "Ed",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d217353b-ee46-4117-8763-f4d76346bb29.png"
   },
@@ -1444,7 +1545,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack doing 3 life cards of damage. Empower 3. For the remainder of Combat, all other attacks cost +1 power stages to perform. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Ee",
+    "GT": "No",
+	"index": "Ee",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6c6098e3-64e0-4355-b289-f6c5efb4d302.png"
   },
@@ -1458,7 +1560,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. Reveal your hand to your opponent. If at least 3 cards in your hand are Saiyan Style cards, attach this card to your Main Personality. While attached, and your Main Personality is not at 0, increase your Main Personality's power rating by +1,000,000.",
     "Set": "Buu Saga",
-    "index": "Ef",
+    "GT": "No",
+	"index": "Ef",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "415bbc29-2068-467c-9b43-91184ec4cd49.png"
   },
@@ -1472,7 +1575,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. You may discard a card from your hand to have this attack stay on the table to be used one more time this Combat. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Eg",
+    "GT": "No",
+	"index": "Eg",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "de8b7c66-901c-4b71-9d51-e41f40661e63.png"
   },
@@ -1486,7 +1590,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack. Empower 3. Discard up to 3 of your opponent's Allies in play. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Eh",
+    "GT": "No",
+	"index": "Eh",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "de80cc20-d69c-4dfb-8654-03a284db3e38.png"
   },
@@ -1500,7 +1605,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck. Physical attack. If you declared a Tokui-Waza and your opponent declared a Black Tokui-Waza, this attack does an additional +6 life cards of damage, is a focused attack, and is shuffled back into your Life Deck after use.",
     "Set": "Buu Saga",
-    "index": "Ei",
+    "GT": "No",
+	"index": "Ei",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4d722c94-90be-4660-a48d-2f1a1a2d7d7f.png"
   },
@@ -1514,7 +1620,8 @@
     "Limit per Deck": "3",
     "Text": "When one of your attacks deals life cards of damage, the first 3 life cards of damage from that attack are remove from the game.",
     "Set": "Buu Saga",
-    "index": "Ej",
+    "GT": "No",
+	"index": "Ej",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a157f2a2-7089-41e3-b0bd-04a147d1d452.png"
   },
@@ -1528,7 +1635,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack. Empower 3. If you declared a Tokui-Waza, then for the remainder of Combat, your opponent cannot use his Mastery card and Drills. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Ek",
+    "GT": "No",
+	"index": "Ek",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a3fc216f-5403-4aae-86dd-4f53c94c2c6c.png"
   },
@@ -1542,7 +1650,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Energy attack doing 3 life cards of damage. Empower 4. Discard up to 3 of your opponent's Drills in play. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "El",
+    "GT": "No",
+	"index": "El",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "45deb979-d35f-4e1c-8d0a-5668c6a11c40.png"
   },
@@ -1556,7 +1665,8 @@
     "Limit per Deck": "3",
     "Text": "When this Location enters and when it leaves play, any Allies in discard piles are places into play at 3 power stages above 0, and any Allies that were already in play are discarded.",
     "Set": "Buu Saga",
-    "index": "Em",
+    "GT": "No",
+	"index": "Em",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "98c3e1b9-b9e1-4c34-b860-a85719e0eba4.png"
   },
@@ -1570,7 +1680,8 @@
     "Limit per Deck": "4",
     "Text": "Vegeta and Majin Vegeta only. Energy attack doing 15 life cards of damage. If performed against a Majin, this is a focused attack. You lose the game in your opponent's next \"Attacker Attacks\" phase.",
     "Set": "Buu Saga",
-    "index": "En",
+    "GT": "No",
+	"index": "En",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "700a237c-e071-4597-a85a-c40b20618138.png"
   },
@@ -1584,7 +1695,8 @@
     "Limit per Deck": "3",
     "Text": "Use when one of your physical attacks becomes successful. Your opponent cannot have Allies take control of Combat for the remainder of Combat. Lower your opponent's anger 1 level. Draw a card. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Eo",
+    "GT": "No",
+	"index": "Eo",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2c0bbf83-8fa3-4099-a347-caf806a85926.png"
   },
@@ -1598,7 +1710,8 @@
     "Limit per Deck": "3",
     "Text": "At the beginning of every Power Up Step, all personalities gain 3 power stages.",
     "Set": "Buu Saga",
-    "index": "Ep",
+    "GT": "No",
+	"index": "Ep",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "bef625f6-07c3-4c0f-9a42-39047fed97cc.png"
   },
@@ -1613,7 +1726,8 @@
     "Limit per Deck": "1",
     "Text": "Power: Shuffle the top 8 cards of your discard pile into your Life Deck.",
     "Set": "Buu Saga",
-    "index": "Eq",
+    "GT": "No",
+	"index": "Eq",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e18086de-d146-4d5d-b2fa-9e66102b69cc.png"
   },
@@ -1628,7 +1742,8 @@
     "Limit per Deck": "1",
     "Text": "(Korin does not have to be in control to use this Constant Combat Power.) Constant Combat Power: During your Power Up Step, your Allies gain an amount of power stages equal their PUR instead of 1.",
     "Set": "Buu Saga",
-    "index": "Er",
+    "GT": "No",
+	"index": "Er",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3a11ab18-d4e1-4025-b9f9-8202f09e2508.png"
   },
@@ -1643,7 +1758,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your Non-Drill Saiyan Style cards that do not remove themselves from the game after use are places at the bottom of your Life Deck after use. All of your Saiyan Style attacks do an additional +2 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Es",
+    "GT": "No",
+	"index": "Es",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "10b21454-9267-4e74-a536-7b30a4ec1720.png"
   },
@@ -1658,7 +1774,8 @@
     "Limit per Deck": "1",
     "Text": "Focused energy attack doing 6 life cards of damage. Remove all cards in every discard pile from the game.",
     "Set": "Buu Saga",
-    "index": "Et",
+    "GT": "No",
+	"index": "Et",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f15553eb-1158-415e-8fef-b97877f477f1.png"
   },
@@ -1673,7 +1790,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. You may remove any amount of cards in your discard pile from the game. For every 3 cards you remove in this way, you may discard a Non-Combat card or Ally in play.",
     "Set": "Buu Saga",
-    "index": "Eu",
+    "GT": "No",
+	"index": "Eu",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "9b0c5cca-cfc4-4123-ae51-c19b8ea1ba97.png"
   },
@@ -1688,7 +1806,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All Styled and Named physical attacks you perform are focused attacks and do an additional +3 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Ev",
+    "GT": "No",
+	"index": "Ev",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f22f3e52-a25e-4829-acb8-9300a5080afa.png"
   },
@@ -1703,7 +1822,8 @@
     "Limit per Deck": "1",
     "Text": "(Majin Babidi does not have to be in control of Combat to use this Constant Combat Power.) Constant Combat Power: Any of your Allies may take control of Combat, even if Majin Babidi is 2 power stages above 0 or higher. All attacks your Allies perform do an additional +2 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Ew",
+    "GT": "No",
+	"index": "Ew",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5c0be828-ade2-4ab2-bcb3-f19ae15e68b5.png"
   },
@@ -1717,7 +1837,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. While you control this Dragon Ball, your Allies may take control of Combat when your Main Personality is at 4 power stages above 0 or lower.",
     "Set": "Buu Saga",
-    "index": "Ex",
+    "GT": "No",
+	"index": "Ex",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "10e9e1a9-65ca-4516-94c6-8cae99e5726d.png"
   },
@@ -1731,7 +1852,8 @@
     "Limit per Deck": "1",
     "Text": "Raise your Main Personality to his highest power stage. Place the top or bottom 7 cards of your discard pile on the bottom of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "Ey",
+    "GT": "No",
+	"index": "Ey",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f8e67c5e-7af2-4c1d-8328-cac8f7d18f02.png"
   },
@@ -1745,7 +1867,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Physical attack doing +3 power stages of damage. For the remainder of Combat, you may remove from the game any 2 cards in your Sensei Deck during your \"Attacker Attacks\" phase to remove one of your opponent's Drills in play. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Ez",
+    "GT": "No",
+	"index": "Ez",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2a018f38-c21b-482b-8ae2-69a0294627cc.png"
   },
@@ -1760,7 +1883,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Villains only. Physical attack doing +2 power stages of damage. Empower 3. Your opponent discards a card from his hand. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "F0",
+    "GT": "No",
+	"index": "F0",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "34ea8de2-baea-45b7-b29b-07e351bbcc98.png"
   },
@@ -1774,7 +1898,8 @@
     "Limit per Deck": "3",
     "Text": "You may have multiple copies of this Drill in play. At the beginning of your turn if you have 3 copies of this Drill in play, you may remove them all from the game to search your Life Deck and discard pile for any 3 Black Style cards and place them into your hand.",
     "Set": "Buu Saga",
-    "index": "F1",
+    "GT": "No",
+	"index": "F1",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2a2545ab-4710-4523-8e3f-c32e0a402e65.png"
   },
@@ -1788,7 +1913,8 @@
     "Limit per Deck": "1",
     "Text": "Your Black Style Non-Drill cards that can stop attacks can also stop focused attacks. You may discard a Black Style card from your hand during your \"Attacker Attacks\" phase to raise your anger 1 level and have a Main Personality gain 6 power stages.",
     "Set": "Buu Saga",
-    "index": "F2",
+    "GT": "No",
+	"index": "F2",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "02b36799-f3cc-41f0-a6f7-31fc3084d1f4.png"
   },
@@ -1802,7 +1928,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. If successful, attach this card to your opponent's Main Personality. While attached, your opponent discards the top 2 cards of his Life Deck at the beginning of his turn. Discard this card when your opponent's Main Personality is at his highest power stage.",
     "Set": "Buu Saga",
-    "index": "F3",
+    "GT": "No",
+	"index": "F3",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ed4daf14-df8a-4945-b98a-7d849256774a.png"
   },
@@ -1816,7 +1943,8 @@
     "Limit per Deck": "1",
     "Text": "All of your Blue Style physical attacks do +2 life cards of damage. During your \"Defender Defends\" phase you may remove any amount of Blue Style cards in your discard pile from the game instead of using a Defense. Prevent 2 life cards of damage from the attack for each Blue Style card removed.",
     "Set": "Buu Saga",
-    "index": "F4",
+    "GT": "No",
+	"index": "F4",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "48237e84-ba5a-4568-8296-adde57a67fff.png"
   },
@@ -1830,7 +1958,8 @@
     "Limit per Deck": "1",
     "Text": "Your opponent's Main Personality may pay 1 power stage to stop this effect. Both players may search their Life Deck for any card (including a Dragon Ball) and place it into their hand without revealing it. Limit 1 per deck.",
     "Set": "Buu Saga",
-    "index": "F5",
+    "GT": "No",
+	"index": "F5",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6b84612e-4b65-4f0f-95eb-508809d8c818.png"
   },
@@ -1845,7 +1974,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: During your Power Up Step, all of your Allies gain an additional +X power stages. X = the number of Dragon Balls you control. You may discard 2 cards from your hand during your \"Attacker Attacks\" phase to set Dende at 1 power stage above 0.",
     "Set": "Buu Saga",
-    "index": "F6",
+    "GT": "No",
+	"index": "F6",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "578fe21e-6fa1-4843-9688-901fd5581999.png"
   },
@@ -1859,7 +1989,8 @@
     "Limit per Deck": "1",
     "Text": "Your Drills cannot be discarded for any reason while they are in play. When entering Combat, you may discard a Named card that matches your Main Personality to search your Life Deck for a Named card that matches your Main Personality and place it into your hand.",
     "Set": "Buu Saga",
-    "index": "F7",
+    "GT": "No",
+	"index": "F7",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "dec6b39b-6bb8-4696-9feb-61c476ee1722.png"
   },
@@ -1873,7 +2004,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 6 power stages of damage. If used by a Fused Personality, this is a focused attack doing an additional +4 power stages of damage and lowers your opponent's anger to 0.",
     "Set": "Buu Saga",
-    "index": "F8",
+    "GT": "No",
+	"index": "F8",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a9b141cd-4318-4dbd-afac-ad37b948da74.png"
   },
@@ -1888,7 +2020,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Hercule may use \"Villains only\" cards. During your \"Attacker Attacks\" phase, you may discard a card from your hand to make your opponent discard the top 3 cards of his Life Deck.",
     "Set": "Buu Saga",
-    "index": "F9",
+    "GT": "No",
+	"index": "F9",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "199b765b-ff6c-43ff-9642-d2c95610e9b8.png"
   },
@@ -1902,7 +2035,8 @@
     "Limit per Deck": "3",
     "Text": "(\"Trunks Energy Sphere\" cannot be used to stop this card.) Sensei Deck. Any of your opponent's Non Personality/Non-Mastery cards with \"win\" and/or \"wins\" in the power box cannot be played or used for the remainder of the turn.",
     "Set": "Buu Saga",
-    "index": "FA",
+    "GT": "No",
+	"index": "FA",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ea64c03b-42dc-4276-9566-52d96de21fe7.png"
   },
@@ -1916,7 +2050,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +3 power stages of damage. Empower 3. For the remainder of Combat, all Non-Combat/Non-Drill cards cost +2 life cards to use.",
     "Set": "Buu Saga",
-    "index": "FB",
+    "GT": "No",
+	"index": "FB",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0592511b-7f6e-4346-928e-c6aa884072ce.png"
   },
@@ -1930,7 +2065,8 @@
     "Limit per Deck": "4",
     "Text": "Villains only. Energy attack doing 3 life cards of damage. This attack does an additional +1 life cards of damage for every \"Villains only\" card in your discard pile. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "FC",
+    "GT": "No",
+	"index": "FC",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "26764317-edf2-419b-a62c-9799540ae88e.png"
   },
@@ -1944,7 +2080,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing 1 life card of damage. Empower 2. This attack does an additional +1 life cards of damage for each card with \"Flight\" in the title in your discard pile. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "FD",
+    "GT": "No",
+	"index": "FD",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "cf5cd83b-ae25-4d24-8025-774e7f8aef2f.png"
   },
@@ -1958,7 +2095,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "FE",
+    "GT": "No",
+	"index": "FE",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e85b8aac-44f1-496f-b0c6-e48d7da4033c.png"
   },
@@ -1972,7 +2110,8 @@
     "Limit per Deck": "1",
     "Text": "When one of your Non-Namekian Style cards goes to the discard pile, remove it from the game instead. All of your Namekian Style attacks gain \"If successful, place the bottom 2 cards of your discard pile on the bottom of your life deck and gain 3 power stages.\"",
     "Set": "Buu Saga",
-    "index": "FF",
+    "GT": "No",
+	"index": "FF",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a75b923a-99f1-4237-be5b-7bdf0a36c497.png"
   },
@@ -1987,7 +2126,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Once per turn, Oolong may use one of your other Allies' personality power as if it were his own.",
     "Set": "Buu Saga",
-    "index": "FG",
+    "GT": "No",
+	"index": "FG",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3526be87-325d-4578-8188-8e59bff6bb9e.png"
   },
@@ -2001,7 +2141,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Energy attack. For the remainder of Combat, when your opponent tries to discard or remove from the game one of your cards in play, you may remove from the game 2 cards in your Sensei Deck to keep it in play. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "FH",
+    "GT": "No",
+	"index": "FH",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fbdf2eb4-f3e9-4d81-b3e0-a5db3b6b642d.png"
   },
@@ -2015,7 +2156,8 @@
     "Limit per Deck": "1",
     "Text": "Once per Combat during your \"Attacker Attacks\" phase, you may discard one of your Orange Style Drills in play to search your Life Deck for 2 different Drills and place them into play. During your Rejuvenation Step, you may place the top Drill in your discard pile on the bottom of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "FI",
+    "GT": "No",
+	"index": "FI",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e040433b-239f-42e2-8781-665d0fcf77ed.png"
   },
@@ -2029,7 +2171,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Physical attack doing +4 power stages of damage. For the remainder of Combat when you perform a focused attack, you may remove from the game 2 cards in your Sensei Deck to have that attack do an additional +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "FJ",
+    "GT": "No",
+	"index": "FJ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e01f8847-9fa4-4e15-8613-8ca4bbc2c85f.png"
   },
@@ -2043,7 +2186,8 @@
     "Limit per Deck": "1",
     "Text": "When you perform a Red Style attack, you may discard the top card of your Life Deck to make it a focused attack. After you stop an attack with a Red Style card that does not remove itself from the game, place it on the bottom of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "FK",
+    "GT": "No",
+	"index": "FK",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5fc06208-abe0-4e3a-a246-cfb473d58373.png"
   },
@@ -2057,7 +2201,8 @@
     "Limit per Deck": "3",
     "Text": "Sensei Deck only. Physical attack doing +3 power stages of damage. For the remainder of Combat, when you perform a Saiyan Style physical attack, you may remove 2 cards in your Sensei Deck from the game to double the Base Damage of the attack. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "FL",
+    "GT": "No",
+	"index": "FL",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "88b1b3d9-551d-4a9f-9d88-af72510f6525.png"
   },
@@ -2071,7 +2216,8 @@
     "Limit per Deck": "1",
     "Text": "You cannot win by the Most Powerful Personality Victory. All of your Saiyan Style attacks gain \"Raise your anger 1 level. Gain 3 power stages.\" During the Rejuvenation Step, if you put any Saiyan Style cards back into your Life Deck, raise your anger 2 levels and your Main Personality gains 4 power stages.",
     "Set": "Buu Saga",
-    "index": "FM",
+    "GT": "No",
+	"index": "FM",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "09c83e73-1b24-4dfd-b11b-a6c52a2badf0.png"
   },
@@ -2085,7 +2231,8 @@
     "Limit per Deck": "3",
     "Text": "Use when entering Combat. You may search your Life Deck for any level of Supreme Kai and place him into play at his highest power stage. For the remainder of the turn, Supreme Kai may use his Personality Power without taking control. If your Supreme Kai is in play at the end of Combat, you may shuffle him into your Life Deck.",
     "Set": "Buu Saga",
-    "index": "FN",
+    "GT": "No",
+	"index": "FN",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "47175692-7330-44df-b817-bd57cf409cb7.png"
   },
@@ -2099,7 +2246,8 @@
     "Limit per Deck": "3",
     "Text": "Focused energy attack. If you declared a Tokui-Waza and your Main Personality is above level 1, you may have him lose a personality level to have this attack do an additional +7 life cards of damage. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "FO",
+    "GT": "No",
+	"index": "FO",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "8e816417-e7ac-40f5-8aae-aa41edd99566.png"
   },
@@ -2113,7 +2261,8 @@
     "Limit per Deck": "3",
     "Text": "If you have Goten and Kid Trunks in play at the same personality level, you may fuse them with the Gotenks Fusion card of the same personality level.",
     "Set": "Buu Saga",
-    "index": "FP",
+    "GT": "No",
+	"index": "FP",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b161e1ca-6a34-445d-8dc1-288cbf6677b6.png"
   },
@@ -2127,7 +2276,8 @@
     "Limit per Deck": "3",
     "Text": "Search your Life Deck and any cards in play for all Dragon Balls you own and set them aside into a new stack. At the beginning of each of your turns, choose a Dragon Ball that is not in play from that stack and place it into play. Your card powers cannot end Combat for the remainder of the game.",
     "Set": "Buu Saga",
-    "index": "FQ",
+    "GT": "No",
+	"index": "FQ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ae6ab34b-81f5-4650-9948-215ee358174f.png"
   },
@@ -2142,7 +2292,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing 10 power stages of damage, or shuffle 10 cards from your discard pile into your Life Deck instead.",
     "Set": "Buu Saga",
-    "index": "FR",
+    "GT": "No",
+	"index": "FR",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a72b8b7f-8950-4ef7-9fbd-21d8e8fcf9d1.png"
   },
@@ -2157,7 +2308,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: At the beginning of every turn choose 2 of your Goku's lower personality levels. For the remainder of that turn, Goku has the Powers and Constant Combat Powers of the chosen 2 levels.",
     "Set": "Buu Saga",
-    "index": "FS",
+    "GT": "No",
+	"index": "FS",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "21c9795a-b261-4857-ab8e-8ff2da25edf6.png"
   },
@@ -2171,7 +2323,8 @@
     "Limit per Deck": "1",
     "Text": "All of your attacks do +1 life cards of damage. All of your opponent's attacks do -1 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "FT",
+    "GT": "No",
+	"index": "FT",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3647ed0d-41ed-4ed9-9592-ea964c55c4ec.png"
   },
@@ -2186,7 +2339,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 7 power stages of damage. This power may be used twice per Combat. When you perform this attack, you may discard a card in your hand to make this a focused attack.",
     "Set": "Buu Saga",
-    "index": "FU",
+    "GT": "No",
+	"index": "FU",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ce43bf1c-be85-44db-94b3-a1af750d246d.png"
   },
@@ -2201,7 +2355,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 8 life cards of damage. Costs 0 power stages to perform. This power may be used twice per Combat. When you perform this attack, you may discard a card in your hand to make this a focused attack.",
     "Set": "Buu Saga",
-    "index": "FV",
+    "GT": "No",
+	"index": "FV",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5e72a183-ad0c-41da-9fd6-a516b95d53ac.png"
   },
@@ -2216,7 +2371,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When entering Combat, you may remove 7 Saiyan Style cards in your discard pile from the game to raise your anger 6 levels. All of your physical attacks do +1 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "FW",
+    "GT": "No",
+	"index": "FW",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fa4501f2-a4b3-4ee7-8efe-4034926f66f1.png"
   },
@@ -2231,7 +2387,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When entering Combat, if you have not used a Constant Combat Power this turn, you may remove 7 Saiyan Style cards in your discard pile from the game to raise your anger 6 levels. Prevent 2 life cards of damage from any attacks performed against you.",
     "Set": "Buu Saga",
-    "index": "FX",
+    "GT": "No",
+	"index": "FX",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ed01b5eb-7788-40ae-aed2-630ce03a4388.png"
   },
@@ -2246,7 +2403,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +5 power stages of damage. If the top card of your discard pile is a Goku Named card, this is a focused attack and lowers your opponent's anger 3 levels.",
     "Set": "Buu Saga",
-    "index": "FY",
+    "GT": "No",
+	"index": "FY",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "67fb09ad-e5bf-4c54-8252-4c35226c83d0.png"
   },
@@ -2261,7 +2419,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Your physical attacks do an additional +2 power stages of damage. Your physical attacks from Goku Names cards do an additional +3 power stages of damage instead.",
     "Set": "Buu Saga",
-    "index": "FZ",
+    "GT": "No",
+	"index": "FZ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "645970d4-4d03-40c7-9c1b-59947df956e4.png"
   },
@@ -2276,7 +2435,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "Fa",
+    "GT": "No",
+	"index": "Fa",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "cffb33cd-536a-4a9f-af5c-e08ef768c4b1.png"
   },
@@ -2291,7 +2451,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. If you have performed at least 2 Saiyan Style attacks this Combat, this attack does an additional +3 power stages of damage and raises your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "Fb",
+    "GT": "No",
+	"index": "Fb",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a4ee1885-9ec0-40e7-8b3c-05b375791293.png"
   },
@@ -2306,7 +2467,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: You do not discard cards from your hand from your opponent’s card effects. Once per turn, you do not have to discard cards from your hand for a card effect and you would get to use that card effect without having to discard the card.",
     "Set": "Buu Saga",
-    "index": "Fc",
+    "GT": "No",
+	"index": "Fc",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "af0061f7-9a1c-4910-baad-60916e58c6d1.png"
   },
@@ -2321,7 +2483,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. You may discard any amount of your Non-Combat cards in play. For each Non-Combat card discarded this way, this attack does an additional +4 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Fd",
+    "GT": "No",
+	"index": "Fd",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e11affe7-b604-4475-9847-15f7294779ce.png"
   },
@@ -2336,7 +2499,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. Costs 1 power stage to perform. This attack cannot be stopped. Effects that prevent damage prevent twice their amount for this attack. Lower your opponent's anger 3 levels.",
     "Set": "Buu Saga",
-    "index": "Fe",
+    "GT": "No",
+	"index": "Fe",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "8afbc720-e038-439a-89bf-72dbb793e8dd.png"
   },
@@ -2351,7 +2515,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. If successful, you may search your Life Deck for either a Drill that raises your PUR or a Drill that lets you gain power stages and place it into play.",
     "Set": "Buu Saga",
-    "index": "Ff",
+    "GT": "No",
+	"index": "Ff",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "092d57f1-f8be-4b63-a03d-ae30340d375a.png"
   },
@@ -2366,7 +2531,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "Fg",
+    "GT": "No",
+	"index": "Fg",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "976dbb1d-1cd3-4865-a0e1-910678774966.png"
   },
@@ -2381,7 +2547,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: You may skip your Power Up Step. If you do, draw 2 cards at the beginning of your next step.",
     "Set": "Buu Saga",
-    "index": "Fh",
+    "GT": "No",
+	"index": "Fh",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f9036160-c148-4c8a-bd52-8c8fa82b7b2e.png"
   },
@@ -2396,7 +2563,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If successful, for the remainder of Combat, you may discard the top card of your Life Deck instead of paying costs for any energy attacks Kid Trunks performs.",
     "Set": "Buu Saga",
-    "index": "Fi",
+    "GT": "No",
+	"index": "Fi",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "88e1f055-4d80-4548-b006-c35b66ab20ff.png"
   },
@@ -2411,7 +2579,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If successful, for the remainder of Combat, you may discard the top card of your Life Deck instead of paying costs for any energy attacks Kid Trunks performs.",
     "Set": "Buu Saga",
-    "index": "Fj",
+    "GT": "No",
+	"index": "Fj",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4d6bb1eb-b31c-4fb4-a217-1e91af31edcd.png"
   },
@@ -2426,7 +2595,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: During your \"Attacker Attacks\" phase, you may discard a card from your hand to have Kid Trunks perform an energy attack that costs 2 power stages to perform.",
     "Set": "Buu Saga",
-    "index": "Fk",
+    "GT": "No",
+	"index": "Fk",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "00f33026-dc13-442a-8e8f-42cf4f658b3b.png"
   },
@@ -2441,7 +2611,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 6 life cards of damage. Costs 3 power stages to perform. For the remainder of Combat, your Kid Trunks does not have to pay power stages to perform energy attacks.",
     "Set": "Buu Saga",
-    "index": "Fl",
+    "GT": "No",
+	"index": "Fl",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d2304972-e158-4013-bd7a-d1543b51e7e1.png"
   },
@@ -2456,7 +2627,8 @@
     "Limit per Deck": "1",
     "Text": "Focused energy attack doing 3 life cards of damage. If successful, all of your energy attacks do +2 life cards of damage for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "Fm",
+    "GT": "No",
+	"index": "Fm",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "766b9adf-b1e5-495d-b11c-9c1ea0391c72.png"
   },
@@ -2471,7 +2643,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "Fn",
+    "GT": "No",
+	"index": "Fn",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4db67f42-2663-4135-a9dc-dce2501be1ab.png"
   },
@@ -2486,7 +2659,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If successful, you may remove from the game a Non-Combat card or Ally in play. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "Fo",
+    "GT": "No",
+	"index": "Fo",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b65a25a3-848e-4fc3-899f-f4fdfd5188ab.png"
   },
@@ -2501,7 +2675,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. You may remove 3 cards in your discard pile from the game to have this attack do an additional +3 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "Fp",
+    "GT": "No",
+	"index": "Fp",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d99b3329-2d50-4874-acd1-59c31961fdd7.png"
   },
@@ -2516,7 +2691,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 life cards of damage. You may remove any number of cards in your discard pile from the game to have Goten gain the same number of power stages. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "Fq",
+    "GT": "No",
+	"index": "Fq",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4dfc8f03-d5fa-4616-a277-782f63b5bba1.png"
   },
@@ -2531,7 +2707,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 5 life cards of damage. You may remove 4 cards in your discard pile from the game to make this a focused attack, raise your anger 1 level, and lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "Fr",
+    "GT": "No",
+	"index": "Fr",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fd4d8f88-0c56-4958-affb-4b86cbab6bd6.png"
   },
@@ -2546,7 +2723,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 3 power stages of damage. If successful, all of your physical attacks do +3 power stages of damage for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "Fs",
+    "GT": "No",
+	"index": "Fs",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a29cdb89-2619-46f0-93da-ac55c86ef3a6.png"
   },
@@ -2561,7 +2739,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "Ft",
+    "GT": "No",
+	"index": "Ft",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ebdb70ee-c0f0-48cc-a739-dc9626cd570c.png"
   },
@@ -2576,7 +2755,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When Goten performs a Styled physical attack, you may remove 4 cards in your discard pile from the game to make it a focused attack.",
     "Set": "Buu Saga",
-    "index": "Fu",
+    "GT": "No",
+	"index": "Fu",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "014dfef8-7bcf-4027-a681-fd68c6dc21d5.png"
   },
@@ -2591,7 +2771,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. Place the bottom card of your discard pile at the bottom of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "Fv",
+    "GT": "No",
+	"index": "Fv",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1e3a3453-a0d0-42f8-98f4-a8197d77b47c.png"
   },
@@ -2606,7 +2787,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. For the remainder of Combat, if you just used a card to place or shuffle cards from your discard pile into your Life Deck, you may also place the bottom 2 cards of your discard pile on the bottom of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "Fw",
+    "GT": "No",
+	"index": "Fw",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "58148df5-c432-4dd1-a0bd-9ad742ba30b9.png"
   },
@@ -2621,7 +2803,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 7 life cards of damage. For the remainder of Combat, you do not have to remove a card from the game to use its Endurance.",
     "Set": "Buu Saga",
-    "index": "Fx",
+    "GT": "No",
+	"index": "Fx",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ddb7a213-f372-410c-ba05-32b32a62278e.png"
   },
@@ -2636,7 +2819,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. Choose 3 cards with different titles in your discard pile. Your opponent chooses one of the 3 cards. The chosen card is placed into your hand and the other 2 cards are removed from the game.",
     "Set": "Buu Saga",
-    "index": "Fy",
+    "GT": "No",
+	"index": "Fy",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "39592f05-96f8-46d3-b134-a5448e9e2270.png"
   },
@@ -2651,7 +2835,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When a focused attack you perform is successful, you may uses its \"if successful\" effects twice.",
     "Set": "Buu Saga",
-    "index": "Fz",
+    "GT": "No",
+	"index": "Fz",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c1d94dad-2b52-4c5e-8837-c179bcb203ed.png"
   },
@@ -2666,7 +2851,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All focused physical attacks you perform do +2 life cards of damage and gain \"if successful, discard one of your opponent's Allies in play.\"",
     "Set": "Buu Saga",
-    "index": "G0",
+    "GT": "No",
+	"index": "G0",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1579298c-416e-4765-9700-cc289b9740d4.png"
   },
@@ -2681,7 +2867,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing +3 power stages of damage. For the remainder of Combat, all attacks you perform with Style and Named cards are focused attacks.",
     "Set": "Buu Saga",
-    "index": "G1",
+    "GT": "No",
+	"index": "G1",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f320f40b-353e-460a-9d80-e154f0507f0b.png"
   },
@@ -2696,7 +2883,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing +4 power stages of damage. You may remove from the game any cards in your discard pile with the word \"focused\" in the power box. For every card removed this way, this attack does an additional +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "G2",
+    "GT": "No",
+	"index": "G2",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fc7b2c2f-be1f-436b-9ed5-90680de22f2b.png"
   },
@@ -2711,7 +2899,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When defending against an attack, you may have one of your Allies take control of Combat until the beginning of your next \"Attacker Attacks\" phase, even if Majin Babidi is 2 power stages above 0 or higher.",
     "Set": "Buu Saga",
-    "index": "G3",
+    "GT": "No",
+	"index": "G3",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6794a5cf-9632-4a27-b780-39365daf45c9.png"
   },
@@ -2726,7 +2915,8 @@
     "Limit per Deck": "1",
     "Text": "(Majin Babidi does not have to be in control of Combat to use this Constant Combat Power.) Constant Combat Power: When your opponent would discard any of your Allies in play, you may choose for any of those Allies to not be discarded. Discard the top 5 cards of your Life Deck for each chosen Ally.",
     "Set": "Buu Saga",
-    "index": "G4",
+    "GT": "No",
+	"index": "G4",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "497ea0f3-cbe7-44cd-a4ce-9b4f896920bc.png"
   },
@@ -2741,7 +2931,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing +1 life cards of damage for each Ally you have in play. All of your Allies gain 1 power stage. Lower your opponent's anger 3 levels.",
     "Set": "Buu Saga",
-    "index": "G5",
+    "GT": "No",
+	"index": "G5",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "3ae1a827-50b8-43bb-96f9-f362e4259744.png"
   },
@@ -2756,7 +2947,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When entering Combat, you may discard the top 2 cards of your Life Deck. If you do, for the remainder of that Combat, you may discard a card from your hand during your \"Attacker Attacks\" phase to have one of your Allies take over Combat until the beginning of your next \"Attacker Attacks\" phase.",
     "Set": "Buu Saga",
-    "index": "G6",
+    "GT": "No",
+	"index": "G6",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "33c33e72-2c55-4db8-ab1c-71cb1b84f7cb.png"
   },
@@ -2771,7 +2963,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "G7",
+    "GT": "No",
+	"index": "G7",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "133de6ff-0283-4d47-9404-4694a17ade1c.png"
   },
@@ -2786,7 +2979,8 @@
     "Limit per Deck": "1",
     "Text": "(Majin Babidi does not have to be in control of Combat to use this Constant Combat Power.) Constant Combat Power: All attacks your Allies perform do an additional +3 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "G8",
+    "GT": "No",
+	"index": "G8",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b7737fdc-0950-48bd-b0ff-1232b010ba9a.png"
   },
@@ -2801,7 +2995,8 @@
     "Limit per Deck": "1",
     "Text": "Energy attack doing 5 life cards of damage. If successful, search your discard pile for a card with \"Majin\" in the title and place it on top of your Life Deck.",
     "Set": "Buu Saga",
-    "index": "G9",
+    "GT": "No",
+	"index": "G9",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "460906ea-fff2-443a-99df-e3ed8707d3a3.png"
   },
@@ -2816,7 +3011,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Any attacks you perform that have \"Majin\" in the title are focused attacks. During the Rejuvenation Step, if you place a card with \"Majin\" in the title at the bottom of your Life Deck gain 5 power stages.",
     "Set": "Buu Saga",
-    "index": "GA",
+    "GT": "No",
+	"index": "GA",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "eb48f726-012e-4979-bd7a-2dc46a510f02.png"
   },
@@ -2831,7 +3027,8 @@
     "Limit per Deck": "1",
     "Text": "Focused energy attack doing 6 life cards of damage. You may discard a card with \"Majin\" in the title from your hand. If you do, this power may be used a second time this Combat.",
     "Set": "Buu Saga",
-    "index": "GB",
+    "GT": "No",
+	"index": "GB",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "40a55d59-ce98-4863-a64c-13bcf6e8beef.png"
   },
@@ -2846,7 +3043,8 @@
     "Limit per Deck": "1",
     "Text": "Stops a physical attack. Search the top 3 cards of your Life Deck for a card with \"Majin\" in the title and place it into your hand. The other cards are placed on top of your Life Deck in any order.",
     "Set": "Buu Saga",
-    "index": "GC",
+    "GT": "No",
+	"index": "GC",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "8f4232c0-3938-4f77-b788-a5f4e689bfd1.png"
   },
@@ -2861,7 +3059,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "GD",
+    "GT": "No",
+	"index": "GD",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c449e1d7-5a26-4bea-9f14-1a359d2c6d87.png"
   },
@@ -2876,7 +3075,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When you and your opponent use the Physical Attack Table for a physical attack, the Base Damage of the physical attack is reduced by -2 when performed against your Majin Vegeta and gains +2 when performed by your Majin Vegeta.",
     "Set": "Buu Saga",
-    "index": "GE",
+    "GT": "No",
+	"index": "GE",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6e920684-5c5c-482d-85bc-297d5bca0dcd.png"
   },
@@ -2891,7 +3091,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +3 power stages of damage. If you did not declare a Tokui-Waza, you may use this power a second time this Combat.",
     "Set": "Buu Saga",
-    "index": "GF",
+    "GT": "No",
+	"index": "GF",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "dbab02ce-5070-4b66-9e0d-3c27065b5743.png"
   },
@@ -2906,7 +3107,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. For the remainder of Combat, all of your other physical attacks do +2 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "GG",
+    "GT": "No",
+	"index": "GG",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0acc0dd4-736f-4d2c-aa5c-8f225da64eeb.png"
   },
@@ -2921,7 +3123,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: You cannot use Endurance. The first life card of damage from the first 2 successful attacks performed against you are placed in your hand instead of discarded or removed from the game. All of your physical attacks do +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "GH",
+    "GT": "No",
+	"index": "GH",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a646d89b-889c-492e-9c49-b3f0c8c4979d.png"
   },
@@ -2936,7 +3139,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Prevent 2 life cards of damage from each attack your opponent performs. Power: Shuffle the top 2 Styled cards of your discard pile into your Life Deck.",
     "Set": "Buu Saga",
-    "index": "GI",
+    "GT": "No",
+	"index": "GI",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f5be4e31-e65f-4edb-9033-fab23c36105c.png"
   },
@@ -2951,7 +3155,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "GJ",
+    "GT": "No",
+	"index": "GJ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "953ed237-46ba-4b58-8022-51d003886dad.png"
   },
@@ -2966,7 +3171,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: After taking damage from an attack, take the top card of your discard pile and place it at the bottom of your Life Deck. Power: Stops a physical or energy attack. This card can stop focused attacks.",
     "Set": "Buu Saga",
-    "index": "GK",
+    "GT": "No",
+	"index": "GK",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6fa5d422-4052-401c-95c8-4fa17fdc2d4e.png"
   },
@@ -2981,7 +3187,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: All of your attacks do an additional +1 life cards of damage. Power: Physical attack doing +3 power stages of damage. Raise your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "GL",
+    "GT": "No",
+	"index": "GL",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "26d09de7-6d7d-456f-a0ca-1f1331206529.png"
   },
@@ -2996,7 +3203,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "Buu Saga",
-    "index": "GM",
+    "GT": "No",
+	"index": "GM",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "10481f62-58c9-415d-85ec-149eac5e80b4.png"
   },
@@ -3011,7 +3219,8 @@
     "Limit per Deck": "1",
     "Text": "Power: Energy attack doing 5 life cards of damage. Power: Physical attack doing +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "GN",
+    "GT": "No",
+	"index": "GN",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "44fa0875-e71c-44f8-a091-fc721ee86844.png"
   },
@@ -3025,7 +3234,8 @@
     "Limit per Deck": "1",
     "Text": "Draw 3 cards. Place the top card from your discard pile at the bottom of your life deck.",
     "Set": "Buu Saga",
-    "index": "GO",
+    "GT": "No",
+	"index": "GO",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e86627f8-11f6-4d6d-8c5d-83ae002b3928.png"
   },
@@ -3039,7 +3249,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. Empower 4. Search your Life Deck for up to 5 Red Style Drills and place them into play. Raise your anger 1 level. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "GP",
+    "GT": "No",
+	"index": "GP",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "9584bfa7-010f-488e-b7f4-2a3da3a2a597.png"
   },
@@ -3053,7 +3264,8 @@
     "Limit per Deck": "3",
     "Text": "For the remainder of Combat, when one fo your Allies uses a personality power to perform an attack it does an additional +2 life cards of damage. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "GQ",
+    "GT": "No",
+	"index": "GQ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "39689650-e000-482f-8f38-184eddbcd439.png"
   },
@@ -3067,7 +3279,8 @@
     "Limit per Deck": "3",
     "Text": "Focused energy attack doing 2 life cards of damage. Costs 1 power stage to perform. Remove from the game after use. Empower 4. This attack is no longer focused. This attack stays on the table to be used 2 more times this Combat without using its Empower.",
     "Set": "Buu Saga",
-    "index": "GR",
+    "GT": "No",
+	"index": "GR",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "65c5ee1d-9029-4ae5-b4d1-c6d37a68c67b.png"
   },
@@ -3081,7 +3294,8 @@
     "Limit per Deck": "3",
     "Text": "Use only at the beginning of your Discard Step in a turn that you skipped Combat. Shuffle 4 cards in your discard pile into your Life Deck. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "GS",
+    "GT": "No",
+	"index": "GS",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e5aa92cb-cdcb-46ed-85a8-9ffafe963996.png"
   },
@@ -3095,7 +3309,8 @@
     "Limit per Deck": "4",
     "Text": "All attacks you perform with Named cards that match your Main Personality do +2 power stages of damage. If your Main Personality is Vegeta, his PUR is increased by +1.",
     "Set": "Buu Saga",
-    "index": "GT",
+    "GT": "No",
+	"index": "GT",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "b86aea22-31b0-461a-b0f6-e8f721165589.png"
   },
@@ -3110,7 +3325,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: Gohan's PUR gains +X. X = the number of Gohan Named cards in your discard pile. All attacks Gohan performs do +3 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "GU",
+    "GT": "No",
+	"index": "GU",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4db5af22-81bf-4eba-a496-dfe1233f17d3.png"
   },
@@ -3124,7 +3340,8 @@
     "Limit per Deck": "3",
     "Text": "Your Non-Drill cards that have headshots that match your Main Personality are considered Named cards for your Main Personality.",
     "Set": "Buu Saga",
-    "index": "GV",
+    "GT": "No",
+	"index": "GV",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fcc0e00e-5824-4768-887b-76ae54ed6059.png"
   },
@@ -3139,7 +3356,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 3. Physical attack doing +4 power stages of damage. If your Main Personality is at level 2 or above, this attack does an additional +4 life cards of damage and is a focused attack. If successful, search your Life Deck for a Drill and place it into play.",
     "Set": "Buu Saga",
-    "index": "GW",
+    "GT": "No",
+	"index": "GW",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5e31d1a7-9235-42cd-93b4-5915cade1009.png"
   },
@@ -3153,7 +3371,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +4 power stages of damage. Empower 2. For the remainder of Combat, during each player's \"Attacker Attacks\" phase, that player must perform an attack or pass. Raise your anger 1 level.",
     "Set": "Buu Saga",
-    "index": "GX",
+    "GT": "No",
+	"index": "GX",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "6a9f8584-4d7a-4947-a6e7-90919e1beb80.png"
   },
@@ -3167,7 +3386,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If you declared a non-Red Tokui-Waza, for the remainder of Combat, shuffler any Non-Drill Styled card into your Life Deck after use unless the card removes itself from the game.",
     "Set": "Buu Saga",
-    "index": "GY",
+    "GT": "No",
+	"index": "GY",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "42f864b5-e9b3-478e-b959-bd957d1f41e1.png"
   },
@@ -3182,7 +3402,8 @@
     "Limit per Deck": "1",
     "Text": "Focused physical attack doing +3 power stages of damage. Shuffle any Goten personality cards in your discard pile into your Life Deck. You may raise your or your opponent's anger 1 level.",
     "Set": "Buu Saga",
-    "index": "GZ",
+    "GT": "No",
+	"index": "GZ",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "1ca0567e-e7c3-42ba-aa55-989b574f7052.png"
   },
@@ -3196,7 +3417,8 @@
     "Limit per Deck": "3",
     "Text": "Focused energy attack doing 3 life cards of damage. Empower 3. If successful, search your Life Deck for a Drill and place it into play.",
     "Set": "Buu Saga",
-    "index": "Ga",
+    "GT": "No",
+	"index": "Ga",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c61ab870-6780-4a40-88b5-9ce78c2bbddb.png"
   },
@@ -3210,7 +3432,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. For the remainder of Combat, or until your opponent plays \"Black Misguiding Punch\" (whichever happens first), when your opponent searches a Life Deck or discard pile for a card, you may search and choose the cards instead of your opponent.",
     "Set": "Buu Saga",
-    "index": "Gb",
+    "GT": "No",
+	"index": "Gb",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "fc7601c3-8038-41b0-ba75-b4cccb63670d.png"
   },
@@ -3224,7 +3447,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +3 power stages of damage. If you have 6 or more Drills in play, this is a focused attack that does an additional +7 life cards of damage. If successful, shuffle all Drills in your discard pile back into your Life Deck. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Gc",
+    "GT": "No",
+	"index": "Gc",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "984512ad-e887-4d31-86e5-eac27d8eb5f4.png"
   },
@@ -3238,7 +3462,8 @@
     "Limit per Deck": "3",
     "Text": "You may put any cards in your discard pile into your Sensei Deck. This power cannot raise your Sensei Deck about its maximum deck size. Your Main Personality gains 5 power stages.",
     "Set": "Buu Saga",
-    "index": "Gd",
+    "GT": "No",
+	"index": "Gd",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "7439e44b-2b9b-4d18-b672-915d4b90c538.png"
   },
@@ -3252,7 +3477,8 @@
     "Limit per Deck": "4",
     "Text": "Discard all Drills in play. Each player may then search hs discard pile and Life Deck for Drills different than those he just discarded and place them into play (up to the same number discarded).",
     "Set": "Buu Saga",
-    "index": "Ge",
+    "GT": "No",
+	"index": "Ge",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "938d5cf4-6885-4c2d-ae7b-fb6c2a4560c9.png"
   },
@@ -3267,7 +3493,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When you perform an attack, raise your anger 1 level. If Goku is in play, raise your anger 2 levels instead.",
     "Set": "Buu Saga",
-    "index": "Gf",
+    "GT": "No",
+	"index": "Gf",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c3c29789-8333-46ce-8aa7-e36e9ec33e81.png"
   },
@@ -3282,7 +3509,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When entering Combat and the top card of your discard pile is a Saiyan Style card, you may remove it from the game to raise your anger 2 levels and for the remainder of Combat, all physical attacks you perform do +2 power stages of damage.",
     "Set": "Buu Saga",
-    "index": "Gg",
+    "GT": "No",
+	"index": "Gg",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "99b09cc7-5208-4207-92ce-2cb5c6ad91d6.png"
   },
@@ -3297,7 +3525,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing +4 power stages of damage. If the top card of your discard pile is a Saiyan Style card the first time you perform this attack each Combat, then this attack may be used a second time this Combat, and all attacks you perform do +2 life cards of damage for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "Gh",
+    "GT": "No",
+	"index": "Gh",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "333f9874-a49d-4347-9255-5ac2a1f14213.png"
   },
@@ -3312,7 +3541,8 @@
     "Limit per Deck": "1",
     "Text": "This power may only be used once per game. Shuffle the top 15 Saiyan Style cards in your discard pile back into your Life Deck.",
     "Set": "Buu Saga",
-    "index": "Gi",
+    "GT": "No",
+	"index": "Gi",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "9a71e418-8dfa-45bb-8ae6-323ac725f433.png"
   },
@@ -3327,7 +3557,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Combat Power: When entering Combat, you may discard a card in your hand. If you do, for the remainder of Combat any Saiyan Style attacks your Broly performs are focused attacks.",
     "Set": "Buu Saga",
-    "index": "Gj",
+    "GT": "No",
+	"index": "Gj",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "54a51b3b-5f9b-4222-b18a-0ad207128c7d.png"
   },
@@ -3341,7 +3572,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 6 life cards of damage. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "Gk",
+    "GT": "No",
+	"index": "Gk",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e4f9e1e0-2657-44f7-b459-b3cea4951f9d.png"
   },
@@ -3355,7 +3587,8 @@
     "Limit per Deck": "4",
     "Text": "Villains only. When entering Combat as the active player, you may search your Life Deck for a \"Villains only\" card and place it into your hand. If Broly is your Main Personality, you may also use this Drill when entering Combat as the opposing player. You can only have 1 \"Broly's Evil Drill\" in play at a time.",
     "Set": "Buu Saga",
-    "index": "Gl",
+    "GT": "No",
+	"index": "Gl",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "432cd706-335a-43d3-ac87-94f57df5a0af.png"
   },
@@ -3369,7 +3602,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 6 life cards of damage. If used by Broly, your opponent cannot use Combat cards for the remainder of Combat. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Gm",
+    "GT": "No",
+	"index": "Gm",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "7087cd95-b352-433f-b9a2-422bf49b23ef.png"
   },
@@ -3383,7 +3617,8 @@
     "Limit per Deck": "4",
     "Text": "Broly only. Physical attack doing +4 power stages of damage. If the top 2 cards of your discard pile are Saiyan Style cards, this is a focused attack and for the remainder of Combat damage from your attacks cannot be prevented.",
     "Set": "Buu Saga",
-    "index": "Gn",
+    "GT": "No",
+	"index": "Gn",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "edd309ab-f082-48c1-b6bb-4eed9542ea4e.png"
   },
@@ -3397,7 +3632,8 @@
     "Limit per Deck": "2",
     "Text": "Broly only. Stops a physical attack or energy attack. This card stays on the table to be used 1 more time this Combat. If used a second time this Combat, remove it from the game. At the end of Combat, if this card is used only once this Combat, shuffle it back into your Life Deck. Limit 2 per deck.",
     "Set": "Buu Saga",
-    "index": "Go",
+    "GT": "No",
+	"index": "Go",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "298ca329-038b-4f89-ab59-9a3724d2ce9e.png"
   },
@@ -3412,7 +3648,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance X. X = 6 if Broly is your Main Personality, otherwise X = 3. Physical attack doing +2 life cards of damage. If used by Broly, this attack does an additional +3 power stages of damage and discards one of your opponent's Non-Combat cards in play.",
     "Set": "Buu Saga",
-    "index": "Gp",
+    "GT": "No",
+	"index": "Gp",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "549002d8-bf96-483e-9657-f6ccfc57e0df.png"
   },
@@ -3426,7 +3663,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing 7 power stages of damage. If the personality performing this attack has a higher power rating than the personality defending against this attack, your opponent cannot use Mastery and Sensei cards for the remainder of the turn.",
     "Set": "Buu Saga",
-    "index": "Gq",
+    "GT": "No",
+	"index": "Gq",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "61e67a48-a105-48de-ac66-42e708e4723e.png"
   },
@@ -3440,7 +3678,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If the personality performing this attack has a higher power rating than the personality defending against this attack, discard one of your opponent's Non-Combat cards in play.",
     "Set": "Buu Saga",
-    "index": "Gr",
+    "GT": "No",
+	"index": "Gr",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f4a9c163-c766-4b8e-85ce-12f3547e29ce.png"
   },
@@ -3454,7 +3693,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If the personality performing this attack has a higher power rating than the personality defending against this attack, double the Base Damage from the Physical Attack Table for this attack.",
     "Set": "Buu Saga",
-    "index": "Gs",
+    "GT": "No",
+	"index": "Gs",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "5c49d8f5-b730-4800-bf1b-5d06d6c2947b.png"
   },
@@ -3468,7 +3708,8 @@
     "Limit per Deck": "3",
     "Text": "Raise your anger 2 levels. Place the bottom 2 cards in your discard pile at the bottom of your Life Deck. If your Main Personality's power rating is higher than your opponent's Main Personality's, draw a card. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Gt",
+    "GT": "No",
+	"index": "Gt",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d8aab968-2a60-46bf-bb34-89ac90bccf2e.png"
   },
@@ -3482,7 +3723,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. If the personality performing this attack has a higher power rating than the personality defending against this attack, the next Styled attack you perform this Combat becomes a focused attack.",
     "Set": "Buu Saga",
-    "index": "Gu",
+    "GT": "No",
+	"index": "Gu",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f70ca7dc-6c5f-4600-a22d-26bf3379dd99.png"
   },
@@ -3496,7 +3738,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +4 power stages of damage. If the personality performing this attack has a higher power rating than the personality defending against this attack, discard up to 2 of your opponent's Allies in play.",
     "Set": "Buu Saga",
-    "index": "Gv",
+    "GT": "No",
+	"index": "Gv",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2eca9180-da7e-4eaf-9b56-581d9f6e2213.png"
   },
@@ -3510,7 +3753,8 @@
     "Limit per Deck": "3",
     "Text": "Saiyan Heritage only. Use when you perform an attack. That attack does an additional +2 life cards of damage for each Saiyan Heritage personality card you have in play. Draw a card. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Gw",
+    "GT": "No",
+	"index": "Gw",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e1be7f7f-196d-49da-bd07-faff8883644f.png"
   },
@@ -3524,7 +3768,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack. Choose a rarity. For the remainder of Combat, all cards in your discard pile are now of the chosen rarity while in your discard pile.",
     "Set": "Buu Saga",
-    "index": "Gx",
+    "GT": "No",
+	"index": "Gx",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "e595232c-a002-4514-a0ff-c7184ebe28fb.png"
   },
@@ -3538,7 +3783,8 @@
     "Limit per Deck": "4",
     "Text": "Goku only. Search your Life Deck for a Battleground or Location and place it into play. For the remainder of the turn, no other Battlegrounds and Locations can be placed in play and the new Battleground or Location cannot be discarded or removed from the game.",
     "Set": "Buu Saga",
-    "index": "Gy",
+    "GT": "No",
+	"index": "Gy",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2ba0b8b3-73cc-4524-b230-a54287cb1a3e.png"
   },
@@ -3552,7 +3798,8 @@
     "Limit per Deck": "1",
     "Text": "Heroes only. Stops a non-focused energy attack. Stops all non-focused energy attacks performed against you for the remainder of Combat. Limit 1 per deck. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "Gz",
+    "GT": "No",
+	"index": "Gz",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "10915673-052d-429f-a5b5-c2c17b0bcd53.png"
   },
@@ -3566,7 +3813,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. When entering Combat, as the active player, you may search your Life Deck for a \"Heroes only\" card and place it into your hand. You can only have 1 \"Heroic Drill\" in play at a time.",
     "Set": "Buu Saga",
-    "index": "H0",
+    "GT": "No",
+	"index": "H0",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f7cee0e9-112a-4ac3-a5f7-b167da4857f2.png"
   },
@@ -3580,7 +3828,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. This attack does an additional +X life cards of damage, where X is this personality's PUR. Lower your opponent's anger 2 levels.",
     "Set": "Buu Saga",
-    "index": "H1",
+    "GT": "No",
+	"index": "H1",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "a7ee3c6b-531e-4194-8953-6f99941469ee.png"
   },
@@ -3594,7 +3843,8 @@
     "Limit per Deck": "1",
     "Text": "Use in your opponents \"Attacker Attacks\" phase when he performs an attack. All secondary effects of that attack are now \"if successful\" effects. Draw a card. You may still defend against the attack. Limit 1 per deck.",
     "Set": "Buu Saga",
-    "index": "H2",
+    "GT": "No",
+	"index": "H2",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2859f378-6458-4fd9-aa78-bdabb372bf93.png"
   },
@@ -3608,7 +3858,8 @@
     "Limit per Deck": "4",
     "Text": "Krillin only. Physical attack doing +1 power stages of damage. Raise your anger 1 level. This card stays on the table to be used 2 more times this Combat. Remove from the game after use.",
     "Set": "Buu Saga",
-    "index": "H3",
+    "GT": "No",
+	"index": "H3",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "4927b9e5-478b-4b2e-ad77-e995a8098b16.png"
   },
@@ -3622,7 +3873,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. You may discard one of your Non-Combat cards in play. If successful and you discard a Non-Combat card for this effect, your opponent cannot use Non-Combat cards for the remainder of Combat.",
     "Set": "Buu Saga",
-    "index": "H4",
+    "GT": "No",
+	"index": "H4",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "2238393c-a2f4-463e-92c0-d29e725940de.png"
   },
@@ -3637,7 +3889,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 3 life cards of damage. For the remainder of Combat, all attacks your Allies perform do an additional +1 power stages and +1 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "H5",
+    "GT": "No",
+	"index": "H5",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "0ccf198e-d105-466e-adbc-bf9ae5683ee3.png"
   },
@@ -3651,7 +3904,8 @@
     "Limit per Deck": "3",
     "Text": "Place this card into play and place the bottom 3 cards of your Life Deck under it. At the beginning of each of your turns, remove from the game one of those cards. When you remove the last card, discard any Battlegrounds and Locations in play and none may be played for the remainder of the game.",
     "Set": "Buu Saga",
-    "index": "H6",
+    "GT": "No",
+	"index": "H6",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "57b41fde-1984-459f-9258-b871cc4ebdc6.png"
   },
@@ -3665,7 +3919,8 @@
     "Limit per Deck": "3",
     "Text": "Attach this card to a Main Personality. While attached, when a card effect would raise his anger, that amount is reduced by 1 before modifiers unless he has used \"Goku's Farewell.\" Only 1 \"Mind Control Device\" may be attached to this Personality at a time.",
     "Set": "Buu Saga",
-    "index": "H7",
+    "GT": "No",
+	"index": "H7",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "589b35f4-5e4d-4ad3-9828-d9eac2d9478d.png"
   },
@@ -3679,7 +3934,8 @@
     "Limit per Deck": "4",
     "Text": "When entering Combat, discard one of your Non-Combat cards in play.",
     "Set": "Buu Saga",
-    "index": "H8",
+    "GT": "No",
+	"index": "H8",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "09bad676-196f-4e6d-bbdc-7ea6c99def89.png"
   },
@@ -3694,7 +3950,8 @@
     "Limit per Deck": "1",
     "Text": "(Paragus does not have to be in control of Combat to use this Constant Combat Power.) Constant Combat Power: If your Main Personality is Broly, no card effects can lower Broly's anger and personality levels, and card effects cannot prevent Broly from gaining anger except for \"Mind Control Device\".",
     "Set": "Buu Saga",
-    "index": "H9",
+    "GT": "No",
+	"index": "H9",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "ebb9acd7-e07b-40c5-827f-7db736bffe71.png"
   },
@@ -3708,7 +3965,8 @@
     "Limit per Deck": "3",
     "Text": "Heroes only. Choose one of your Allies in play. If you chose an Ally draw a card. For the remainder of Combat, the chosen Ally may take control of Combat even if your Main Personality is 2 power stages above 0 or higher.",
     "Set": "Buu Saga",
-    "index": "HA",
+    "GT": "No",
+	"index": "HA",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "d0766485-3e6c-4abf-87be-a02bed6279d5.png"
   },
@@ -3722,7 +3980,8 @@
     "Limit per Deck": "3",
     "Text": "You may discard a card in your hand that can perform an energy attack to stop an energy attack. Raise your Main Personality's PUR by +2 while this Drill is in play.",
     "Set": "Buu Saga",
-    "index": "HB",
+    "GT": "No",
+	"index": "HB",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "8c25d2c5-0331-446d-808c-ca0454e1c386.png"
   },
@@ -3736,7 +3995,8 @@
     "Limit per Deck": "3",
     "Text": "For the remainder of Combat at the beginning of each of your \"Attacker Attacks\" phases, you may have one of your Allies in play pay any amount of power stages to have your Main Personality gain an equal amount of power stages.",
     "Set": "Buu Saga",
-    "index": "HC",
+    "GT": "No",
+	"index": "HC",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "98cd5ae7-798b-4a54-9f1e-6b2a7e40617d.png"
   },
@@ -3750,7 +4010,8 @@
     "Limit per Deck": "3",
     "Text": "Energy attack. If the personality performing this attack has a higher power rating than the personality defending against this attack, raise your anger 1 level and for the remainder of Combat, all of your other attacks do +2 life cards of damage.",
     "Set": "Buu Saga",
-    "index": "HD",
+    "GT": "No",
+	"index": "HD",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "c0b1d106-a23f-423a-a7e7-80509bf75533.png"
   },
@@ -3764,7 +4025,8 @@
     "Limit per Deck": "4",
     "Text": "Energy attack doing 6 life cards of damage. If used by Vegeta, then for the remainder of Combat the bottom 15 cards of your discard pile are Vegeta Named cards while in your discard pile.",
     "Set": "Buu Saga",
-    "index": "HE",
+    "GT": "No",
+	"index": "HE",
     "set_id": "25e6dccb-c41c-409b-b5ab-1f797ed94414",
     "image": "f6243b98-9b81-4f0a-ba08-199810a014af.png"
   }

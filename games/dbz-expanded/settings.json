@@ -2,7 +2,7 @@
   "gameName": "dbz-expanded",
   "addNValue": 3,
   "additionalAddPile": "Sensei Deck",
-  "hiddenSets": [],
+  "hiddenSets": ["2768310b-7a1d-4fef-beb9-1e7267abecc3"],
   "submissionDefaultDesigner": "Official",
   "submissionDesignerExcludedSets": ["Playtest"],
   "cardPreview": {
@@ -19,7 +19,8 @@
   "filterOptions": [
     "Type",
     "Style",
-	"Set", 
+	"Set",
+	"GT",
 	"Rarity"
   ],
   "groupOrder": [

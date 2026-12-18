@@ -8,7 +8,8 @@
     "Limit per Deck": "",
     "Text": "",
     "Set": "GT Promos",
-    "index": "LH",
+    "GT": "Yes",
+	"index": "LH",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "57ebf888-1521-442b-80f6-f8fd1fdd5143.png"
   },
@@ -21,7 +22,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Choose 1 of your opponent's Allies in play. Gain control of that Ally until the end of Combat, and that Ally can take control of Combat for your MP regardless of your MP's current power stage.",
     "Set": "GT Promos",
-    "index": "LI",
+    "GT": "Yes",
+	"index": "LI",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "911005c7-2bd3-4458-bd1f-109a99b49e5a.png"
   },
@@ -34,7 +36,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Once per turn, during your Attack Phase you may look at your opponent's hand.",
     "Set": "GT Promos",
-    "index": "LJ",
+    "GT": "Yes",
+	"index": "LJ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "d2e1f250-13ae-4a7e-a082-043139522d80.png"
   },
@@ -47,7 +50,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. For the rest of Combat, when your opponent stops an attack performed by an Ally, he must discard a card from his Life Deck.",
     "Set": "GT Promos",
-    "index": "LK",
+    "GT": "Yes",
+	"index": "LK",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "0fb0ebf9-1cf9-48ac-981b-0c3c23cc6686.png"
   },
@@ -60,7 +64,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. All numbers on the Physical Attack Table are 3 for the rest of Combat.",
     "Set": "GT Promos",
-    "index": "LL",
+    "GT": "Yes",
+	"index": "LL",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e7e3e6b5-360f-46e3-9ce5-052b295a77cc.png"
   },
@@ -73,7 +78,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 3: Energy attack doing 12 life cards of damage. Your opponent discards a card from his hand. Draw a card. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "LM",
+    "GT": "Yes",
+	"index": "LM",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "b9f88d1d-9e9d-49f6-b1c1-166eed8ab572.png"
   },
@@ -86,7 +92,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. Search your Life Deck for a Non-Combat, Location, or Battleground card and set it aside. Put that card into your hand at the end of your next turn. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "LN",
+    "GT": "Yes",
+	"index": "LN",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c076cf89-7d04-409e-8293-68cd527d9033.png"
   },
@@ -99,7 +106,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance X. (The Endurance on the card equals your MP's current PUR.) Raise your MP to its highest power stage. You may shuffle 3 cards in your Discard Pile into your Life Deck for Each Dragon Ball you have in play. Look at your opponent's hand and play and use a card from it. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "LO",
+    "GT": "Yes",
+	"index": "LO",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e021e498-9d14-4b48-9866-671da2bc4349.png"
   },
@@ -112,7 +120,8 @@
     "Limit per Deck": "1",
     "Text": "Physical attack doing 10 power stages of damage. Your opponent discards a card from his hand. Search your discard pile from a Gohan Named card and place it in your hand.",
     "Set": "GT Promos",
-    "index": "LP",
+    "GT": "Yes",
+	"index": "LP",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3bef4e70-3b16-439d-bfb3-58b9becbab64.png"
   },
@@ -125,7 +134,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, draw the top card of your discard pile. If it is a Goku Named card, your attacks do +5 power stages of damage this turn.",
     "Set": "GT Promos",
-    "index": "LQ",
+    "GT": "Yes",
+	"index": "LQ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "67678646-c1a6-4d57-87af-5946e5caa62b.png"
   },
@@ -138,7 +148,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, search your Life Deck for a Physical Combat card and place it in your hand. If you then have 6 or more cards in your hand, advance your MP 1 level.",
     "Set": "GT Promos",
-    "index": "LR",
+    "GT": "Yes",
+	"index": "LR",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "99e5b34b-3452-44f6-aaea-a4c2b5beb5ed.png"
   },
@@ -151,7 +162,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "GT Promos",
-    "index": "LS",
+    "GT": "Yes",
+	"index": "LS",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c4231b3c-a3b5-4c5e-bd82-53ce1b079722.png"
   },
@@ -164,7 +176,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "GT Promos",
-    "index": "LT",
+    "GT": "Yes",
+	"index": "LT",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "22a2c2e7-5dd0-45a6-8255-f014c2ebe668.png"
   },
@@ -177,7 +190,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "GT Promos",
-    "index": "LU",
+    "GT": "Yes",
+	"index": "LU",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "411c2ecd-f086-4d9b-9069-79ff5ff6129f.png"
   },
@@ -190,7 +204,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "GT Promos",
-    "index": "LV",
+    "GT": "Yes",
+	"index": "LV",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "96d1afe9-d043-4127-bfbf-3bbdfd01b3d8.png"
   },
@@ -203,7 +218,8 @@
     "Limit per Deck": "1",
     "Text": "",
     "Set": "GT Promos",
-    "index": "LW",
+    "GT": "Yes",
+	"index": "LW",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c3c41ef2-17ab-4a5b-82d9-df23a29a674a.png"
   },
@@ -216,7 +232,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: At the beginning of your turn and when entering Combat, look at the top 8 cards of your Life Deck and put them back in any order.",
     "Set": "GT Promos",
-    "index": "LX",
+    "GT": "Yes",
+	"index": "LX",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "11d56638-dae8-4735-9595-649ad014c388.png"
   },
@@ -229,7 +246,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 8 life cards of damage. This attack is unstoppable.",
     "Set": "GT Promos",
-    "index": "LY",
+    "GT": "Yes",
+	"index": "LY",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "086c3064-f204-4694-b845-1d3267710488.png"
   },
@@ -242,7 +260,8 @@
     "Limit per Deck": "3",
     "Text": "Any Remain on your cards gains +1.",
     "Set": "GT Promos",
-    "index": "LZ",
+    "GT": "Yes",
+	"index": "LZ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e48363b3-db48-4f14-bf80-50756ae452d3.png"
   },
@@ -255,7 +274,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Expanded only and Sensei Deck only. Masked. 0: Focused energy attack doing PAT+3 power stages of damage. Empower 3. Remain 1. Shift a card that's an Ultra rare. Augment a card that has a DBZ card back. Train an Ability. If you declared a Tokui-Waza, raise your anger 2 levels. Discard any cards in any player's Sensei Deck.",
     "Set": "GT Promos",
-    "index": "La",
+    "GT": "Yes",
+	"index": "La",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e0a542d9-5892-4bab-a3a7-a9a4f9bf5ba0.png"
   },
@@ -268,7 +288,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When you discard cards from your opponent's Life Deck from effects that are not damage, the cards are removed from the game instead. If a Dragon Ball would be discarded, play it under your control as if it were captured.",
     "Set": "GT Promos",
-    "index": "Lb",
+    "GT": "Yes",
+	"index": "Lb",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "929ded3c-f186-42a5-9894-69ddcbcce576.png"
   },
@@ -281,7 +302,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Physical attack doing +5 power stages of damage. If used against a personality with \"Shenron\" in the title, place the bottom 3 cards of your Discard Pile at the bottom of your Life Deck. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Lc",
+    "GT": "Yes",
+	"index": "Lc",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "bc13e119-2079-4372-9ea0-be88a8ee8acc.png"
   },
@@ -294,7 +316,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Focused energy attack doing 3 power stages and 12 life cards of damage. If this attack becomes Masked, put this card at the bottom of your Life Deck after use.",
     "Set": "GT Promos",
-    "index": "Ld",
+    "GT": "Yes",
+	"index": "Ld",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "73d2f236-fe2b-4e96-8e57-652db78f7fac.png"
   },
@@ -307,7 +330,8 @@
     "Limit per Deck": "4",
     "Text": "3: Energy attack doing 5 life cards of damage. Remain 2.",
     "Set": "GT Promos",
-    "index": "Le",
+    "GT": "Yes",
+	"index": "Le",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "92d399e4-43c3-4f9b-81ff-c427390ba060.png"
   },
@@ -320,7 +344,8 @@
     "Limit per Deck": "4",
     "Text": "Your energy attacks do +1 life card of damage for each Setup you have in play. You can only have 1 copy of this Drill in play at a time.",
     "Set": "GT Promos",
-    "index": "Lf",
+    "GT": "Yes",
+	"index": "Lf",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "bbfc44a7-38b8-41c6-ac5f-8326857a1878.png"
   },
@@ -333,7 +358,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 3. Physical attack. This attack does +1 power stage for each Pan Named card in your Discard Pile.",
     "Set": "GT Promos",
-    "index": "Lg",
+    "GT": "Yes",
+	"index": "Lg",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "0bf1869e-ee87-4c10-9530-5bbad6eebfcf.png"
   },
@@ -346,7 +372,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance 1. (If you Shift for this card, draw a card.) Shuffle your hand into your Deck and draw the same number of cards that were in your hand. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "Lh",
+    "GT": "Yes",
+	"index": "Lh",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ce33bf46-0d31-4463-b8bd-2ddc09d20499.png"
   },
@@ -359,7 +386,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When you Augment a card, remove from the game the top card of your opponent's Life Deck.",
     "Set": "GT Promos",
-    "index": "Li",
+    "GT": "Yes",
+	"index": "Li",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "0d1cc9f9-ea90-4d47-8cec-0051e5302817.png"
   },
@@ -372,7 +400,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Discard the top X cards of your opponent's Life Deck. X = Your MP's PUR.",
     "Set": "GT Promos",
-    "index": "Lj",
+    "GT": "Yes",
+	"index": "Lj",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "00316e52-f518-44d5-bf7c-adb8a6e8bc9b.png"
   },
@@ -385,7 +414,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 5: Energy attack doing 4 power stages and 13 life cards of damage. Discard 1 of your opponent's Non-Combat cards or Allies in play for each card in your Discard Pile with \"Straining\" and \"Move\" in the title.",
     "Set": "GT Promos",
-    "index": "Lk",
+    "GT": "Yes",
+	"index": "Lk",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "5730966e-e8f0-4cce-b96e-58f643ae3839.png"
   },
@@ -398,7 +428,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Choose 1 of your opponent's personalities. For the rest of Combat, the chosen personality is in control of Combat, and none of your opponent's other personalities can take control of Combat.",
     "Set": "GT Promos",
-    "index": "Ll",
+    "GT": "Yes",
+	"index": "Ll",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "91d593ec-30a3-4f4a-8090-cadaa0455cf4.png"
   },
@@ -411,7 +442,8 @@
     "Limit per Deck": "1",
     "Text": "(Turtle does not need to be in control of Combat to use this Constant Power.) Constant Power: Your Allies' PURs gain +2.",
     "Set": "GT Promos",
-    "index": "Lm",
+    "GT": "Yes",
+	"index": "Lm",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c56ce1f9-45e0-496f-b6d2-dbbf7dbc1964.png"
   },
@@ -424,7 +456,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Attach to your opponent's MP. While attached, that MP cannot advance personality levels. This card is discarded at the end of the first Combat that you do not deal power stages of damage to the attached MP.",
     "Set": "GT Promos",
-    "index": "Ln",
+    "GT": "Yes",
+	"index": "Ln",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "626be936-38bd-4bcd-b8fe-fc37c2a5537b.png"
   },
@@ -437,7 +470,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 3. If you have no Allies in play, you may play 4 Allies from your Discard Pile. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Lo",
+    "GT": "Yes",
+	"index": "Lo",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "2f9f4e49-dfb0-441d-a771-36551c4e5c81.png"
   },
@@ -450,7 +484,8 @@
     "Limit per Deck": "3",
     "Text": "Stop a physical attack. If used by a Hero, put the bottom 5 cards of your Discard Pile at the bottom of your Life Deck.",
     "Set": "GT Promos",
-    "index": "Lp",
+    "GT": "Yes",
+	"index": "Lp",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "7ca2520e-2aa0-4a08-88c4-e543699d33ad.png"
   },
@@ -463,7 +498,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. For the rest of Combat, no player may play Dragon Balls. Put the bottom 2 cards of your Discard Pile at the bottom of your Life Deck.",
     "Set": "GT Promos",
-    "index": "Lq",
+    "GT": "Yes",
+	"index": "Lq",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e02475c4-a549-461b-9794-28c109d97cc5.png"
   },
@@ -476,7 +512,8 @@
     "Limit per Deck": "3",
     "Text": "Shuffle 6 Styled cards in your Discard Pile into your Life Deck. For the rest of Combat, no player may use cards that shuffle or put cards from the Discard Pile into their Life Deck. Search your Discard Pile and Life Deck for any copies of \"Recovery\" and remove them from the game. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Lr",
+    "GT": "Yes",
+	"index": "Lr",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "bdf5f7c4-f546-4dd8-a996-6b6cc400d98c.png"
   },
@@ -489,7 +526,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 6: Energy attack doing 20 life cards of damage. If you declared a Tokui-Waza, attacks performed by your Allies to +5 life cards.",
     "Set": "GT Promos",
-    "index": "Ls",
+    "GT": "Yes",
+	"index": "Ls",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "b974bc87-7fa2-453d-903d-d5057c217068.png"
   },
@@ -502,7 +540,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Ability. Discard the top 3 cards of your opponent's Life Deck.",
     "Set": "GT Promos",
-    "index": "Lt",
+    "GT": "Yes",
+	"index": "Lt",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ff09e4ba-4ee8-42b3-961c-5dead9dfa0a7.png"
   },
@@ -515,7 +554,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 13 life cards of damage. Gain 4 power stages. If your MP is a Hero, then your Dragon Balls cannot be captured for the rest of Combat. If your MP is a Villain, capture a Dragon Ball.",
     "Set": "GT Promos",
-    "index": "Lu",
+    "GT": "Yes",
+	"index": "Lu",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "40490a93-3350-41b9-95e3-5c7aff3fe61c.png"
   },
@@ -528,7 +568,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Ability. Physical attack doing 8 power stages of damage. Empower 7. If successful, your opponent's MP loses 14 power stages. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Lv",
+    "GT": "Yes",
+	"index": "Lv",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "92695a6b-302d-4851-b268-948f1cb6eea0.png"
   },
@@ -541,7 +582,8 @@
     "Limit per Deck": "3",
     "Text": "(If this card was put into your hand by Shifting, discard a Non-Combat card in play.) Physical attack doing +4 power stages of damage. If you have only played Saiyan Style cards this Combat, triple the Base Damage of this attack.",
     "Set": "GT Promos",
-    "index": "Lw",
+    "GT": "Yes",
+	"index": "Lw",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c97f3c49-5846-4295-bd6c-3db17c450c4f.png"
   },
@@ -554,7 +596,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 10: Energy attack doing 25 life cards of damage. Life cards from this attack are removed from the game. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Lx",
+    "GT": "Yes",
+	"index": "Lx",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e8748aae-95aa-46a1-9c0f-48b11560bf74.png"
   },
@@ -567,7 +610,8 @@
     "Limit per Deck": "0",
     "Text": "If at the end of the Shenron Season you have collected all the Shenron League cards except for 1, you may use this card to complete the Season.",
     "Set": "GT Promos",
-    "index": "Ly",
+    "GT": "Yes",
+	"index": "Ly",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "61bf00b2-645a-4e55-8968-bfd8789788b8.png"
   },
@@ -580,7 +624,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Take all the Dragon balls in play, shuffle them together, and randomly give each player an equal amount of Dragon Balls (if there is an odd amount, you get the extra Dragon Ball). This is not capturing a Dragon Ball.",
     "Set": "GT Promos",
-    "index": "Lz",
+    "GT": "Yes",
+	"index": "Lz",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "13105345-acee-4704-afb5-5b649357647f.png"
   },
@@ -593,7 +638,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Physical attack doing +5 power stages of damage. You may discard one of your Allies to have this attack do +5 power stages of damage. If your opponent is the owner of the Ally you just discarded, this attack is unstoppable.",
     "Set": "GT Promos",
-    "index": "M0",
+    "GT": "Yes",
+	"index": "M0",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "76124c7d-ceee-40cb-bb8b-460a35b31757.png"
   },
@@ -606,7 +652,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Your opponent discards the top card of his Life Deck for each Dragon Ball he controls. All of your opponent's personalities lose 1 power stage for each Ally he or she has in play.",
     "Set": "GT Promos",
-    "index": "M1",
+    "GT": "Yes",
+	"index": "M1",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "947f4be0-b987-470c-b884-f1994257eb94.png"
   },
@@ -619,7 +666,8 @@
     "Limit per Deck": "3",
     "Text": "(Play and use when you discard or remove from the game one of your opponent's Allies in play.) Draw the bottom card of your Life Deck.",
     "Set": "GT Promos",
-    "index": "M2",
+    "GT": "Yes",
+	"index": "M2",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "b91c8e65-3d9b-4b4d-8244-8d7b41b21c77.png"
   },
@@ -632,7 +680,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 5: Energy attack doing 13 life cards of damage. You may choose for this attack to copy the effects and Base Damage of an attack in your opponent's Discard Pile with \"Kamehameha\" in the title.",
     "Set": "GT Promos",
-    "index": "M3",
+    "GT": "Yes",
+	"index": "M3",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "86723cf5-faa2-4043-b2ae-f06759916d64.png"
   },
@@ -645,7 +694,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. For the rest of Combat, card effects cannot end Combat, and all attacks performed by all players do +4 life cards.",
     "Set": "GT Promos",
-    "index": "M4",
+    "GT": "Yes",
+	"index": "M4",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "636a02bb-83ba-4ee1-a883-28bc97f2636f.png"
   },
@@ -658,7 +708,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. If your MP has \"Shenron\" in the title, attach this card to your MP. While attached, your attacks do +2 life cards, and your MP's PUR gains +1.",
     "Set": "GT Promos",
-    "index": "M5",
+    "GT": "Yes",
+	"index": "M5",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ff8bc550-a421-499a-82c4-0963a0aae205.png"
   },
@@ -671,7 +722,8 @@
     "Limit per Deck": "3",
     "Text": "(This card is also an Energy Combat card. This attack is a physical attack and an energy attack.) 5: Physical attack doing 10 life cards of damage. Your opponent cannot use Endurance against this attack.",
     "Set": "GT Promos",
-    "index": "M6",
+    "GT": "Yes",
+	"index": "M6",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "31935b13-bc51-43a0-a251-b6a822c4d256.png"
   },
@@ -684,7 +736,8 @@
     "Limit per Deck": "0",
     "Text": "Send this card along with the League Redemption Form to Score Entertainment to receive the prize of your choice.",
     "Set": "GT Promos",
-    "index": "M7",
+    "GT": "Yes",
+	"index": "M7",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "f3294992-eecd-440f-b575-a8051038632b.png"
   },
@@ -697,7 +750,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing 10 power stages of damage. You may switch control of up to 3 of your Non-Combat cards in play with the same number of your opponent's Non-Combat cards in play. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "M8",
+    "GT": "Yes",
+	"index": "M8",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "eb017d64-3342-4ce7-b980-f2f9c73c7179.png"
   },
@@ -710,7 +764,8 @@
     "Limit per Deck": "0",
     "Text": "If at the end of the Pan Season you have collected all the Pan League cards except for 1, you may use this card to complete the Season.",
     "Set": "GT Promos",
-    "index": "M9",
+    "GT": "Yes",
+	"index": "M9",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "7277b3e2-c1a6-4cfa-aa84-0431de3dbbe6.png"
   },
@@ -723,7 +778,8 @@
     "Limit per Deck": "1",
     "Text": "Name a Non-Combat card. Reveal the top 7 cards of your Life Deck and play all copies of the card you named from those cards. Remove the rest of the 7 cards from the game. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "MA",
+    "GT": "Yes",
+	"index": "MA",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "bec8069d-bba4-4443-ad8a-d1b8aab52320.png"
   },
@@ -736,7 +792,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance 2. Your and your opponent's MPs advance 1 personality level. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "MB",
+    "GT": "Yes",
+	"index": "MB",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "8eb72967-ac18-4e16-8ab8-84e89678c7ea.png"
   },
@@ -749,7 +806,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Gain 6 power stages. Put this card on top of your Life Deck.",
     "Set": "GT Promos",
-    "index": "MC",
+    "GT": "Yes",
+	"index": "MC",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "991845b9-6bcb-44cc-910f-ba5a32005c14.png"
   },
@@ -762,7 +820,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. You may give control of this Drill to your opponent during your Attack Phase by discarding a card in your hand. The controller of this Drill must discard the top 2 cards of his Life Deck at the beginning of his turn.",
     "Set": "GT Promos",
-    "index": "MD",
+    "GT": "Yes",
+	"index": "MD",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "5950d55c-a579-410c-bc03-647cc2d48ef9.png"
   },
@@ -775,7 +834,8 @@
     "Limit per Deck": "3",
     "Text": "Choose either Dragon Balls, Setups, Drills, or Allies. Your opponent shuffles X cards in play of the chosen card type into his Life Deck. X = The number of Allies you have in play. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "ME",
+    "GT": "Yes",
+	"index": "ME",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "f7c11224-2962-4ec6-9339-f09f3a06a2f4.png"
   },
@@ -788,7 +848,8 @@
     "Limit per Deck": "1",
     "Text": "Both players draw 1 card for each Dragon Ball in play. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "MF",
+    "GT": "Yes",
+	"index": "MF",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "cf5fb670-8b25-4545-957a-d9b6eeb9212f.png"
   },
@@ -801,7 +862,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 4 power stages and 8 life cards of damage. This attack does +X life cards of damage. X = Your MP's PUR. If your opponent's MP's power rating is 3 or more times your MP's power rating, stop the next physical attack your opponent performs this Combat.",
     "Set": "GT Promos",
-    "index": "MG",
+    "GT": "Yes",
+	"index": "MG",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "90d64f26-5e29-44c5-a195-525f77f0c45f.png"
   },
@@ -814,7 +876,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 3. When an Ally performs an attack, you may choose for another Ally you have in play to not use his power for the rest of Combat to have that attack do +4 life cards of damage. The chosen Ally must not have used his power earlier this Combat.",
     "Set": "GT Promos",
-    "index": "MH",
+    "GT": "Yes",
+	"index": "MH",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "d453c2f2-25ee-4385-b6b4-ed17e0687234.png"
   },
@@ -827,7 +890,8 @@
     "Limit per Deck": "0",
     "Text": "Send this card along with the League Redemption Form to Score Entertainment to receive the prize of your choice.",
     "Set": "GT Promos",
-    "index": "MI",
+    "GT": "Yes",
+	"index": "MI",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "7bf4b8ed-fd83-413a-a01a-542de2f85fd4.png"
   },
@@ -840,7 +904,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 4: Energy attack doing 2 power stages and 10 life cards of damage. You may remove any number of Goku Named cards in your Discard Pile from the game. For each Goku Named card removed, this attack does +1 life card. If successful and used by Goku, search your Life Deck and/or Discard Pile for up to 2 Allies and play them at 5 power stages above 0.",
     "Set": "GT Promos",
-    "index": "MJ",
+    "GT": "Yes",
+	"index": "MJ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "dc23dc78-5342-4bfe-8c4c-ad38caba88c0.png"
   },
@@ -853,7 +918,8 @@
     "Limit per Deck": "0",
     "Text": "If at the end of the Goku Season you have collected all the Goku League cards except for 1, you may use this card to complete the Season.",
     "Set": "GT Promos",
-    "index": "MK",
+    "GT": "Yes",
+	"index": "MK",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "17b760b1-df44-4e53-9deb-2c60631e2a27.png"
   },
@@ -866,7 +932,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. You may discard 2 copies of \"Aerial Charge\" from your hand to make this attack unstoppable and deal and additional +10 power stages of damage. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "ML",
+    "GT": "Yes",
+	"index": "ML",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "d434bb81-f434-4cd4-a6e7-13f69048f644.png"
   },
@@ -879,7 +946,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Discard up to 2 Allies in play. If you discard 2 Allies and they both are odd numbered cards, draw a card. If you discard 2 Allies and they both are even numbered cards, shuffle this card into your Life Deck",
     "Set": "GT Promos",
-    "index": "MM",
+    "GT": "Yes",
+	"index": "MM",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "33c1fdbc-60dd-4af1-9d4e-3b926d6947f9.png"
   },
@@ -892,7 +960,8 @@
     "Limit per Deck": "3",
     "Text": "2: Energy attack doing 4 life cards of damage. At the end of the turn, search your Life Deck for a card with \"Dogfight\" in the title and put it into your hand.",
     "Set": "GT Promos",
-    "index": "MN",
+    "GT": "Yes",
+	"index": "MN",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "97516213-b4be-4142-8746-04ec37f4aa3f.png"
   },
@@ -905,7 +974,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Physical attack doing +4 power stages of damage. Choose one of your opponent's Non-Combat cards in play. Your opponent's cannot use the chosen card for the rest of this turn.",
     "Set": "GT Promos",
-    "index": "MO",
+    "GT": "Yes",
+	"index": "MO",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "23782c14-9c11-430b-b3c2-1648ab1eef0a.png"
   },
@@ -918,7 +988,8 @@
     "Limit per Deck": "1",
     "Text": "(This is not a Named card.) Shuffle 3 cards in your Discard Pile into your Life Deck. If your opponent is the attacker for this turn and you have at least 4 Allies in play, end Combat. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "MP",
+    "GT": "Yes",
+	"index": "MP",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "71b2d696-7fe8-4ab7-a907-9b1912b06f13.png"
   },
@@ -931,7 +1002,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 10 life cards of damage. You may discard a card from your hand that can perform an attack to add the Base Damage of the discarded card to this attack. Remove 2 cards in your opponent's Discard Pile from the game.",
     "Set": "GT Promos",
-    "index": "MQ",
+    "GT": "Yes",
+	"index": "MQ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ec84e18f-7a85-4e4c-bf96-efce3d803bb2.png"
   },
@@ -944,7 +1016,8 @@
     "Limit per Deck": "1",
     "Text": "Remove from the game 12, 3, or 1 cards in your Discard Pile: Remove from the game or shuffle into the owner's Life Deck X cards from any 1 Discard Pile. X = the amount of cards you removed from the game for this card's cost. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "MR",
+    "GT": "Yes",
+	"index": "MR",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "73046bcd-e596-4dc5-b3f4-dfc320699b70.png"
   },
@@ -957,7 +1030,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +7 power stages of damage. Any Combat and Setup cards your opponent uses gain \"Remove from the game after use\" for the rest of Combat. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "MS",
+    "GT": "Yes",
+	"index": "MS",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "beaa69b9-b124-424a-88f3-6c50db616b60.png"
   },
@@ -970,7 +1044,8 @@
     "Limit per Deck": "0",
     "Text": "Send this card along with the League Redemption Form to Score Entertainment to receive the prize of your choice.",
     "Set": "GT Promos",
-    "index": "MT",
+    "GT": "Yes",
+	"index": "MT",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ed1b6332-beaa-43e6-aa57-7ab9b78066f0.png"
   },
@@ -983,7 +1058,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. If any player controls multiple copies of any card(s), that player puts all copies of those cards back into their owner's hand.",
     "Set": "GT Promos",
-    "index": "MU",
+    "GT": "Yes",
+	"index": "MU",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "f3731d10-df16-4581-9483-4d6b8d5515b4.png"
   },
@@ -996,7 +1072,8 @@
     "Limit per Deck": "0",
     "Text": "If at the end of the Giru Season you have collected all the Giru Season cards except for 1, you may use this card to complete the Season.",
     "Set": "GT Promos",
-    "index": "MV",
+    "GT": "Yes",
+	"index": "MV",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c1154cec-9912-49f1-9b40-7766a69fa698.png"
   },
@@ -1009,7 +1086,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. All players reveal their hands and discard any cards in their hands that have \"Limit 1 per deck\" in the card power.",
     "Set": "GT Promos",
-    "index": "MW",
+    "GT": "Yes",
+	"index": "MW",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "8579018b-b54b-4117-810e-c0f9a655b860.png"
   },
@@ -1022,7 +1100,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 4: Energy attack doing 4 life cards of damage. This attack does +X life cards. To find X, add up all the numbers that are in the titles of the Dragon Balls you control.",
     "Set": "GT Promos",
-    "index": "MX",
+    "GT": "Yes",
+	"index": "MX",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "fd457f1f-a821-46d4-9b42-5e19993abe70.png"
   },
@@ -1035,7 +1114,8 @@
     "Limit per Deck": "3",
     "Text": "Your MP's PUR gains +2. If Giru is your MP, once per Combat you may play and use a Setup from your hand during your Attack Phase as if it were an Event. You can control only 1 Deserted Drill.",
     "Set": "GT Promos",
-    "index": "MY",
+    "GT": "Yes",
+	"index": "MY",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3565a3f9-74b2-4c1b-bcf5-9001f34e5d59.png"
   },
@@ -1048,7 +1128,8 @@
     "Limit per Deck": "3",
     "Text": "Discard PAT cards from the top of your opponent's Life Deck. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "MZ",
+    "GT": "Yes",
+	"index": "MZ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "6756e6a2-dc2e-4ec1-b346-261ec2c2810d.png"
   },
@@ -1061,7 +1142,8 @@
     "Limit per Deck": "4",
     "Text": "(If this card is in your opponent's Life Deck and that Life Deck is shuffled, search and remove this card from the game.) Put this card at the bottom of your opponent's Life Deck Sideways. Afterward, when this card goes into your opponent's hand, you win the game.",
     "Set": "GT Promos",
-    "index": "Ma",
+    "GT": "Yes",
+	"index": "Ma",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "0cd84808-6e2c-490a-8589-38308c485b82.png"
   },
@@ -1074,7 +1156,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Augment a Giru card. Put this card at the bottom of your Life Deck.",
     "Set": "GT Promos",
-    "index": "Mb",
+    "GT": "Yes",
+	"index": "Mb",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "b8bb615a-8777-43f5-9c14-d58881689cfa.png"
   },
@@ -1087,7 +1170,8 @@
     "Limit per Deck": "3",
     "Text": "Attach this to a Non-Combat card in play. While attached, the Non-Combat card has a blank card power.",
     "Set": "GT Promos",
-    "index": "Mc",
+    "GT": "Yes",
+	"index": "Mc",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "b89e70b0-ec96-4dd7-865e-ca3ad2d50405.png"
   },
@@ -1100,7 +1184,8 @@
     "Limit per Deck": "1",
     "Text": "Focused Format only. Once per turn, after any of your Setups or Freestyle Drills leave play, you may Augment a card with the same title. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "Md",
+    "GT": "Yes",
+	"index": "Md",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3cdff589-a182-4e1a-9047-228bb1e6cbf7.png"
   },
@@ -1113,7 +1198,8 @@
     "Limit per Deck": "0",
     "Text": "Send this card along with the League Redemption Form to Score Entertainment to receive the prize of your choice.",
     "Set": "GT Promos",
-    "index": "Me",
+    "GT": "Yes",
+	"index": "Me",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "8d54e817-7853-47a2-b67a-fb20c02ed02a.png"
   },
@@ -1126,7 +1212,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Discard the top card of your Life Deck. If it is a Setup, your opponent discards the top 4 cards of his Life Deck.",
     "Set": "GT Promos",
-    "index": "Mf",
+    "GT": "Yes",
+	"index": "Mf",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e1f9b38f-c6b7-4263-a4e6-f2d27058d220.png"
   },
@@ -1139,7 +1226,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When your opponent captures 1 of your Dragon Balls, he does not get to use its power.",
     "Set": "GT Promos",
-    "index": "Mg",
+    "GT": "Yes",
+	"index": "Mg",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "f4f79d34-0c62-459c-82f9-8b5e2303e826.png"
   },
@@ -1152,7 +1240,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. If you have at least 4 Allies in play, advance your MP 1 level.",
     "Set": "GT Promos",
-    "index": "Mh",
+    "GT": "Yes",
+	"index": "Mh",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "6a06faec-1880-4456-be8d-76c278297acc.png"
   },
@@ -1165,7 +1254,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Remove an ally in play from the game.",
     "Set": "GT Promos",
-    "index": "Mi",
+    "GT": "Yes",
+	"index": "Mi",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "208ee6fc-3cae-413b-9650-f21a6bd2d06d.png"
   },
@@ -1178,7 +1268,8 @@
     "Limit per Deck": "3",
     "Text": "4: Energy attack doing 10 life cards of damage. Remain 1.",
     "Set": "GT Promos",
-    "index": "Mj",
+    "GT": "Yes",
+	"index": "Mj",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "7f6c3b23-9393-46b3-af9e-95ef494ce1a9.png"
   },
@@ -1191,7 +1282,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Remove 9 cards in your Discard Pile from the game: Advance your MP 1 level.",
     "Set": "GT Promos",
-    "index": "Mk",
+    "GT": "Yes",
+	"index": "Mk",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "32cb86be-8187-4c8a-8929-a92c012d9a29.png"
   },
@@ -1204,7 +1296,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. All of your Allies' PURs gain +2.",
     "Set": "GT Promos",
-    "index": "Ml",
+    "GT": "Yes",
+	"index": "Ml",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "fe5b8938-e2c3-4bf2-89f4-dc6cc8f94c41.png"
   },
@@ -1217,7 +1310,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing 8 power stages of damage. Discard 2 of your Red Style Non-Combat cards in play to search your Life Deck for a Red Style attack and put it in your hand. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Mm",
+    "GT": "Yes",
+	"index": "Mm",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "267a8a52-a9a8-4d25-8f24-10a2b3caa313.png"
   },
@@ -1230,7 +1324,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. 4: Energy attack doing 9 life cards of damage. If successful, search your Life Deck for a Drill and play it.",
     "Set": "GT Promos",
-    "index": "Mn",
+    "GT": "Yes",
+	"index": "Mn",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c2beff9f-e81f-40b8-8bf6-6f1776abbc66.png"
   },
@@ -1243,7 +1338,8 @@
     "Limit per Deck": "1",
     "Text": "Constant Power: When a card effect discards or removes from the game any of your Allies, this Personality must leave play first. If you have Goten in play, only this Personality leaves play.",
     "Set": "GT Promos",
-    "index": "Mo",
+    "GT": "Yes",
+	"index": "Mo",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3421be2b-0f9b-4107-a045-96000c6cd8d3.png"
   },
@@ -1256,7 +1352,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +3 power stages of damage. If your opponent has not used a card in his Attack Phase this Combat, for the rest of Combat the Endurance on the first 3 life cards of damage from your attacks gain -1.",
     "Set": "GT Promos",
-    "index": "Mp",
+    "GT": "Yes",
+	"index": "Mp",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "2624ecb3-6bc4-4fc0-a921-dc7dc09c8461.png"
   },
@@ -1269,7 +1366,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Attach this card to 1 of your Drills in play besides \"Orange Focusing Drill.\" When your MP advances or loses a Personality level, discard this card instead of the Drill.",
     "Set": "GT Promos",
-    "index": "Mq",
+    "GT": "Yes",
+	"index": "Mq",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "581f2148-ebb2-4e64-8d78-3eba4f92238c.png"
   },
@@ -1282,7 +1380,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. End Combat. If used by Hercule, search your Life Deck for an Ally and play it at 5 power stages above 0 and shuffle 5 cards in your Discard Pile into your Life Deck. Remove from the game after use. Unless your MP is Hercule, limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "Mr",
+    "GT": "Yes",
+	"index": "Mr",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "30a76ba3-047e-44a9-8e4a-04c6f333bf48.png"
   },
@@ -1295,7 +1394,8 @@
     "Limit per Deck": "4",
     "Text": "Stop any attack. Your opponent removes the bottom 3 cards of his Discard Pile from the game. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Ms",
+    "GT": "Yes",
+	"index": "Ms",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ea790ac5-78fa-41f2-90e2-bea4955c281c.png"
   },
@@ -1308,7 +1408,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 4: Energy attack doing 6 life cards of damage. Empower 4. Discard up to 2 Drills in play.",
     "Set": "GT Promos",
-    "index": "Mt",
+    "GT": "Yes",
+	"index": "Mt",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "d5e54960-69a6-4dc5-9d70-a7e71dcecfda.png"
   },
@@ -1321,7 +1422,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 4: Energy attack doing 10 life cards of damage. Remain 2. Cannot be used more than once by the same Personality.",
     "Set": "GT Promos",
-    "index": "Mu",
+    "GT": "Yes",
+	"index": "Mu",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "dc7ce9d7-1287-454c-8817-7f9f92a70e3f.png"
   },
@@ -1334,7 +1436,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Gain 10 power stages. The next energy attack you perform this Combat does +4 life cards.",
     "Set": "GT Promos",
-    "index": "Mv",
+    "GT": "Yes",
+	"index": "Mv",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "373875e8-656e-4686-b8f6-159d6da1246a.png"
   },
@@ -1347,7 +1450,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 5: Energy attack doing 15 life cards of damage. If used by Cell or Frieza and you have them both in play, discard 2 of your opponent's Non-Combat cards in play.",
     "Set": "GT Promos",
-    "index": "Mw",
+    "GT": "Yes",
+	"index": "Mw",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "ce52b929-26c0-41cd-ae25-e9b501062d7e.png"
   },
@@ -1360,7 +1464,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing +6 power stages of damage. Put the bottom 3 cards of your Discard Pile on top of your Life Deck.",
     "Set": "GT Promos",
-    "index": "Mx",
+    "GT": "Yes",
+	"index": "Mx",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "64af054b-1efc-4298-a8d6-137685a00f58.png"
   },
@@ -1373,7 +1478,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 5: Energy attack doing 4 power stages and 11 life cards of damage. If you performed a successful physical attack earlier this Combat, this attack cannot be stopped by \"Super Android 17's Absorption,\" and its damage can only be prevented by Endurance.",
     "Set": "GT Promos",
-    "index": "My",
+    "GT": "Yes",
+	"index": "My",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "6e4e1ba1-9df1-43e1-aefe-bd6c8a979354.png"
   },
@@ -1386,7 +1492,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. (You may use this card at the end of your opponent's Non-Combat Step to attack him as if it was your Attack Phase.) Physical attack doing +2 power stages of damage.",
     "Set": "GT Promos",
-    "index": "Mz",
+    "GT": "Yes",
+	"index": "Mz",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e025523d-33e7-4b66-9d38-f837111101d3.png"
   },
@@ -1399,7 +1506,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. 5: Energy attack doing 13 life cards of damage. Empower 4. For the rest of Combat, all of your opponent's Named Combat and Setup cards cost +3 power stages to use.",
     "Set": "GT Promos",
-    "index": "N0",
+    "GT": "Yes",
+	"index": "N0",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "fe3f437b-4fc8-403f-86e8-9b6a272db746.png"
   },
@@ -1412,7 +1520,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +9 power stages of damage. Remove from the game a card in your opponent's Discard Pile.",
     "Set": "GT Promos",
-    "index": "N1",
+    "GT": "Yes",
+	"index": "N1",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "fb782e27-59b4-40eb-a5bb-ca1d2e3b4102.png"
   },
@@ -1425,7 +1534,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. As a defense against an energy attack, you may discard the top 2 cards of your Life Deck to prevent all Life Cards of damage from the attack and gain 3 power stages.",
     "Set": "GT Promos",
-    "index": "N2",
+    "GT": "Yes",
+	"index": "N2",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3d433877-b5c7-4e57-806c-ba31f127b16c.png"
   },
@@ -1438,7 +1548,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. For the rest of Combat, any power stages of damage are reduced by 5 and any life cards of damage are reduced by 5. Put the bottom 2 cards of your Discard Pile at the bottom of your Life Deck.",
     "Set": "GT Promos",
-    "index": "N3",
+    "GT": "Yes",
+	"index": "N3",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "b0a480aa-b821-4216-bea9-1356ed7e7fab.png"
   },
@@ -1451,7 +1562,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 6: Energy attack doing 16 life cards of damage. If successful, discard all of your opponent's Allies in play. If used by General Rilldo, gain 6 power stages.",
     "Set": "GT Promos",
-    "index": "N4",
+    "GT": "Yes",
+	"index": "N4",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "bcdcb416-1e45-4277-b18c-875914b805df.png"
   },
@@ -1464,7 +1576,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. When one of your attacks deals 5 or more life cards of damage (after Endurance), you may discard 1 of your opponent's Non-Combat cards in play.",
     "Set": "GT Promos",
-    "index": "N5",
+    "GT": "Yes",
+	"index": "N5",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "86f86d67-ab36-4ecd-8b85-067a13212c89.png"
   },
@@ -1477,7 +1590,8 @@
     "Limit per Deck": "3",
     "Text": "Endruance 2. Attach this card to a Non-Combat or Ally. While attached, no player may use the attached card.",
     "Set": "GT Promos",
-    "index": "N6",
+    "GT": "Yes",
+	"index": "N6",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c2ffdc0e-bd60-4429-ad22-ea301fe75223.png"
   },
@@ -1490,7 +1604,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Once per Combat when you stop one of your opponent's energy attacks, you may perform the exact same attack during your next Attack Phase.",
     "Set": "GT Promos",
-    "index": "N7",
+    "GT": "Yes",
+	"index": "N7",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3925c06c-d16b-408f-8551-e357c8282d19.png"
   },
@@ -1503,7 +1618,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. 7: Energy attack doing 4 power stages and 18 life cards of damage. If the next attack you perform this Combat does not have Remain it gains \"Remain 1.\"",
     "Set": "GT Promos",
-    "index": "N8",
+    "GT": "Yes",
+	"index": "N8",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "7bcd07cd-90ca-4c46-b464-8d30d449dc78.png"
   },
@@ -1516,7 +1632,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 10. Physical attack doing +10 power stages and +9 life cards of damage. Search your Life Deck for a card (including Dragon Balls) and put it in your hand without showing it to your opponent. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "N9",
+    "GT": "Yes",
+	"index": "N9",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "0a7918a5-fad5-46f4-b6a3-48a74452ce63.png"
   },
@@ -1529,7 +1646,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Expanded only. Choose Allies, Drills, or Setups. If your opponent has more of that card type in play than you, you play 2 of the chosen card type from your Discard Pile. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "NA",
+    "GT": "Yes",
+	"index": "NA",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "2e7bf65f-a92a-4634-9df7-e3d8b924758e.png"
   },
@@ -1542,7 +1660,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance 2. (You may play this card from your Life Deck at the beginning of your first turn.) Expanded only. Your MP's PUR gains +3. You may have +1 card in your hand at the end of the Rejuvenation Step. At the end of your turn, put the bottom card of your Discard Pile at the bottom of your Life Deck. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "NB",
+    "GT": "Yes",
+	"index": "NB",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "6abff66b-a87c-45b8-93e8-db233afdca2d.png"
   },
@@ -1555,7 +1674,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Expanded only. 3: Energy attack doing 13 life cards of damage. Your opponent removes from the game a card in his hand. Empower 4. If successful, advance your MP 1 level without discarding any of your Drills in play.",
     "Set": "GT Promos",
-    "index": "NC",
+    "GT": "Yes",
+	"index": "NC",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "7ac3ee13-298f-4909-9b17-8f3da1a98a2b.png"
   },
@@ -1568,7 +1688,8 @@
     "Limit per Deck": "1",
     "Text": "Endurance 10. Expanded only. 3: Energy attack doing 16 life cards of damage. Search your Discard Pile for any card and put it in your hand. If the card can be played during your Non-Combat Step, play it now. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "ND",
+    "GT": "Yes",
+	"index": "ND",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "2fedb079-f9c6-4ddb-b500-a142df9b1456.png"
   },
@@ -1581,7 +1702,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Your opponent cannot use cards that look at your hand. Your MP's PUR gains +1.",
     "Set": "GT Promos",
-    "index": "NE",
+    "GT": "Yes",
+	"index": "NE",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "3bb7265d-c5e5-43ac-ab24-1203f1306708.png"
   },
@@ -1594,7 +1716,8 @@
     "Limit per Deck": "4",
     "Text": "Physical attack doing +4 power stages of damage. If successful and used by a personality with Saiyan Heritage, for the rest of Combat the printed Endurance on cards in your Life Deck is changed to 3.",
     "Set": "GT Promos",
-    "index": "NF",
+    "GT": "Yes",
+	"index": "NF",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "69dcf275-5f46-4bf9-aabe-4883c3937a99.png"
   },
@@ -1607,7 +1730,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Physical attack doing +5 power stages of damage. If successful, remove up to 15 cards in your opponent's Discard Pile from the game.",
     "Set": "GT Promos",
-    "index": "NG",
+    "GT": "Yes",
+	"index": "NG",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "5f390775-f41e-4c78-b5c1-8860a5d66700.png"
   },
@@ -1620,7 +1744,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. 5: Energy attack doing 6 life cards of damage. Empower 9. This attack does +1 life card for each card in your Discard Pile that has \"Kamehameha\" in the title.",
     "Set": "GT Promos",
-    "index": "NH",
+    "GT": "Yes",
+	"index": "NH",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "5775310d-6a92-4c70-885d-995d0afd9e3d.png"
   },
@@ -1633,7 +1758,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing +6 power stages of damage. If your opponent has an Ally in control of Combat, it is removed from the game and that Ally's MP is now in control of Combat. If used by Piccolo, put up to 3 cards in your Discard Pile with \"Namekian\" in the title on top of your Life Deck.",
     "Set": "GT Promos",
-    "index": "NI",
+    "GT": "Yes",
+	"index": "NI",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "32df7a7a-842c-40e6-9ff8-459845ca8d45.png"
   },
@@ -1646,7 +1772,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. You and your opponent swap hand until the end of your next Attack Phase.",
     "Set": "GT Promos",
-    "index": "NJ",
+    "GT": "Yes",
+	"index": "NJ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "65bfb1ad-d0b5-4ab3-8f11-f5791153dbf1.png"
   },
@@ -1659,7 +1786,8 @@
     "Limit per Deck": "3",
     "Text": "3: Energy attack doing 9 life cards of damage. If successful, you may Shift a Ball card that is not a Dragon Ball.",
     "Set": "GT Promos",
-    "index": "NK",
+    "GT": "Yes",
+	"index": "NK",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "604d4bab-ad81-4b30-9741-89175848dcf9.png"
   },
@@ -1672,7 +1800,8 @@
     "Limit per Deck": "3",
     "Text": "4: Energy attack doing 10 life cards of damage. Empower 3. If performed by an Ally, for the rest of Combat when one of your Allies performs an attack your opponent skips his next Attack Phase.",
     "Set": "GT Promos",
-    "index": "NL",
+    "GT": "Yes",
+	"index": "NL",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "386c6ebe-0b41-426a-9a61-dcbf24d06496.png"
   },
@@ -1685,7 +1814,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. Physical attack doing +4 power stages of damage. You may discard 1 of your Setups in play to have this attack do +6 power stages. If your opponent is the owner of the Setup you discarded, this attack is Focused and is put on top of your Life Deck after use.",
     "Set": "GT Promos",
-    "index": "NM",
+    "GT": "Yes",
+	"index": "NM",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c65f2aff-65d4-4604-ab1d-3d6e270fc2dc.png"
   },
@@ -1698,7 +1828,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. You may Augment a card that can play a Dragon Ball. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "NN",
+    "GT": "Yes",
+	"index": "NN",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "e24ee9b0-a9b5-45c0-8973-05b812655161.png"
   },
@@ -1711,7 +1842,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. For the rest of Combat at the beginning of your Attack Phase, your MP gains 2 power stages.",
     "Set": "GT Promos",
-    "index": "NO",
+    "GT": "Yes",
+	"index": "NO",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "5c8e38c8-3658-4d60-a60f-e1811102fa81.png"
   },
@@ -1724,7 +1856,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Every time you Shift a card, all your opponent's personalities lose 2 power stages.",
     "Set": "GT Promos",
-    "index": "NP",
+    "GT": "Yes",
+	"index": "NP",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "a5b4d116-bb18-436e-a933-330b1c756883.png"
   },
@@ -1737,7 +1870,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 2. (Use when your opponent uses an Augment, Shift, or Train effect.) Your opponent discards a card from his or her hand. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "NQ",
+    "GT": "Yes",
+	"index": "NQ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "0bd615be-814e-43f0-8b83-de6f10560230.png"
   },
@@ -1750,7 +1884,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. At the end of your Power Up Step, you may choose to have any personality gain X power stages. X = your MP's PUR.",
     "Set": "GT Promos",
-    "index": "NR",
+    "GT": "Yes",
+	"index": "NR",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "94a3fd98-bcc4-4b58-a843-1c06d97c8cf2.png"
   },
@@ -1763,7 +1898,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. All of your opponent's personalities lose 5 power stages at the beginning of your next 2 Attack Phases this Combat.",
     "Set": "GT Promos",
-    "index": "NS",
+    "GT": "Yes",
+	"index": "NS",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "2013a029-0a6e-4403-b5e4-5066c4da847f.png"
   },
@@ -1776,7 +1912,8 @@
     "Limit per Deck": "1",
     "Text": "4: Energy attack doing PAT power stages and 15 life cards of damage. You may choose to have any life cards of damage this attack deals become power stages instead. If you do, life cards of damage from this attack are removed from the game instead of discarded.",
     "Set": "GT Promos",
-    "index": "NT",
+    "GT": "Yes",
+	"index": "NT",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "01f92bdd-e9cd-4b96-b671-3800590bf39b.png"
   },
@@ -1789,7 +1926,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Skip your next Attack Phase: Stop any attack. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "NU",
+    "GT": "Yes",
+	"index": "NU",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "f9528659-1ec4-4860-98a4-742a439851d4.png"
   },
@@ -1802,7 +1940,8 @@
     "Limit per Deck": "4",
     "Text": "Endurance 1. Physical attack doing +6 power stages of damage. If you have at least 5 cards in your Discard Pile with \"Right\" or \"Left\" in the title, this attack does +6 power stages.",
     "Set": "GT Promos",
-    "index": "NV",
+    "GT": "Yes",
+	"index": "NV",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "6af726fa-bb8d-4741-96de-0b90468a743e.png"
   },
@@ -1815,7 +1954,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 1. Your opponent draws 1 less card during his or her next Draw Step.",
     "Set": "GT Promos",
-    "index": "NW",
+    "GT": "Yes",
+	"index": "NW",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "f585dbe2-4dde-44b1-926a-15b3bba74625.png"
   },
@@ -1828,7 +1968,8 @@
     "Limit per Deck": "3",
     "Text": "Physical attack doing +2 power stages of damage. You may have your MP lose up to 6 power stages. For each power stage lost, this attack does +1 power stage.",
     "Set": "GT Promos",
-    "index": "NX",
+    "GT": "Yes",
+	"index": "NX",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c16ac581-19de-4017-bb5b-52d2ad06ab8a.png"
   },
@@ -1841,7 +1982,8 @@
     "Limit per Deck": "1",
     "Text": "When entering Combat, you may search your Life Deck for a Trunks Named card and put it in your hand. Afterward, discard a card at random from your hand.",
     "Set": "GT Promos",
-    "index": "NY",
+    "GT": "Yes",
+	"index": "NY",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "524610ac-5a56-48bd-a4c4-0eae004d03d6.png"
   },
@@ -1854,7 +1996,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Discard an Ally in play. Discard a Setup in play. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "NZ",
+    "GT": "Yes",
+	"index": "NZ",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "a4106528-dc02-483b-81a7-dfd10100f75f.png"
   },
@@ -1867,7 +2010,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Villains only. Use at the beginning of the Rejuvenation Step. All of your opponent's personalities lose 5 power stages.",
     "Set": "GT Promos",
-    "index": "Na",
+    "GT": "Yes",
+	"index": "Na",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "27a24b78-b226-4bac-8685-2f24f8fe73f0.png"
   },
@@ -1880,7 +2024,8 @@
     "Limit per Deck": "4",
     "Text": "4: Energy attack doing 12 life cards of damage. If used by Luud, you may put a Named card from your Discard Pile into your hand. Remove from the game after use.",
     "Set": "GT Promos",
-    "index": "Nb",
+    "GT": "Yes",
+	"index": "Nb",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "079c8486-17fe-45a1-b45c-5fe56c933e97.png"
   },
@@ -1893,7 +2038,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. Play up to 2 Allies from your removed from game pile at 3 power stages above 0. If your MP is Pan, you may play the Allies from your Discard Pile or removed from game pile instead.",
     "Set": "GT Promos",
-    "index": "Nc",
+    "GT": "Yes",
+	"index": "Nc",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "c61ba739-6ccf-4c61-b2c4-ba0ce23bac1a.png"
   },
@@ -1906,7 +2052,8 @@
     "Limit per Deck": "3",
     "Text": "Endurance 2. (Use when entering Combat) Choose 1 of your Allies. That Ally may take control when entering Combat and during any of your Attack Phases for the rest of the turn.",
     "Set": "GT Promos",
-    "index": "Nd",
+    "GT": "Yes",
+	"index": "Nd",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "a68233db-11b5-4291-8540-6ee6b2a689fe.png"
   },
@@ -1919,7 +2066,8 @@
     "Limit per Deck": "1",
     "Text": "Prevent all damage from your opponent's attacks for the rest of Combat. Remove from the game after use. Limit 1 per deck.",
     "Set": "GT Promos",
-    "index": "Ne",
+    "GT": "Yes",
+	"index": "Ne",
     "set_id": "559d8f98-f311-438a-90b1-86b702d0d6d6",
     "image": "13fb78ab-868e-402e-b6b0-bcfa7acb0fe1.png"
   }
