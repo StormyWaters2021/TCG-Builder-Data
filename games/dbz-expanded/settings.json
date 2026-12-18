@@ -1,0 +1,23 @@
+{
+  "gameName": "dbz-expanded",
+  "game_id": "101b5e37-08b2-4abf-b9e2-cb83596c02a2",
+  "addNValue": 3,
+  "groupOptions": [
+    "Type"
+  ],
+  "filterOptions": [
+    "Card Level",
+    "Card Number",
+    "Endurance",
+    "Limit per Deck",
+    "Power Rating",
+    "PUR",
+    "Rarity",
+    "Style",
+    "Text"
+  ],
+  "groupOrder": [],
+  "groupSort": {},
+  "searchPrefixes": {},
+  "octgnExport": false
+}
