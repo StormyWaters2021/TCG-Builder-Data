@@ -364,7 +364,7 @@
     "Card Number": "P10",
     "Type": "Setup",
     "Endurance": "",
-    "Text": "POWER: Raise a personality to its highest power stage. You may end combat.",
+    "Text": "POWER: Raise a personality to its highest power stage. You may end combat. (Limit 2 per deck.)",
     "Traits": "",
     "PUR": "",
     "Power Rating": "",
@@ -381,7 +381,8 @@
     "Main Personality": "",
     "id": "b7b926dd-fb88-4e60-82ee-15b74a8c06cf",
     "index": "5X",
-    "set_id": "e8d510f7-4ad1-4ed8-a85d-3b7c21ce083b"
+    "set_id": "e8d510f7-4ad1-4ed8-a85d-3b7c21ce083b",
+    "Limit": "2"
   },
   {
     "name": "Black Resistance",
@@ -1114,7 +1115,7 @@
     "Traits": "Earthling, Android",
     "Limit": "1",
     "PUR": "5",
-    "Power Rating": "2600; 2400; 2200; 2000; 1800; 1600; 1400; 1200; 1000; 500, 0",
+    "Power Rating": "0; 500; 1000; 1200; 1400; 1600; 1800; 2000; 2200; 2400; 2600",
     "Rarity": "Uncommon",
     "Level": "4",
     "Orientation": "Vertical",
@@ -1268,7 +1269,7 @@
     "Traits": "Alien",
     "Limit": "1",
     "PUR": "3",
-    "Power Rating": "150000000; 25000000; 1250000; 600000; 300000; 150000; 75000; 30000;15000; 7500; 0",
+    "Power Rating": "0; 7500; 15000; 30000; 75000; 150000; 300000; 600000; 1250000; 25000000; 150000000",
     "Rarity": "Promo",
     "Level": "2",
     "Orientation": "Vertical",

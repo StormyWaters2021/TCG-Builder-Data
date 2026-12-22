@@ -520,7 +520,7 @@
     "Card Number": "P16",
     "Type": "Event",
     "Endurance": "2",
-    "Text": "[DEFENSE] POWER: Stops a physical or energy attack. (If your current anger level is 2 or lower, banish after use.)",
+    "Text": "[DEFENSE] POWER: Stops a physical or energy attack.\nIf your current anger level is 3 or higher, this card loses \"(Banish after use.)\"\n(Banish after use.)",
     "Traits": "",
     "PUR": "",
     "Power Rating": "",
@@ -1377,7 +1377,7 @@
     "Card Number": "U16",
     "Type": "Drill",
     "Endurance": "",
-    "Text": "[INSTANT] POWER: [EARTHLING]: Use at the start of your Rejuvenation Step. Choose a Styled card in your discard pile and Rejuvenate it. \n[INSTANT] POWER: Use when an opponent's effect would cause another Styled Drill you control to leave play. Destroy the top 4 cards of your Life Deck to cancel that effect.",
+    "Text": "(Limit 1 per deck.)\n[INSTANT] POWER: [EARTHLING]: Use at the start of your Rejuvenation Step. Choose a Styled card in your discard pile and Rejuvenate it. \n[INSTANT] POWER: Use when an opponent's effect would cause another Styled Drill you control to leave play. Destroy the top 4 cards of your Life Deck to cancel that effect.",
     "Traits": "",
     "PUR": "",
     "Power Rating": "",
@@ -1394,7 +1394,8 @@
     "Main Personality": "",
     "id": "b9a25711-830b-41e1-b0f6-1a9af44df732",
     "index": "s3",
-    "set_id": "cf028ea5-d40a-42c4-a252-33a4579ac1bf"
+    "set_id": "cf028ea5-d40a-42c4-a252-33a4579ac1bf",
+    "Limit": "1"
   },
   {
     "name": "Orange Beatdown",

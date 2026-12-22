@@ -211,7 +211,7 @@
     "Card Number": "P18",
     "Type": "Setup",
     "Endurance": "",
-    "Text": "POWER: Raise a personality to its highest power stage. You may end combat.",
+    "Text": "POWER: Raise a personality to its highest power stage. You may end combat. (Limit 2 per deck.)",
     "Traits": "",
     "PUR": "",
     "Power Rating": "",
@@ -228,7 +228,8 @@
     "Main Personality": "",
     "id": "b2a68995-aa3f-4604-b4e4-d1042de8ee73",
     "index": "5Z",
-    "set_id": "6fa202e7-652f-4439-ac36-1eee868a59cb"
+    "set_id": "6fa202e7-652f-4439-ac36-1eee868a59cb",
+    "Limit": "2"
   },
   {
     "name": "Black Shattering Strike",
@@ -1768,7 +1769,7 @@
     "Traits": "Alien",
     "Limit": "1",
     "PUR": "5",
-    "Power Rating": "0; 15,000; 30,000; 50,000; 100,000; 300,000; 600,000; 1,500,000; 1,700,000; 2,000,000; 2,500,000",
+    "Power Rating": "0; 15000; 30000; 50000; 100000; 300000; 600000; 1500000; 1700000; 2000000; 2500000",
     "Rarity": "Promo",
     "Level": "4",
     "Orientation": "Vertical",

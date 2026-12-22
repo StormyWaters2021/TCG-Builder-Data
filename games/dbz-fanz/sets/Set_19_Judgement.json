@@ -75,7 +75,8 @@
     "id": "c04651fc-7560-4d03-be1e-1eb0132d5c54",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "",
+    "Alignment": "Villains Only"
   },
   {
     "name": "Black Divert",
@@ -101,7 +102,7 @@
     "id": "9874d156-b387-4981-88cf-8b0c55b803fb",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Black Magma Blast",
@@ -127,7 +128,7 @@
     "id": "3e2f1567-11be-47c3-993c-a9c8a6f1a4dd",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Black Toxic Blast",
@@ -153,7 +154,7 @@
     "id": "b02842cb-c9c1-41da-982f-b403a752e681",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Blue Preventive Mastery",
@@ -231,7 +232,8 @@
     "id": "08538821-7369-46c3-a442-386d66b321b6",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "",
+    "Limit": "1"
   },
   {
     "name": "Blue Exalted Defense",
@@ -257,7 +259,7 @@
     "id": "d327449a-6f79-465d-b9e4-41414a939908",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Blue Boot",
@@ -283,7 +285,7 @@
     "id": "a9bc4547-366f-4734-92cf-352e1da25689",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Blue Reckoning Blast",
@@ -309,7 +311,7 @@
     "id": "7dbaf8c4-eb4a-4dab-8444-0fd0cc5d205e",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Namekian Refined Mastery",
@@ -413,7 +415,7 @@
     "id": "172e4da6-479b-47e5-86a0-b888f277a95c",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Namekian Bounce",
@@ -439,7 +441,7 @@
     "id": "e81caa58-7541-40e9-a4c6-b38d79e085b3",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Namekian Ki Point",
@@ -465,7 +467,7 @@
     "id": "c6edc707-3d26-4223-bd8f-ae944d826643",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Orange Cunning Mastery",
@@ -543,7 +545,8 @@
     "id": "7a682b8f-0889-4542-9e0a-ddef39d81084",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "",
+    "Limit": "1"
   },
   {
     "name": "Orange Peek",
@@ -595,7 +598,7 @@
     "id": "b12b71a4-583d-4c19-a823-f8847422e9d4",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Orange Bang",
@@ -621,7 +624,7 @@
     "id": "d2b34e74-c518-4124-be75-083264d5e010",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Red Primal Mastery",
@@ -699,7 +702,7 @@
     "id": "49386453-3c47-43a7-bdc2-315ff6192818",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Red Playful Rejection",
@@ -725,7 +728,7 @@
     "id": "bcca04fb-daf0-48bd-9e4e-f4145ac68c35",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Red Aerial Bomb",
@@ -751,7 +754,7 @@
     "id": "d0b3f6b4-b3eb-4340-bc54-4ef2dd59df77",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Red Impede",
@@ -777,7 +780,7 @@
     "id": "0ba54ceb-0c3e-4e39-ba00-47a308b0d428",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Saiyan Surging Mastery",
@@ -829,7 +832,8 @@
     "id": "6f4df43d-5dcc-477c-b92a-1783af084205",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "",
+    "Limit": "1"
   },
   {
     "name": "Saiyan Mutation Drill",
@@ -881,7 +885,7 @@
     "id": "11cb4e85-9c86-4e66-98ca-8360cb1f03b0",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Saiyan Hulking Slash",
@@ -907,7 +911,7 @@
     "id": "8efaaa7e-ab27-401e-8233-1469c47fe496",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Saiyan Erasing Beam",
@@ -933,7 +937,7 @@
     "id": "522894eb-55bf-4be9-956b-ed2afe67fcc4",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Android Reformation Drill",
@@ -959,7 +963,8 @@
     "id": "af6003f8-38cd-4d3b-96bb-0b072b2237b6",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "",
+    "Limit": "1"
   },
   {
     "name": "Divine Instincts",
@@ -985,7 +990,7 @@
     "id": "39da97c4-e0fa-4907-ae4e-9e9c31179dfd",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Righteous Assault",
@@ -1011,7 +1016,8 @@
     "id": "bbad3e17-735c-4830-a604-a3268c1dac17",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack",
+    "Alignment": "Heroes Only"
   },
   {
     "name": "Otherworldly Grasp",
@@ -1037,7 +1043,7 @@
     "id": "4707f4f9-d605-488c-8ca2-3f4c319a02da",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Unorthodox Onslaught",
@@ -1063,7 +1069,7 @@
     "id": "9249540d-00e8-4c80-8b58-5d0fa5124e0e",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Assisted Galick Gun",
@@ -1089,7 +1095,7 @@
     "id": "be0a101b-4a0d-4414-8644-283b356bbd6c",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Skillful Deflection",
@@ -1115,7 +1121,7 @@
     "id": "0e1b6fd9-385e-4fbd-8cb1-44936c5fc1a6",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Unpredictable Volley",
@@ -1141,7 +1147,7 @@
     "id": "8a3ff08c-c3a2-4a79-a7d1-5bb4e8d8443b",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Bergamo's Dangers' Triangle",
@@ -1167,7 +1173,7 @@
     "id": "12a0a37d-54b5-4ffd-915e-9b045d236283",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Bergamo's Wolfgang Penetrator",
@@ -1193,7 +1199,7 @@
     "id": "89a5d0f6-77fd-441f-873d-57a24d6a179a",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Buu's Slumber",
@@ -1219,7 +1225,8 @@
     "id": "82bcbb84-8014-4ef3-94ed-2843274524ab",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "",
+    "Alignment": "Heroes Only"
   },
   {
     "name": "Fused Zamasu's Barrier of Light",
@@ -1245,7 +1252,7 @@
     "id": "afde4fc6-8689-4004-8da0-a2e4ccc5499c",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Block"
   },
   {
     "name": "Fused Zamasu's Wall of Light",
@@ -1271,7 +1278,7 @@
     "id": "42127719-1142-42b9-9403-801c42bde6ad",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Top's Justice Crusher",
@@ -1297,7 +1304,7 @@
     "id": "30c0736c-4b1a-4f61-89b1-7ac7216b3b5c",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Top's Justice Reverse Choke",
@@ -1323,7 +1330,7 @@
     "id": "dcdcf106-17b2-405f-9b2a-b7ba69269697",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Trunks' Final Hope Slash",
@@ -1375,7 +1382,7 @@
     "id": "6a5564ed-eef8-45d1-bd61-9f02b5182fac",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Vegito's Spirit Sword",
@@ -1401,7 +1408,7 @@
     "id": "ec9fa3e7-9e31-4aee-8aa2-da82e5a4a7ac",
     "index": "3g",
     "set_id": "dbd76dc0-0eda-4835-8ce0-1688a8de73d8",
-    "Tag": ""
+    "Tag": "Attack"
   },
   {
     "name": "Future Mai - Loyal Partner",
@@ -1516,7 +1523,7 @@
     "Text": "(Bergamo only. This card is considered named. You may use this Power regardless of your MP's power stage.) [CONSTANT]: Attacks performed by your MP gain \"If this attack is stopped, destroy the top card of your opponent's Life Deck.\" [DEFENSE] POWER: Prevent all damage from an energy attack.",
     "Traits": "Alien",
     "PUR": "1",
-    "Power Rating": "500,000; 300,000; 150,000; 90,000; 70,000; 50,000; 30,000; 8,000; 5,000; 2,000; 0",
+    "Power Rating": "0; 2000; 5000; 8000; 30000; 50000; 70000; 90000; 150000; 300000; 500000",
     "Rarity": "Uncommon",
     "Level": "1",
     "Orientation": "Vertical",
@@ -1542,7 +1549,7 @@
     "Text": "(Bergamo only. This card is considered named. You may use this Power regardless of your MP's power stage.) [CONSTANT]: After taking damage, banish the top card of your opponent's discard pile. [DEFENSE] POWER: Prevent all damage from an physical attack.",
     "Traits": "Alien",
     "PUR": "1",
-    "Power Rating": "300,000; 150,000; 70,000; 50,000; 30,000; 10,000; 7,000; 5,000; 3,000; 1,000; 0",
+    "Power Rating": "0; 1000; 3000; 5000; 7000; 10000; 30000; 50000; 70000; 150000; 300000",
     "Rarity": "Uncommon",
     "Level": "1",
     "Orientation": "Vertical",
@@ -1568,7 +1575,7 @@
     "Text": "[CONSTANT]: After taking damage, raise your anger 1. [INSTANT] POWER: Use when entering combat. Search the top 7 cards of your Life Deck for a Named card and place it into your hand. If that card wasa Setup, Drill, or Ally, you may place it into play. Shuffle the remaining cards into your Life Deck.",
     "Traits": "Alien",
     "PUR": "3",
-    "Power Rating": "420,000; 375,000; 260,000; 135,000; 82,000; 49,000; 13,000; 8,000; 4,000; 2,000; 0",
+    "Power Rating": "0; 2000; 4000; 8000; 13000; 49000; 82000; 135000; 260000; 375000; 420000",
     "Rarity": "Starter",
     "Level": "1",
     "Orientation": "Vertical",
@@ -1594,7 +1601,7 @@
     "Text": "(When you reach this level, place all [ALIEN] Allies from your Banished Zone on top of your Life Deck.) POWER: [ATTACK] 2: Energy attack. Raise your anger 2. DAMAGE: 5 life cards. HIT: Search your discard pile for a Named card and place it into your hand. If that card was a Setup, Drill, or Ally, you may place it into play.",
     "Traits": "Alien",
     "PUR": "4",
-    "Power Rating": "3,300,000; 2,494,000; 1,555,000; 969,000; 702,000; 538,000; 217,000; 120,000; 53,000; 15,000; 0",
+    "Power Rating": "0; 15000; 53000; 120000; 217000; 538000; 702000; 969000; 1555000; 2494000; 3300000",
     "Rarity": "Starter",
     "Level": "2",
     "Orientation": "Vertical",
@@ -1620,7 +1627,7 @@
     "Text": "[INSTANT] POWER: Use when entering combat. Search your Life Deck, discard pile, or Banished Zone for a \"Trio of Danger\" Ally and play it. POWER: [ATTACK] 2: Energy attack. Focsued. If Basil is in play, destroy the top 3 cards of your opponent's Life Deck. If Lavender is in play, banish 3 cards from your opponent's discard pile. DAMAGE: 6 life cards.",
     "Traits": "Alien",
     "PUR": "5",
-    "Power Rating": "4,222,000; 3,444,000; 2,888,000; 1,000,000; 877,000; 633,000; 355,000; 199,000; 66,000; 11,000; 0",
+    "Power Rating": "0; 11000; 66000; 199000; 355000; 633000; 877000; 1000000; 2888000; 3444000; 4222000",
     "Rarity": "Starter",
     "Level": "3",
     "Orientation": "Vertical",
@@ -1646,7 +1653,7 @@
     "Text": "[CONSTANT]: When one of your \"Trio of Danger\" Allies would leave play, you may choose to have it stay in play instead. POWER: Search your Life Deck, discard pile, or Banished Zone for a Named card and place it into your hand. If that card was a Setup, Drill, or Ally, you may place it into play.",
     "Traits": "Alien",
     "PUR": "6",
-    "Power Rating": "6,900,000; 5,433,000; 3,069,000; 1,888,000; 923,000; 730,000; 552,000; 315,000; 100,000; 44,000; 0",
+    "Power Rating": "0; 44000; 100000; 315000; 552000; 730000; 923000; 1888000; 3069000; 5433000; 6900000",
     "Rarity": "Starter",
     "Level": "4",
     "Orientation": "Vertical",
@@ -1672,7 +1679,7 @@
     "Text": "(Your Life Deck cannot include Allies not named \"Bee\" or \"Hercule\".) POWER: [ATTACK] Physical attack. Raise your anger 1. DAMAGE: 2 stages. HIT: Search each player's Life Deck for a non-Styled card and destroy them.",
     "Traits": "Majin",
     "PUR": "2",
-    "Power Rating": "2,450,000; 1,842,000; 1,399,000; 868,000; 574,000; 355,000; 180,000; 69,000; 36,000; 7,000; 0",
+    "Power Rating": "0; 7000; 36000; 69000; 180000; 355000; 574000; 868000; 1399000; 1842000; 2450000",
     "Rarity": "Starter",
     "Level": "1",
     "Orientation": "Vertical",
@@ -1698,7 +1705,7 @@
     "Text": "[CONSTANT]: Your attacks deal +1 stage and +1 life card. POWER: [ATTACK] Physical attack. Search your Life Deck for an Ally and place it into play at 3 stages above 0 DAMAGE: 4 stages. HIT: Raise your anger 1. Lower your opponent's anger 1.",
     "Traits": "Majin",
     "PUR": "3",
-    "Power Rating": "3,650,000; 2,909,000; 1,874,000; 1,282,000; 837,000; 565,000; 390,000; 252,000; 73,000; 38,000; 0",
+    "Power Rating": "0; 38000; 73000; 252000; 390000; 565000; 837000; 1282000; 1874000; 2909000; 3650000",
     "Rarity": "Starter",
     "Level": "2",
     "Orientation": "Vertical",
@@ -1724,7 +1731,7 @@
     "Text": "(When you reach this level, Rejuvenate all Allies from yor discard pile and Banished Zone.) [CONSTANT]: Your attacks deal +1 stage and +1 life card. [POWER: [ATTACK] Physical attack. If Bee is in play, Focused. If Hercule is in play, Unpreventable. Raise your anger 1. DAMAGE: 5 stages. HIT: Search your discard pile for a card and Rejuvenate it.",
     "Traits": "Majin",
     "PUR": "4",
-    "Power Rating": "5,950,000; 4,185,000; 2,463,000; 1,744,000; 1,320,000; 875,000; 696,000; 350,000; 87,000; 52,000; 0",
+    "Power Rating": "0; 52000; 87000; 350000; 696000; 875000; 1320000; 1744000; 2463000; 4185000; 5950000",
     "Rarity": "Starter",
     "Level": "3",
     "Orientation": "Vertical",
@@ -1750,7 +1757,7 @@
     "Text": "(You cannot win by MPPV.) [CONSTANT]: Your attacks deal +2 stages and +2 life cards. POWER: [ATTACK] Physical attack. Rejuvenate all Allies from your discard pile and Banished Zone. Lower a player's anger 1. DAMAGE: 5 stages. HIT: Search your Life Deck for an Ally and place it into play at 3 stages above 0. ",
     "Traits": "Majin",
     "PUR": "5",
-    "Power Rating": "9,999,000; 6,666,000; 4,444,000; 2,555,000; 1,222,000; 888,000; 666,000; 444,000; 222,000; 44,000; 0",
+    "Power Rating": "0; 44000; 222000; 444000; 666000; 888000; 1222000; 2555000; 4444000; 6666000; 9999000",
     "Rarity": "Starter",
     "Level": "4",
     "Orientation": "Vertical",
@@ -1776,7 +1783,7 @@
     "Text": "[CONSTANT]: Your attacks deal +1 life card. [INSTANT] POWER: Use when entering combat. Draw the bottom card of your Life Deck. If that card has [GOD] in the parenthetical text or text-box, you may reveal it to raise your anger 2.",
     "Traits": "Saiyan, God, Fusion",
     "PUR": "2",
-    "Power Rating": "130,000,000; 67,000,000; 1,480,000; 1,000,000; 499,000; 220,000; 95,000; 67,000; 9,000; 6,000; 0",
+    "Power Rating": "0; 6000; 9000; 67000; 95000; 220000; 499000; 1000000; 1480000; 67000000; 130000000",
     "Rarity": "Starter",
     "Level": "1",
     "Orientation": "Vertical",
@@ -1802,7 +1809,7 @@
     "Text": "(When you reach this level, use a critical damage effect.) [CONSTANT]: Your attacks deal +1 life card. POWER: [ATTACK] 2: Energy attack. If stopped, search your Life Deck for a card with [GOD] in the parenthetical text or text-box and place it into your hand. DAMAGE: 4 life cards.",
     "Traits": "Saiyan, God, Fusion",
     "PUR": "3",
-    "Power Rating": "175,000,000; 69,000,000; 7,500,000; 1,405,000; 1,070,000; 786,000; 393,000; 128,000; 64,000; 32,000; 0",
+    "Power Rating": "0; 32000; 64000; 128000; 393000; 786000; 1070000; 1405000; 7500000; 69000000; 175000000",
     "Rarity": "Starter",
     "Level": "2",
     "Orientation": "Vertical",
@@ -1828,7 +1835,7 @@
     "Text": "(When you reach this level, Rejuvenate up to 3 cards with [GOD] in the parenthetical text or text-box from your discard pile.) [CONSTANT]: Your attacks deal +2 life cards. POWER: Search your Life Deck for a card with [GOD] in the parenthetical or text-box and place it into your hand.",
     "Traits": "Saiyan, God, Fusion",
     "PUR": "4",
-    "Power Rating": "230,000,000; 125,000,000; 29,000,000; 1,499,000; 1,120,000; 880,000; 499,000; 333,000; 92,000; 50,000; 0",
+    "Power Rating": "0; 50000; 92000; 333000; 499000; 880000; 1120000; 1499000; 29000000; 125000000; 230000000",
     "Rarity": "Starter",
     "Level": "3",
     "Orientation": "Vertical",
@@ -1854,7 +1861,7 @@
     "Text": "(When you reach this level, Search your Banished Zone for up to 3 cards with [GOD] in the parenthetical or text-box and place them on top of your Discard Pile.) [CONSTANT]: Your attacks deal +2 life cards. POWER: Rejuvenate 3. Search your Life Deck or discard pile for a card with [GOD] in the parenthetical text or text-box and place it into your hand.",
     "Traits": "Saiyan, God, Fusion",
     "PUR": "5",
-    "Power Rating": "333,000,000; 200,000,000; 76,000,000; 19,000,000; 1,422,000; 1,100,000; 890,000; 454,000; 205,000; 73,000; 0",
+    "Power Rating": "0; 73000; 205000; 454000; 890000; 1100000; 1422000; 19000000; 76000000; 200000000; 333000000",
     "Rarity": "Starter",
     "Level": "4",
     "Orientation": "Vertical",
@@ -1880,7 +1887,7 @@
     "Text": "[CONSTANT]: Your attacks deal +1 stage. [INSTANT] POWER: Use when entering combat. You may Rejuvenate a card with \"attach\" in the text-box from your Discard Pile. Draw a card.",
     "Traits": "Alien",
     "PUR": "2",
-    "Power Rating": "23,000,000; 9,850,000; 1,499,000; 1,000,000; 487,000; 322,000; 90,000; 34,000; 9,000; 5,000; 0",
+    "Power Rating": "0; 5000; 9000; 34000; 90000; 322000; 487000; 1000000; 1499000; 9850000; 23000000",
     "Rarity": "Starter",
     "Level": "1",
     "Orientation": "Vertical",
@@ -1906,7 +1913,7 @@
     "Text": "[CONSTANT]: Your attacks deal +1 stage. POWER: [ATTACK] Physical attack. Rejuvenate up to 2 cards with \"attach\" in the text-box from your discard pile. DAMAGE: 5 stages. HIT: Raise or lower your a player's anger 2.",
     "Traits": "Alien",
     "PUR": "3",
-    "Power Rating": "69,000,000; 37,000,000; 8,690,000; 1,325,000; 969,000; 750,000; 469,000; 205,000; 69,000; 30,000; 0",
+    "Power Rating": "0; 30000; 69000; 205000; 469000; 750000; 969000; 1325000; 8690000; 37000000; 69000000",
     "Rarity": "Starter",
     "Level": "2",
     "Orientation": "Vertical",
@@ -1932,7 +1939,7 @@
     "Text": "[CONSTANT]: Your attacks deal +2 stages. POWER: [ATTACK] Physical attack. Focused. Rejuvenate up to 3 cards with \"attach\" in the text-box from your discard pile. DAMAGE: 5 stages. HIT: Reveal the bottom card of your Life Deck. If that card can attach to a personality, place it into play attached.",
     "Traits": "Alien",
     "PUR": "4",
-    "Power Rating": "199,999,999; 99,000,000; 7,999,000; 1,499,000; 1,199,000; 999,000; 499,000; 299,000; 99,000; 59,000; 0",
+    "Power Rating": "0; 59000; 99000; 299000; 499000; 999000; 1199000; 1499000; 7999000; 99000000; 199999999",
     "Rarity": "Starter",
     "Level": "3",
     "Orientation": "Vertical",
@@ -1958,7 +1965,7 @@
     "Text": "[CONSTANT]: Your attacks deal +2 stages and gain \"HIT: Search your discard pile for a card and Rejuvenate it.\" POWER: [ATTACK] Physical attack. Focused. Search your Life Deck for a card that can attach to a personality and place it into play attached. DAMAGE: 6 stages. HIT: Banish an opponent's Setup, Drill, or Ally.",
     "Traits": "Alien",
     "PUR": "5",
-    "Power Rating": "270,000,000; 99,999,000; 70,000,000; 9,999,000; 499,000; 270,000; 99,000; 0",
+    "Power Rating": "0; 99000; 270000; 499000; 9999000; 70000000; 99999000; 270000000",
     "Rarity": "Starter",
     "Level": "4",
     "Orientation": "Vertical",
@@ -1984,7 +1991,7 @@
     "Text": "[INSTANT] POWER: Use when you perform an attack that does not have AT base damage. You may choose for that attack to deal its life card damage as stages instead or vice versa. POWER: Physical attack. Raise your anger 2. DAMAGE: 3 life cards.",
     "Traits": "Saiyan, Earthling, Fusion",
     "PUR": "2",
-    "Power Rating": "120,000,000; 45,000,000; 1,380,000; 999,000; 734,000; 370,000; 215,000; 67,000; 42,000; 8,000; 0",
+    "Power Rating": "0; 8000; 42000; 67000; 215000; 370000; 734000; 999000; 1380000; 45000000; 120000000",
     "Rarity": "Starter",
     "Level": "1",
     "Orientation": "Vertical",
@@ -2010,7 +2017,7 @@
     "Text": "[CONSTANT]: Whenever you perform an attack that does not have AT base damage, you may choose for that attack to deal its life card damage as stages instead or vice versa. POWER: Physical attack. The next time one of your effects requires you to discard 1 card from your hand this combat, you may reveal that card instead. DAMAGE: 4 life cards. HIT: Raise your anger 2.",
     "Traits": "God, Saiyan, Earthling, Fusion",
     "PUR": "3",
-    "Power Rating": "190,000,000; 95,000,000; 8,200,000; 1,425,000; 1,170,000; 830,000; 467,000; 210,000; 82,000; 44,000; 0",
+    "Power Rating": "0; 44000; 82000; 210000; 467000; 830000; 1170000; 1425000; 8200000; 95000000; 190000000",
     "Rarity": "Starter",
     "Level": "2",
     "Orientation": "Vertical",
@@ -2036,7 +2043,7 @@
     "Text": "(When you reach this level, draw a card.) [CONSTANT]: Whenever you perform an attack , you may choose for that attack to deal its life card damage as stages instead or vice versa. [INSTANT] POWER: Use when one of your effects requires you to discard 1 or 2 cards from your hand. Reveal those cards instead. POWER: Shuffle up to three cards from your discard pile into your Life Deck. Banish 3 cards from your opponent's discard pile.",
     "Traits": "God, Saiyan, Earthling, Fusion",
     "PUR": "4",
-    "Power Rating": "299,000,000; 155,000,000; 39,000,000; 8,888,000; 1,400,000; 915,000; 670,000; 362,000; 99,000; 55,000; 0",
+    "Power Rating": "0; 55000; 99000; 362000; 670000; 915000; 1400000; 8888000; 39000000; 155000000; 299000000",
     "Rarity": "Starter",
     "Level": "3",
     "Orientation": "Vertical",
@@ -2062,7 +2069,7 @@
     "Text": "(You cannot win by MPPV.) [CONSTANT]: You may use your Level 3 [CONSTANT] Powers. The first attack you perform each combat gains \"Unstoppable.\" [INSTANT] POWER: Use when an effect requires you to discard 1 or 2 cards from your hand. Reveal those cards instead. POWER: Lower your MP 1 level. The first time you use this Power each game, lower your opponent's MP 1 level. ",
     "Traits": "God, Saiyan, Earthling, Fusion",
     "PUR": "5",
-    "Power Rating": "377,777,777; 233,333,333; 85,555,555; 20,000,000; 1,444,444; 1,111,111; 999,999; 466,666; 222,222; 88,888; 0",
+    "Power Rating": "0; 88888; 222222; 466666; 999999; 1111111; 1444444; 20000000; 85555555; 233333333; 377777777",
     "Rarity": "Starter",
     "Level": "4",
     "Orientation": "Vertical",
@@ -2296,7 +2303,7 @@
     "Text": "[CONSTANT]: When you perform an attack that uses the AT, raise your anger 1. POWER: [ATTACK] Physical attack. DAMAGE: AT stages. HIT: Gain 5 stages or destroy the top card of your opponent's Life Deck.",
     "Traits": "Earthling",
     "PUR": "2",
-    "Power Rating": "150; 140; 130; 120; 110; 100; 80; 50; 20; 10; 0",
+    "Power Rating": "0; 10; 20; 50; 80; 100; 110; 120; 130; 140; 150",
     "Rarity": "Promo",
     "Level": "1",
     "Orientation": "Vertical",
@@ -2322,7 +2329,7 @@
     "Text": "[CONSTANT]: Your AT is considered to be 4 for your attacks. POWER: [ATTACK] Physical attack. Place a Setup and Drill in play on top of their owner's Life Decks or use a critical damage effect and this attack is considered to deal critical damage. DAMAGE: AT stages.",
     "Traits": "Earthling",
     "PUR": "4",
-    "Power Rating": "300; 250; 220; 200; 180; 150; 140; 120; 100; 50; 0",
+    "Power Rating": "0; 50; 100; 120; 140; 150; 180; 200; 220; 250; 300",
     "Rarity": "Promo",
     "Level": "3",
     "Orientation": "Vertical",
@@ -2348,7 +2355,7 @@
     "Text": "[CONSTANT]: When you perform an attack, your AT is considered to be 5 for that attack or it gains \"HIT: Destroy the top 2 cards of your opponent's Life Deck.\" POWER: [ATTACK] Physical attack. Gain 10 stages or Rejuvenate 3. DAMAGE: AT +5 stages.",
     "Traits": "Earthling",
     "PUR": "5",
-    "Power Rating": "350; 300; 290; 280; 270; 250; 220; 200; 100; 50; 0",
+    "Power Rating": "0; 50; 100; 200; 220; 250; 270; 280; 290; 300; 350",
     "Rarity": "Promo",
     "Level": "4",
     "Orientation": "Vertical",
@@ -2374,7 +2381,7 @@
     "Text": "(If your MP is a Saiyan, you may use this Power regardless of your MP's power stage.) [DEFENSE] POWER: Prevent all damage from a physical attack. If your MP is Vegeta, you may use this Power a second time this combat.",
     "Traits": "Saiyan",
     "PUR": "1",
-    "Power Rating": "10,000; 9,000; 8,000; 6,500; 6,000; 4,500; 3,500; 3,000; 2,500; 2,000; 0",
+    "Power Rating": "0; 2000; 2500; 3000; 3500; 4500; 6000; 6500; 8000; 9000; 10000",
     "Rarity": "Promo",
     "Level": "1",
     "Orientation": "Vertical",
