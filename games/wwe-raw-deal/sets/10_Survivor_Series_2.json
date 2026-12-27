@@ -14,7 +14,7 @@
     "Set": "10. Survivor Series 2",
     "index": "FL",
     "Designer": "Official",
-    "Text": "Your Arsenal may contain up to 3 Mankind and up to 3 Cactus Jack Superstar cards. These cards are blank except where specifically mentioned on the card titled Split Personalities Have Benefits. During your opponent's Draw Segment, he may draw 1 additional card. Once during each of your turns, you may put 1 non-unique card from your Ringside pile into your hand. Your maneuvers are -1D.",
+    "Text": "Once during each of your turns, you may Ringside Search 1 non-unique card. During your opponent's Draw Segment, they may draw 1 more card. Your maneuvers are -1D. You can pack Mankind or Cactus Jack hidden in your Backstage.",
     "Type": "Superstar Card",
     "set_id": "1002d3cc-dbb4-499b-b8a3-fc28f3f0d353",
     "image": "c29f5502-3429-0f21-37ac-6ad7fec495a2.jpg"
@@ -54,7 +54,7 @@
     "Set": "10. Survivor Series 2",
     "index": "FQ",
     "Designer": "Official",
-    "Text": "You must put 1 Superstar card on top of the Dude Love Superstar card into your Ringside pile. When this card is in your Ring area, all players' maneuvers are -3D.",
+    "Text": "In Ring: all players' maneuvers are -3D.",
     "Type": "Action",
     "set_id": "1002d3cc-dbb4-499b-b8a3-fc28f3f0d353",
     "image": "a586e4cc-5e0a-1842-a740-5e07c08899cb.jpg"
@@ -95,7 +95,7 @@
     "Set": "10. Survivor Series 2",
     "index": "FP",
     "Designer": "Official",
-    "Text": "Search your Arsenal for 1 Mankind or Cactus Jack Superstar card, reveal it to your opponent, put it into your hand, and shuffle your Arsenal. You may put the Mankind or Cactus Jack Superstar card on top of your Dude Love Superstar card and you are now considered that Superstar. If this card is removed from your Ring area, put the Superstar card on top of the Dude Love Superstar card into your Ringside pile and you are now considered Dude Love.",
+    "Text": "Reveal Mankind or Cactus Jack, you count as that Superstar for your effects; hide Dude Love. In Ring: your Dude Love-specific cards can only be reversed by Unique cards, and do not discard your hand for their effects. When this card is moved from your Ring, reveal Dude Love and hide other Superstar Cards.",
     "Type": "Mid-match Action",
     "set_id": "1002d3cc-dbb4-499b-b8a3-fc28f3f0d353",
     "image": "d846a112-3572-67b9-846f-f34556ec11db.jpg"

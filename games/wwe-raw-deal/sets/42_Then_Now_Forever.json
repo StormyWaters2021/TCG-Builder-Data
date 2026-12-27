@@ -182,7 +182,7 @@
   },
   {
     "id": "bfd01e68-b1ca-4708-8855-96c3f99ef6e7",
-    "name": "Midnight Express or... Yokozuna and Owen Hart?",
+    "name": "Midnight Express or Yokozuna and Owen Hart?",
     "Format": "VirtualClassic",
     "Fortitude": "",
     "Damage": "",
@@ -195,7 +195,7 @@
     "Set": "42. Then, Now, Forever",
     "index": "1av",
     "Designer": "Official",
-    "Text": "When packing this card, you are a Tag Team, and you may pack High Flying Style and Classic Teamwork. ≥ Hand Size: +7 Superstar Value: +2 Superstar Ability: + When your first maneuver played each turn is a printed non-Backlash 2D+ Grapple maneuver, you may also immediately play a printed 9D- High Risk from your Ringside; it is blank and ignore the 'Can only be played...' text. Unless both maneuvers are reversed when played, both are successfully played, and after damage is applied, end your turn. ≥ Hand Size: +7 Superstar Value: +3 Superstar Ability: +Your first maneuver played each turn without 'reversed' in the text is considered Chain and your Fortitude rating is considered +3 when playing it.",
+    "Text": "Packed: you are a Tag Team, and you can pack High-Flying Style and Classic Teamwork. ≥ Hand Size: +7 ≥ Superstar Value: +2 ≥ Superstar Ability: +When your first maneuver played each turn is a printed non-Backlash 2D+ Grapple, you may also immediately play a Ringside printed 9D- High Risk (regardless of Volley Lock), it is blank and ignore 'Can only be played...' on it. Unless both maneuvers are reversed when played, both are successful; end your turn. ≥  Hand Size: +7 ≥ Superstar Value: +3 ≥ Superstar Ability: +Your first maneuver played each turn without 'reversed' in the text is Chain, and your Fortitude counts as +3 when playing it.",
     "Type": "Enforcer",
     "set_id": "4202d3cc-5599-4509-878d-371ae3542234",
     "image": "bfd01e68-b1ca-4708-8855-96c3f99ef6e7.jpg"
@@ -236,7 +236,7 @@
     "index": "1b1",
     "Designer": "Official",
     "Text": "As an action, your opponent randomly discards 2 cards. When successfully played, shuffle cards from your Ringside into your Arsenal equal to half the number of cards with 'lady' in the title in your Ring.",
-    "Type": "Action / Reversal: Non-Maneuver",
+    "Type": "Action / Reversal: Non-maneuver",
     "set_id": "4202d3cc-5599-4509-878d-371ae3542234",
     "image": "a53b0fd0-76c5-4d12-99db-52098b4eb779.jpg"
   },

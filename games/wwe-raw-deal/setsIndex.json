@@ -1,6 +1,8 @@
 [
   "01_Premiere.json",
+  "01a_Vintage_Premiere.json",
   "02_Fully_Loaded.json",
+  "02a_Vintage_Fully_Loaded.json",
   "03_Backlash.json",
   "04_Survivor_Series.json",
   "05_It_s_All_About_The_Game.json",
@@ -50,6 +52,7 @@
   "49_V14_War_Games.json",
   "50_Then_Now_Forever_5.json",
   "51_V15_Finish_The_Story.json",
+  "52_V16_Whoop_That_Trick.json",
   "Prize_Cards.json",
   "Promos.json"
 ]

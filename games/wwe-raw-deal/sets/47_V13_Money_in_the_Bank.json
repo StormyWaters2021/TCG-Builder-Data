@@ -135,7 +135,7 @@
     "index": "1lI",
     "Designer": "Official",
     "Text": "When this card reverses, after damage is applied you may Flip 1 card in your Ring face-down and shuffle this card into your Arsenal. When this card is in your Ring, your maneuvers are +1 Stun Value.",
-    "Type": "Reversal: Non-Maneuver card",
+    "Type": "Reversal: Non-Maneuver Card",
     "set_id": "4702d3cc-9f3e-462e-92e1-3fc51e1bed3f",
     "image": "2ca3ecf9-97c6-4dce-882c-98efa7afe16b.jpg"
   },
@@ -418,7 +418,7 @@
     "index": "1k1",
     "Designer": "Official",
     "Text": "This card ignores any reversal restrictions or play restrictions from your opponent. Shuffle #- Ringside cards into your Arsenal. # = half of the reversed card's Fortitude (rounded up).",
-    "Type": "Reversal: Non-Maneuver",
+    "Type": "Reversal: Non-maneuver",
     "set_id": "4702d3cc-9f3e-462e-92e1-3fc51e1bed3f",
     "image": "43ccdbd7-ba13-45bf-bedd-75f2ee4fd2ec.jpg"
   },
@@ -799,8 +799,8 @@
     "Set": "47. V13: Money in the Bank",
     "index": "1l2",
     "Designer": "Official",
-    "Text": "When packing this card you can pack NXT UK Tag Team Titles, but you cannot pack There is No Escape. Cannot be blanked or prevented from being played by your opponent. Can be played from Ringside. At the end of the Pre-Match phase, draw 4 cards and then Bury 3 Hand cards. When you have lower Fortitude, your opponent must discard 1 maneuver to play Hand reversals to your Superstar-specific maneuvers.",
-    "Type": "Pre-match Faction",
+    "Text": "Packed: you can pack NXT UK Tag Team Titles, but you cannot pack There is No Escape. Cannot be blanked or blocked. Can be played from Ringside. At the end of the Pre-Match phase, draw 4 and Bury 3 Hand cards. In Ring: When you have lower Fortitude, your opponent must discard 1 maneuver to play Hand reversals to your Superstar-specific maneuvers.",
+    "Type": "Pre-match Faction - Moustache Mountain",
     "set_id": "4702d3cc-9f3e-462e-92e1-3fc51e1bed3f",
     "image": "35f87d7a-dc70-4d39-909b-d3ada5ce8f80.jpg"
   },
@@ -1163,7 +1163,7 @@
     "index": "1k5",
     "Designer": "Official",
     "Text": "As an Action, -2F for every non-Pre-match Superstar-specific card in your opponent's Ring, and you may draw # cards, where # = the number of cards in his hand greater than yours. When your non-RMS maneuver with 'successful' in the text becomes successful, you may blank its printed text until the end of the turn. If you do, choose 1 of your non-Unique Ring maneuvers; your successful maneuver gains that text, ignoring reversal restrictions and modifications from your Ability, until the end of the turn.",
-    "Type": "Action / Reversal: Non-Maneuver",
+    "Type": "Action / Reversal: Non-maneuver",
     "set_id": "4702d3cc-9f3e-462e-92e1-3fc51e1bed3f",
     "image": "213eb784-983b-4092-9dd4-b1899c306ae0.jpg"
   },
@@ -1590,7 +1590,7 @@
     "index": "1l5",
     "Designer": "Official",
     "Text": "In Backlash: when you have lower Fortitude and use your Ability, you may put this card into your Ring, Bury the cards overturned for your Ability, and put the reversed card into your hand. In Ring: your maneuvers are -3F, and Bury cards overturned for your opponent's non-Superstar-specific reversal damage. When you have 5+ lower Fortitude and they would choose for Tranquilo Style, you choose instead; when you have 10+ lower Fortitude, choose both options. ACE: When you have lower Fortitude and your maneuver is reversed from Arsenal, you may overturn 1 and then you count as having ended your turn for Tranquilo Style.",
-    "Type": "Mid-match Action / Reversal: Non-Maneuver",
+    "Type": "Mid-match Action / Reversal: Non-maneuver",
     "set_id": "4702d3cc-9f3e-462e-92e1-3fc51e1bed3f",
     "image": "483ec612-9574-48dc-a544-d8cc238e6df7.jpg"
   },
@@ -1690,7 +1690,7 @@
     "Set": "47. V13: Money in the Bank",
     "index": "1kn",
     "Designer": "Official",
-    "Text": "Can only be played after a successful maneuver. Blank that maneuver's text and damage. Overturn 10- cards. End your opponent's turn. When this card is in your Ring, your first maneuver each turn that is at least +5D from your Ability is Multi, and ignore 'Completely' in the text of your opponent's reversals played to it.",
+    "Text": "Can only be played after a successful maneuver; blank that maneuver's text and damage this turn, overturn 10-, and end the turn. In Ring: Your first maneuver each turn that is +5D from your Ability is Multi, and ignore 'completely' on reversals to it.",
     "Type": "Mid-match Reversal: Special",
     "set_id": "4702d3cc-9f3e-462e-92e1-3fc51e1bed3f",
     "image": "41305f78-5100-404c-b5d2-6eaea2725559.jpg"

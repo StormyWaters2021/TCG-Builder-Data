@@ -55,7 +55,7 @@
     "index": "1ol",
     "Designer": "Official",
     "Text": "When successful, your opponent overturns 10 cards (if played as a maneuver, 20 cards instead.) This cannot be reversed, reduced, or prevented.",
-    "Type": "TMF / Reversal: Strike or Grapple",
+    "Type": "Trademark Finisher / Reversal: Strike or Grapple",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "7b8cd10f-b601-4691-b0da-f2195564c286.jpg"
   },
@@ -155,7 +155,7 @@
     "index": "1o5",
     "Designer": "Official",
     "Text": "As an action, -25F, Recover this card and then Ring Search 1 face-down card.",
-    "Type": "TMF / Action",
+    "Type": "Trademark Finisher / Action",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "1147b414-deed-4e31-8bb6-6f1d52744e45.jpg"
   },
@@ -215,7 +215,7 @@
     "Set": "49. V14: War Games",
     "index": "1ls",
     "Designer": "Official",
-    "Text": "Cannot be packed when packing San Diego, California, and can only be played when Pinpoint Precision Offense is revealed. Cannot be blanked. Your 'Precision' Backlash cards do not take up Ring slots and can be played from Ringside. Your 'Precision' maneuvers are +2D, and when they are successful, put 1- Ringside Backlash cards into your Backlash. Your opponent cannot play Hybrid cards to your 'Precision' actions.",
+    "Text": "Packed: You cannot pack San Diego, California. Can only be played when Pinpoint Precision Offense is revealed. Can be played from Ringside. Cannot be blanked. In Ring: Your 'Precision' Backlash cards do not take up Ring slots and can be played from Ringside. Your 'Precision' maneuvers are +2D, and when they are successful, Return 1- Ringside Backlash card. Your opponent cannot play Hybrid cards to your 'Precision' actions.",
     "Type": "Pre-match Event",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "77d13e95-baa4-463d-ab70-ce153ea396f7.jpg"
@@ -418,7 +418,7 @@
     "index": "1oT",
     "Designer": "Official",
     "Text": "When played as a Counter, can only be reversed from Arsenal. When this card is in your Ring, no player can move RFG cards to any other location. During your opponent's turn, when this card is in your Ring, they may overturn 5 cards, and then you Bury this card.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "d2387011-2208-4a79-b958-785e44e7f3b1.jpg"
   },
@@ -539,8 +539,8 @@
     "Set": "49. V14: War Games",
     "index": "1lw",
     "Designer": "Official",
-    "Text": "Cannot be blanked. Can be played during the Venue phase. Congratulations, you are now enrolled at Chase University. Your School Boy can only be reversed from Arsenal, and replace '3' with '5' in its text. Your Team Spirit cannot be reversed. ACE: Once during each of your turns, you may overturn 2 cards, and then your opponent plays with their hand revealed until the end of the turn.",
-    "Type": "Pre-match Faction",
+    "Text": "Cannot be blanked. Can be played during the Venue phase. You are now Enrolled at Chase University. In Ring: Your School Boy can only be reversed from Hand and Arsenal (replace 'top 3' with 'top 5'), and your Team Spirit is Irreversible. ACE: Once during each of your turns, you may overturn 2 and then your opponent plays with their hand revealed this turn.",
+    "Type": "Pre-match Faction - Chase University",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "c56a5ceb-180e-49e7-8caa-25292cf5c10e.jpg"
   },
@@ -682,7 +682,7 @@
     "index": "1oI",
     "Designer": "Official",
     "Text": "",
-    "Type": "Reversal: Non-Maneuver",
+    "Type": "Reversal: Non-maneuver",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "1ffe5048-9aee-4a25-acad-6509494ab2bb.jpg"
   },
@@ -803,7 +803,7 @@
     "index": "1nG",
     "Designer": "Official",
     "Text": "Can only be played after a successful maneuver or as a Counter. When this card is a High Risk, cannot be reversed.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "d7b0bd1a-0538-4fae-bda3-5a0908821c1b.jpg"
   },
@@ -945,7 +945,7 @@
     "index": "1mY",
     "Designer": "Official",
     "Text": "When this card reverses from Hand, Recover 5- Ringside cards. When this card reverses from Arsenal, put it into your Ring. ACE: During your turn, when this card is in your Ring, you may RFG this card and then all players Ring / RFG Search 1- non-reversal TMF.",
-    "Type": "Reversal: TMF",
+    "Type": "Reversal: Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "bbf16020-923c-441a-baad-7dca3ed7ccfa.jpg"
   },
@@ -1068,7 +1068,7 @@
     "index": "1na",
     "Designer": "Official",
     "Text": "When successful as maneuver, if this card is not reversed from Arsenal, you win the game via Pinfall Victory. When successful as a reversal by Damage CTRL, discard this card.",
-    "Type": "TMF / Reversal: Non-Maneuver",
+    "Type": "Trademark Finisher / Reversal: Non-Maneuver",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "2c2aa9ed-df8e-434a-b747-0538b825d3e5.jpg"
   },
@@ -1392,7 +1392,7 @@
     "index": "1nl",
     "Designer": "Official",
     "Text": "As a maneuver, -1F for each of your face-down Ring cards, and when you have 5+ face-down Ring cards, this card is a TMF instead. Flip 2- of your Ring cards.",
-    "Type": "Submission / Reversal: TMF",
+    "Type": "Submission / Reversal: Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "eedfcda0-6ff7-4863-bc13-fc1ff8f80887.jpg"
   },
@@ -1453,7 +1453,7 @@
     "index": "1pC",
     "Designer": "Official",
     "Text": "Opponent discards 2 random cards.",
-    "Type": "Mid-match Reversal: non-TMF maneuver",
+    "Type": "Mid-match Reversal: non-Trademark Finisher maneuver",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "3fb55f62-811f-4128-96d9-153836d41422.jpg"
   },
@@ -1493,7 +1493,7 @@
     "index": "1nZ",
     "Designer": "Official",
     "Text": "When played after a 'Kick' maneuver, cannot be reversed from Arsenal.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "6385c7fd-b74f-4111-9ed1-ec8050f4e31c.jpg"
   },
@@ -1594,7 +1594,7 @@
     "index": "1oG",
     "Designer": "Official",
     "Text": "This card is also considered a Submission for your effects. When played after a 'Suplex' maneuver, cannot be reversed from Arsenal. Bury 1 RFG card.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "fbad9fbd-f20f-423a-a08f-943a71faf98d.jpg"
   },
@@ -1695,7 +1695,7 @@
     "index": "1nb",
     "Designer": "Official",
     "Text": "When this card is Flipped face-up, draw 1- cards.",
-    "Type": "Reversal: Non-TMF maneuver",
+    "Type": "Reversal: Non-Trademark Finisher maneuver",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "d2c900c4-7e48-467b-98ec-c41ed34a1180.jpg"
   },
@@ -2003,7 +2003,7 @@
     "index": "1nm",
     "Designer": "Official",
     "Text": "This card is -1F for each of your face-down Ring cards, and considered a High Risk for your card effects. Can only be played after a 5D+ maneuver. When unsuccessfully played by IYO SKY, your opponent RFG 2 Hand cards and their top 2 Arsenal cards.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "79fb52e1-45da-4073-9f18-50d167176dd9.jpg"
   },
@@ -2228,7 +2228,7 @@
     "index": "1o2",
     "Designer": "Official",
     "Text": "Can only be played when you have fewer Hand or Arsenal cards. Cannot be reversed. When this card is in your Ring, your maneuvers are +#D, where # is the difference between your number of Hand cards and your opponent's (max. 5).",
-    "Type": "Mid-match Action / Reversal: Non-Maneuver",
+    "Type": "Mid-match Action / Reversal: Non-maneuver",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "914739f0-bd4a-43bd-9e3f-6abe703a062d.jpg"
   },
@@ -2490,7 +2490,7 @@
     "index": "1mo",
     "Designer": "Official",
     "Text": "As a maneuver, -20F, can only be reversed from Arsenal or by D: 0 cards. As a reversal, can only be played from RFG, reverse any non-maneuver, or card played after From the Top Rope.",
-    "Type": "TMF / Reversal: Special",
+    "Type": "Trademark Finisher / Reversal: Special",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "c0f7430a-f878-44cd-b8da-89d15b8f939a.jpg"
   },
@@ -2871,7 +2871,7 @@
     "index": "1mT",
     "Designer": "Official",
     "Text": "Can only be played when you have 5+ Ring 'Textbook' maneuvers. When you have lower Fortitude, non-F: 0 reversals to this card are +1F for each 'Textbook' card in your Ringside.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "80996c48-a1d2-4eba-8f02-50f805627a32.jpg"
   },
@@ -3637,7 +3637,7 @@
     "index": "1oj",
     "Designer": "Official",
     "Text": "Cannot be packed with The YES! Lock or The No! Lock. As a maneuver, if your next card played is Maintain Hold, ignore the 'can only be played...' text, and your opponent cannot respond to it. Reverse any card that does not resolve to your opponent's Ring.",
-    "Type": "TMF / Reversal: Special",
+    "Type": "Trademark Finisher / Reversal: Special",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "3eb4778f-a6a1-425d-a311-d92ae4653a3e.jpg"
   },
@@ -3758,7 +3758,7 @@
     "index": "1n3",
     "Designer": "Official",
     "Text": "Cannot be reversed from Backlash. During your turn when this card is in your hand or Ringside, you may reveal it, Bury it, and when your next card played this turn is an action, it cannot be reversed from hand.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "b9a0cf80-c1e9-459b-a2d1-c781bc3eb5e4.jpg"
   },
@@ -3819,7 +3819,7 @@
     "index": "1nR",
     "Designer": "Official",
     "Text": "As a reversal, F: 0; discard this card to completely reverse any non-Superstar-specific card or an effect with 'win the game' or 'lose the game' in the text (your opponent cannot respond to this.)",
-    "Type": "TMF + TMF / Reversal: Special",
+    "Type": "Trademark Finisher + Trademark Finisher / Reversal: Special",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "3973d1c6-d5b3-40fe-b387-ffd6d3d0eeca.jpg"
   },
@@ -3921,7 +3921,7 @@
     "index": "1p3",
     "Designer": "Official",
     "Text": "Recover 4- Ringside cards. When this card is in your Ring and your opponent’s action is successful, put this card into your hand.",
-    "Type": "Reversal: Non-Maneuver",
+    "Type": "Reversal: Non-maneuver",
     "set_id": "4902d3cc-e219-4e84-a9a7-0f3faf42c694",
     "image": "41bcff0f-cf60-43dc-bb33-0323f5000842.jpg"
   },

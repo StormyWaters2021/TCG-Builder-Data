@@ -744,8 +744,8 @@
     "Set": "40. V9: NXT Takeover",
     "index": "1Z9",
     "Designer": "Official",
-    "Text": "Cannot be packed when packing non-Arsenal The Wyatt Family-specific cards (except Rowan's Sheep Mask). Cannot be blanked or prevented from being played. When your first maneuver played each turn has blank text or has 'bomb', 'slam', 'clothesline' or 'lariat' in the title, and it is unsuccessful, your opponent overturns 1 card (when you have lower Fortitude, 2 cards), and he chooses one: he reveals his Backlash, you choose 1 card, and he discard the chosen card OR he removes 1 random card in his hand from the game (when you have 10+ lower Fortitude, he chooses both options).",
-    "Type": "Pre-match Faction",
+    "Text": "Packed: You cannot pack non-Arsenal The Wyatt Family-specific cards (except Rowan's Sheep Mask). Cannot be blanked or blocked. When your first maneuver played each turn is blank, or is a 'Bomb', 'Slam', 'Clothesline' or 'Lariat' card, and it is unsuccessful, your opponent overturns 1 (when you have lower Fortitude, overturn 2), and they choose one: they reveal their Backlash, you choose 1, and they discard it OR they RFG 1 random Hand card (when you have 10+ lower Fortitude, they choose both options).",
+    "Type": "Pre-match Faction - Bludgeon Brothers",
     "set_id": "4002d3cc-10d0-44e6-9521-4f5f8cc0c01a",
     "image": "692027ac-9b54-19f5-3b8f-014bf9516c42.jpg"
   },
@@ -2664,7 +2664,7 @@
     "Set": "40. V9: NXT Takeover",
     "index": "1Yr",
     "Designer": "Official",
-    "Text": "When packing this card, you cannot pack Corners, and your Legendary Management, Through All Of These Years and Kickin' It Old School are Rowdy Roddy Piper-specific and can be packed in your Backlash, in addition to your other Backlash cards. Kickin' It Old School cards in your Backlash are played as Mid-match cards. You are not considered a Legend for your opponent's effects, your maneuvers are considered to have 'sleeper' in the title, and your Superstar-specific actions are Multi and can only be reversed by 2 D: 0 reversals. When you overturn a maneuver for Hot Rod, put all other cards overturned for that card on the bottom of your Arsenal.",
+    "Text": "Packed: your Legendary Management, Through All of These Years, and Kickin' It Old School are Roddy Piper-specific and can be packed in your Backlash as additional Backlash cards; Kickin' It Old School cards in your Backlash are played as Mid-match cards. You do not count as a Legend for your opponent's effects, and your Superstar-specific actions are Multi and can only be reversed by Superstar-specific or D: 0 reversals. Bury non-maneuver cards overturned for Hot Rod.",
     "Type": "Backstage Card",
     "set_id": "4002d3cc-10d0-44e6-9521-4f5f8cc0c01a",
     "image": "5aed6602-5cff-8004-990e-5b9c113c24e7.jpg"
@@ -3392,7 +3392,7 @@
     "Set": "40. V9: NXT Takeover",
     "index": "1Yg",
     "Designer": "Official",
-    "Text": "When you overturn 2+ cards for a card effect, put up to 1 non-reversal maneuver overturned for that effect into your hand. Once during any turn, when you would overturn a number of cards for a card effect, you may discard 1 maneuver and then overturn half of that number instead (rounded up). Your Chain cards are not Chain. You cannot pack any Title Belts except the Tag Team Title Belts, Corners or Underrated Superstar.",
+    "Text": "When you overturn 2+ cards for a non-damage card effect, put 1- non-reversal maneuver overturned for that effect in your hand. Once during any turn, when you would overturn cards for a non-damage card effect, you may discard 1 maneuver and overturn half that many instead (rounded up). Your Chain cards are not Chain. You cannot pack non-'Tag Team' Title Belts or Underrated Superstar.",
     "Type": "Superstar Card",
     "set_id": "4002d3cc-10d0-44e6-9521-4f5f8cc0c01a",
     "image": "3ca6b661-2c3c-9742-8a4d-6f11e7a45e64.jpg"

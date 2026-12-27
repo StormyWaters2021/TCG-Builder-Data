@@ -1649,7 +1649,7 @@
     "Hand Size": "",
     "SSV": "",
     "Logos": "",
-    "Traits": "Permanent, Throwback, Unique",
+    "Traits": "Active, Permanent, Throwback",
     "Stun": "",
     "CardRef-Target": "",
     "Set": "20. Unforgiven",
@@ -1876,7 +1876,7 @@
     "Set": "20. Unforgiven",
     "index": "Uo",
     "Designer": "Official",
-    "Text": "Name 1 non-Superstar-specific Maneuver card. When this card is in your Ring area, no player can play the named card.",
+    "Text": "Name 1 maneuver. In Ring: no player can play a non-Superstar-specific card with that title.",
     "Type": "Action",
     "set_id": "2002d3cc-6fbf-47b1-a367-a69df4615788",
     "image": "f0d6266a-8a76-13ac-2a14-c722cf6b1441.jpg"
@@ -2526,7 +2526,7 @@
     "Set": "20. Unforgiven",
     "index": "WU",
     "Designer": "Official",
-    "Text": "Can only be played after your opponent plays a card that he has modified by other cards. Disregard all modifications made to that card by other cards until the end of the turn. You may still play Reversal cards to that card.",
+    "Text": "Can only be played after your opponent plays a card modified by their other cards. Cannot be blocked. Disregard all modifications to the played card from other cards this turn. You may reverse their card as usual.",
     "Type": "Mid-match Reversal: Special",
     "set_id": "2002d3cc-6fbf-47b1-a367-a69df4615788",
     "image": "6493ce6a-a45b-a29f-56e1-7b2d4232286d.jpg"

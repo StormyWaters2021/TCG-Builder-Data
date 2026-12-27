@@ -318,7 +318,7 @@
     "Set": "45. V12: Limitless",
     "index": "1ia",
     "Designer": "Official",
-    "Text": "When packing this card, your 'Blassie' and 'Geek' cards are Superstar-specific, and your opponent cannot play reversals to their ACE. Your Fortitude Rating is +2 for each Drawing Extra Heat in your Ring, and you do not RFG cards for the Heat trait. Your Superstar-specific Backlash cards do not take up slots in your Ring, and your Superstar-specific maneuvers are -2F for each of your Ring Chain or Heat cards. During your turn you may Bury 3 Ring Drawing Extra Heat and then draw 3 cards.",
+    "Text": "Packed: Your 'Blassie' and 'Geek' cards are Superstar-specific, and your opponent cannot play reversals to their ACE. Your Fortitude is +2 for each of your Ring Drawing Extra Heat. Do not RFG cards for the Heat trait. Your Superstar-specific Backlash cards do not take up Ring slots, and your Superstar-specific maneuvers are -2F for each of your Ring Chain or Heat cards. During your turn you may hide this card and Bury 3 Ring Drawing Extra Heat, and draw 3.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "af812a98-823c-43ae-96da-c5742ebffc77.jpg"
@@ -594,7 +594,7 @@
     "Hand Size": "",
     "SSV": "",
     "Logos": "Steve Blackman",
-    "Traits": "Unique, Multi, Foreign Object",
+    "Traits": "Unique, Foreign Object",
     "Stun": "1",
     "CardRef-Target": "",
     "Set": "45. V12: Limitless",
@@ -742,7 +742,7 @@
     "index": "1gk",
     "Designer": "Official",
     "Text": "When the reversed card would allow him to draw cards, you may draw up to the same number +1. When the reversed card would force you to discard any number of cards, your opponent discards the same number of cards +1. ACE: Once during each of your turns you may RFG 1 Ring card and then Ringside Search 1 card.",
-    "Type": "Reversal: Non-Maneuver",
+    "Type": "Reversal: Non-maneuver",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "dafdd63d-6528-4026-ba67-7c88de4752ef.jpg"
   },
@@ -1058,7 +1058,7 @@
     "Hand Size": "",
     "SSV": "",
     "Logos": "RETRIBUTION",
-    "Traits": "Unique, Permanent, Multi",
+    "Traits": "Unique, Permanent",
     "Stun": "",
     "CardRef-Target": "",
     "Set": "45. V12: Limitless",
@@ -1407,7 +1407,7 @@
     "Set": "45. V12: Limitless",
     "index": "1j0",
     "Designer": "Official",
-    "Text": "When you have no Ring maneuvers or D:1+ Pre-match cards, replace 'Ring' with 'hand or Backlash' in your Ability. Ignore 'non-Superstar-specific' on your Superstar-specific cards, and during your turn they are Chain. Your Unbreakable Chain do not take up Pre-match slots, and when your first Chain maneuver each turn is unsuccessful, you may RFG 1 Ringside Unbreakable Chain and then continue your turn. Once per turn, when you have equal or lower Fortitude and you play a printed Chain card, you may draw 3 cards and Bury 1 Hand card; when it is successful, Bury 1 additional Hand card.",
+    "Text": "When you have no Ring maneuvers or D:1+ Pre-match cards, replace 'Ring' with 'Hand or Backlash' in your Ability. Ignore 'non-Superstar-specific' on your Superstar-specific cards, and during your turn they are Chain. Your Unbreakable Chain does not take up Ring slots, and when your first Chain maneuver each turn is unsuccessful, you may RFG 1 Ringside Unbreakable Chain and continue the turn. Once per turn when you have equal or lower Fortitude and play a printed Chain card, you may draw 3 and Bury 1 Hand card; when it is successful, Bury 1 more Hand card.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "5d696ffd-8867-40cb-a2ca-e86918f3e60b.jpg"
@@ -1608,7 +1608,7 @@
     "Set": "45. V12: Limitless",
     "index": "1jZ",
     "Designer": "Official",
-    "Text": "*Can only be revealed when a turn ends and you have 20- Arsenal cards. Cannot be packed when packing Wrestlemania. Shuffle 10- Ringside cards and 3- non-'Divine' RFG cards into your Arsenal, draw 3- cards, Ringside Search any number of 'Ankle Lock' cards and your opponent discards 1 random card.  His cards are -2D and -1SV.",
+    "Text": "Can only be revealed when a turn ends and you have 20- Arsenal cards. Cannot be packed when packing Wrestlemania. Shuffle 10- Ringside cards and 3- non-'Divine' RFG cards into your Arsenal, draw 3- cards, Ringside Search any number of 'Ankle Lock' cards and your opponent discards 1 random card.  His cards are -2D and -1SV.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "8c355e12-e39f-48d2-90af-f5cc41cec73a.jpg"
@@ -1724,13 +1724,13 @@
     "Hand Size": "",
     "SSV": "",
     "Logos": "RETRIBUTION",
-    "Traits": "Unique, Multi",
+    "Traits": "Unique",
     "Stun": "3",
     "CardRef-Target": "",
     "Set": "45. V12: Limitless",
     "index": "1gw",
     "Designer": "Official",
-    "Text": "Can only be reversed by 2 reversal cards. This card is considered 2 cards for effects, and when you look at this card for a Promo, you may reveal it and put it into your hand.",
+    "Text": "Can only be reversed by 2 reversal cards. Counts as 2 cards for effects when discarded or RFG. When this card is not chosen for Promo, you may reveal it and put it into your hand instead.",
     "Type": "Trademark Finisher + Trademark Finisher",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "3366eeeb-4e57-43a2-b113-7b6e54596f89.jpg"
@@ -1972,7 +1972,7 @@
     "Set": "45. V12: Limitless",
     "index": "1iC",
     "Designer": "Official",
-    "Text": "When packing this card you are not a Legend, but you are a WWF Classic Superstar, and you can pack Backstage Cards as if you are not Doink. Printed Backstage Cards in your Backstage do not count for your Ability and they cannot be moved to any other location. Replace '+1' with '+2' in your Ability. When your maneuver is at least -6F from your Ability, it is a Trademark Finisher instead. When you play a Doink-specific card, you may put your top Arsenal card into your Backstage. You cannot have more than 8 non-Backstage Cards in your Backstage.",
+    "Text": "This card is always considered to be revealed. Packed: you are a WWF Classic Superstar and can pack Backstage cards as if you are not Doink, but you are not a Legend. Printed Backstage cards in your Backstage do not count for your Ability, and cannot be moved to another area. Replace '+1' with '+2' in your Ability. When your maneuver is -6F or more from your Ability, it is a TMF instead. When your Doink-specific card is successful, you may put your top Arsenal card into your Backstage. You cannot move cards to your Backstage when it contains 8+ non-Backstage Cards.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "d6aaa4c8-ca7a-4fe8-a5e6-bb39b6fb6bd5.jpg"
@@ -3069,7 +3069,7 @@
     "Set": "45. V12: Limitless",
     "index": "1gl",
     "Designer": "Official",
-    "Text": "When you completely reverse a card, you may shuffle 1 random Ringside card into your Arsenal, and flip 1- cards in your Ring face-up. Cards of any type can be moved to any area, you may play non-RMS Backlash cards from hand (ignore the 'At the end of the Pre-match phase' text on them), Arsenal cards in your Backlash are Mid-match cards, and when you draw any number of cards, draw from the bottom of your Arsenal instead. You can pack 12- Backlash cards in your Backstage. You cannot pack non-Event Pre-match cards (except Handicap Match), or Activate more than 1 non-Superstar-specific card per turn. Your Arsenal may only contain 48 cards. You are a Tag Team.",
+    "Text": "When you completely reverse a card, Recover 1- random Ringside card, and flip 1- Ring card face-up. Your cards of any type can be moved to any Area, you may play non-RMS Backlash cards from Hand (ignore 'At the end of the Pre-match phase' on them), Arsenal cards in your Backlash are Mid-match cards, and draw cards from the bottom of your Arsenal instead. You cannot pack non-Event Pre-match cards (except Handicap Match), or Activate more than 1 non-Superstar-specific card per turn. You can pack 12- Backlash cards in your Backstage, and your Arsenal Size is 48. You are a Tag Team.",
     "Type": "Superstar Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "878cc801-ec03-4341-8325-7277cafaccf3.jpg"
@@ -3091,7 +3091,7 @@
     "index": "1ip",
     "Designer": "Official",
     "Text": "Can only be packed when packing Era of the Superstar. Cannot be blanked. Can be played during any Pre-match phase. When packing this card you may pack Multi maneuvers, and your cards with 'Era of the Superstar' in the text are F:0. When you are Paige, you may pack European Style. When you do, your 'Kick' maneuvers are considered to have 'European' in the title, and you may pack Technical Drop Kick regardless of The Diva of Tomorrow. Your opponent must discard 2 cards to be able to play reversals to your Superstar-specific ACE.",
-    "Type": "Pre-match Faction",
+    "Type": "Pre-match Event",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "43431355-efb7-4051-9a79-df5e7c519cdc.jpg"
   },
@@ -3232,7 +3232,7 @@
     "Set": "45. V12: Limitless",
     "index": "1id",
     "Designer": "Official",
-    "Text": "When packing this card, you can pack maneuvers with 'High-Flying' in the text as if they are not Smackdown, and your High-Flying Style is WWF Classic. When you search for your Ability, you may put 1 Ring Propel Partner into your hand. Once during each of your opponents' turns when you discard or overturn any cards with the Tag logo, reveal 1 of those cards and put it into your hand instead. Once during each of your turns, you may reveal 2 Hand cards with the Tag logo, Bury them, and then Ringside Search 1 card.",
+    "Text": "Packed: You can pack maneuvers with 'High-Flying' in the text as if they are not Smackdown, and your High-Flying Style is WWF Classic. When you search for your Ability, Ring Search 1- Propel Partner. Once during each of your opponents' turns when you discard or overturn any Tag cards, reveal 1 of those cards and put it in your hand instead. Once during each of your turns, you may reveal 2 Hand Tag cards, Bury them, and Ringside Search 1 card.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "ee2dbcdd-5d3d-4fbd-b5c0-21465fa588b4.jpg"
@@ -3717,7 +3717,7 @@
     "Set": "45. V12: Limitless",
     "index": "1gq",
     "Designer": "Official",
-    "Text": "When you play either a printed Mid-match maneuver without 'reversed' in the text from hand, or a printed Arsenal maneuver without 'reversed' in the text from Backlash, it cannot be reversed from hand. ACE: When playing a Multi maneuver, you may overturn 3 cards or discard 1 card from your Backlash and then ignore 'completely' in your opponent's reversals and effects to it. When a RETRIBUTION-specific Pre-match is flipped up or played, flip this card face-down.",
+    "Text": "When your first maneuver played each turn is a printed Mid-match maneuver without 'reversed' in the text from Hand, or a printed Arsenal maneuver without 'reversed' in the text from Backlash, it cannot be reversed from Hand. ACE: When playing a Multi maneuver, you may overturn 3 or discard 1 card from your Backlash, and then ignore 'completely' on reversals and effects to it. When another RETRIBUTION-specific Pre-match is flipped up or played, flip this card face-down.",
     "Type": "Pre-match Event",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "ff6204f8-5bc0-434f-94fd-bd9c15860cdf.jpg"
@@ -4119,7 +4119,7 @@
     "Set": "45. V12: Limitless",
     "index": "1iX",
     "Designer": "Official",
-    "Text": "Put When The Madness Met the Mania from your Backlash into your Ring.  Your Superstar-specific Backlash cards are WWF Classic, Permanent, and cannot be blanked.  Replace 'Heel' with 'Title Belts, BASH, Heel, Cheater, or Revolution' on Managed by Miss Elizabeth and ignore 'Can only be played after...' on your Superstar-specific maneuvers. When you have lower Fortitude, ignore 'put it on top of your Arsenal' in your Ability.  When your Unique maneuver is unsuccessful, draw 1- card and your opponent discards 1 card.",
+    "Text": "Put When The Madness Met the Mania from your Backlash into your Ring. Your Superstar-specific Backlash cards are Permanent and cannot be blanked; replace 'Heel' with 'Title Belts, Heel, Cheater' on Managed by Miss Elizabeth. Ignore 'Can only be played after...' on your Superstar-specific maneuvers. When you have lower Fortitude, do not Stack for your Ability.  When your Unique maneuver is unsuccessful, draw 1- and your opponent discards 1.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "79028d0f-480b-4afb-b291-d6edcb6e6851.jpg"
@@ -4160,8 +4160,8 @@
     "Set": "45. V12: Limitless",
     "index": "1hj",
     "Designer": "Official",
-    "Text": "Cannot be blanked or prevented from being played by your opponent. Can be played from Ringside. Cannot be packed when packing Upset or Upon cards, or Boogeyman-specific cards. At the end of the Pre-match phase when you don't have a Stipulation in your Ring, you may put one non-Throwback Handicap Match into your Ring. When packing this card and you are MVP, replace The Tick Tock of the Clock in your Ability with Old School Beating (+1 to all numbers in its text, and it is not Heel). This card is not considered in your Ring for The V.I.P. Lounge. When you are Shelton Benjamin, once during each of your turns you may Arsenal / Ringside / Ring Search 1 Set-up.",
-    "Type": "Pre-match Faction",
+    "Text": "Cannot be blanked or blocked. Can be played from Ringside. Packed: you cannot pack Boogeyman-specific, 'Upset', or 'Upon' cards; when you are MVP, replace 'The Tick Tock of the Clock' in your Ability with 'Old School Beating (+1 to all numbers in its text, and it is not Heel)'. At the end of the Pre-match phase when you have no Ring Stipulation, put 1- non-Throwback Handicap Match from your Backlash into your Ring. In Ring:  This card does not count as in your Ring for The V.I.P. Lounge; when you are Shelton Benjamin, once during each of your turns you may Arsenal / Ringside / Ring Search 1 Set-up.",
+    "Type": "Pre-match Faction - The Hurt Business",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "64ea3472-83e7-4672-8930-01cc68291c43.jpg"
   },
@@ -4946,7 +4946,7 @@
     "Set": "45. V12: Limitless",
     "index": "1gx",
     "Designer": "Official",
-    "Text": "At the end of the Pre-match phase, put 1 Backstage Chop card into your hand and shuffle all other Backstage Chop cards into your Arsenal. When your first card played each turn is a Chop Strike, you may also immediately play a non-RMS, non-Multi, non-Sink maneuver with it. Unless both are reversed, both are successful, however, put the Chop Strike under this card instead of in your Ring and it deals no damage. You may pack 10 non-Superstar-specific F:0 Chop cards in your Backstage, and No Sell Maneuver. You may not pack maneuvers with a printed reversal restriction unless they are Chop cards. Your Classic maneuvers are not WWF Classic.",
+    "Text": "At the end of the Pre-match Phase, Backstage Search 1 'Chop' and Recover all Backstage 'Chop' cards. When your first card played each turn is a 'Chop' Strike, you may play a non-RMS, non-Multi maneuver with it, unless both are reversed, both are successful. The 'Chop' Strike is blank this turn, deals no damage, when it becomes successful, put it under this card. You can pack No Sell Maneuver, and 10 non-Superstar-specific F:0 'Chop' cards in your Backstage. You cannot pack non-'Chop' maneuvers with printed reversal restrictions or 'Sink' maneuvers. Your 'Classic' maneuvers are not WWF Classic.",
     "Type": "Superstar Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "652f40fc-10e0-4515-bbc2-52db1825d9ea.jpg"
@@ -5107,7 +5107,7 @@
     "Set": "45. V12: Limitless",
     "index": "1gO",
     "Designer": "Official",
-    "Text": "You may not flip cards face-up. When your card reverses (even from Arsenal) you may put it face-down in your Ring. Your Fortitude is +1 for each maneuver type and face-down card in your Ring. When you play a printed non-Multi maneuver without a reversal restriction from your card, you may RFG 1 non-Multi Ringside Strike, Grapple, or Submission, and your played maneuver is now Multi and gains that type until reversed or resolved. If it is unsuccessful, Bury 1- non-Divine RFG card.",
+    "Text": "You cannot flip cards face-up. When your non-RMS card reverses a card (even from Arsenal) and Damage is applied, you may put it in your Ring and flip it face-down. Your Fortitude is +1 for each maneuver type and face-down card in your Ring. When you play a printed non-Multi maneuver without a reversal restriction from your card, you may RFG 1 non-Multi Ringside Strike, Grapple, or Submission, and your played maneuver is now Multi and gains that type until reversed or resolved. If it is unsuccessful,  Bury 1- non-'Divine' RFG card.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "d19bd11c-167e-4777-832b-0c0b60664527.jpg"
@@ -5128,7 +5128,7 @@
     "Set": "45. V12: Limitless",
     "index": "1gb",
     "Designer": "Official",
-    "Text": "Cannot be blanked. When you have lower Fortitude or fewer Hand cards, the first maneuver played during each of your turns cannot be reversed from Backlash. When you successfully play a High Risk, you may Promo: 2. ACE: You may RFG this card to reverse any ACE and your opponent discards 2 cards.",
+    "Text": "Cannot be blanked. When you have lower Fortitude or fewer Hand cards, the first non-High Risk maneuver played during each of your turns cannot be reversed from Backlash. When your High Risk is successful, you may Promo: 2. ACE: You may RFG this card and then reverse any ACE and your opponent discards 2.",
     "Type": "Pre-match Event",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "89226c0f-dd46-4ff1-9c97-c249b9e82daa.jpg"
@@ -5189,7 +5189,7 @@
     "Set": "45. V12: Limitless",
     "index": "1iF",
     "Designer": "Official",
-    "Text": "When packing this card you are a WCW Superstar, your Superstar-specific cards are WCW, and you cannot pack 'McMahon' cards. When revealed, look at your opponent's Arsenal and Backlash. Your opponent cannot win the game via win condition from his cards, or prevent a Pinfall Victory. Your Superstar-specific ACE cannot be reversed.",
+    "Text": "Packed: You are a WCW Superstar, and your Superstar-specific cards are WCW, but you cannot pack 'McMahon' cards. Revealed: Look at your opponent's Arsenal and Backlash. Your opponent cannot win the game via non-damage card effect, or prevent a Pinfall with printed non-Superstar-specific effects. Your Superstar-specific ACE cannot be reversed.",
     "Type": "Backstage Card",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "f407f1c3-25ee-416e-8864-b851cad68074.jpg"
@@ -5251,7 +5251,7 @@
     "index": "1iS",
     "Designer": "Official",
     "Text": "Can only be packed by Razor Ramon. Your opponent discards 2 cards and overturns 4 cards. When this card is in your Ring, and he would move your Ring card to another location, you may put this card into your Backlash instead.",
-    "Type": "Mid-match Reversal: Non-Maneuver",
+    "Type": "Mid-match Reversal: non-maneuver",
     "set_id": "4502d3cc-c1cb-4b90-a42b-8894c291f22c",
     "image": "67419fd0-cebd-4797-a69d-b62612bab6be.jpg"
   }

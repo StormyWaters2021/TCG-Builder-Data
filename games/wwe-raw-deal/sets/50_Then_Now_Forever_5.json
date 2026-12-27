@@ -35,7 +35,7 @@
     "index": "1pW",
     "Designer": "Official",
     "Text": "As an action, Recover this card. When successful, you may put SHOOOOOOOOOOOSH Please! from your Ringside into your Ring, and your opponent may discard 1 action; if they do not, Bury 1- Ringside card, Draw 1-, and Stack 1- RFG card.",
-    "Type": "Action / Reversal: Non-Maneuver",
+    "Type": "Action / Reversal: Non-maneuver",
     "set_id": "5002d3cc-345c-4b68-8cf2-584b5b501eb9",
     "image": "50889ee7-12a1-4aed-86f7-5d7757af7017.jpg"
   },
@@ -56,7 +56,7 @@
     "index": "1pU",
     "Designer": "Official",
     "Text": "Cannot be blanked or blocked. Can be played from Ringside. Your 'Suplex', 'Splash', and 'Lock' maneuvers are Chain when you have no Ring card with that card's title. When you are Otis, your non-Unique 'Splash' and 'Block' maneuvers are Multi Strikes instead, and ignore 'Can only be played...'.",
-    "Type": "Pre-match Faction",
+    "Type": "Pre-match Faction - Alpha Academy",
     "set_id": "5002d3cc-345c-4b68-8cf2-584b5b501eb9",
     "image": "50889ee7-12a1-4aed-86f7-5d7757af7015.jpg"
   },
@@ -117,7 +117,7 @@
     "index": "1pK",
     "Designer": "Official",
     "Text": "When played after Throw into the Corner Turnbuckle, can only be reversed by 2 reversal cards. When damage is resolved and this card applied 15D+, RFG your opponent's Ringside.",
-    "Type": "TMF + TMF",
+    "Type": "Trademark Finisher + Trademark Finisher",
     "set_id": "5002d3cc-345c-4b68-8cf2-584b5b501eb9",
     "image": "50889ee7-12a1-4aed-86f7-5d7757af7005.jpg"
   },
@@ -366,10 +366,10 @@
     "name": "Sensational Sherri",
     "size": "Wide",
     "Format": "VirtualClassic",
-    "Fortitude": "",
-    "Damage": "",
-    "Hand Size": "0",
-    "SSV": "0",
+    "Fortitude": "0",
+    "Damage": "0",
+    "Hand Size": "",
+    "SSV": "",
     "Logos": "Sherri Martel",
     "Traits": "Unique, Permanent, WWF Classic",
     "Stun": "",
@@ -398,7 +398,7 @@
     "index": "1pQ",
     "Designer": "Official",
     "Text": "When your opponent is a Female superstar, can be played from Ringside. When they are a Male superstar, this card is a Run-in. In Ring: replace 'successful' with 'played' on your Sensational Sherri.",
-    "Type": "TMF",
+    "Type": "Trademark Finisher",
     "set_id": "5002d3cc-345c-4b68-8cf2-584b5b501eb9",
     "image": "50889ee7-12a1-4aed-86f7-5d7757af7011.jpg"
   },
@@ -520,7 +520,7 @@
     "index": "1ph",
     "Designer": "Official",
     "Text": "As a maneuver, -20F; when your next card played this turn is Maintain Hold, ignore 'Can only be played...'. As a reversal, reverse any Submission or Superstar-specific maneuver.",
-    "Type": "Mid-match TMF / Reversal: Special",
+    "Type": "Mid-match Trademark Finisher / Reversal: Special",
     "set_id": "5002d3cc-345c-4b68-8cf2-584b5b501eb9",
     "image": "50889ee7-12a1-4aed-86f7-5d7757af7028.jpg"
   },
@@ -561,7 +561,7 @@
     "index": "1pb",
     "Designer": "Official",
     "Text": "Multi: 3 Can only be played after a successful maneuver, or as a Counter (5D+ maneuver). Your opponent discards # (# = your total Ring Stun).",
-    "Type": "Mid-match TMF + TMF + TMF",
+    "Type": "Mid-match Trademark Finisher + Trademark Finisher + Trademark Finisher",
     "set_id": "5002d3cc-345c-4b68-8cf2-584b5b501eb9",
     "image": "50889ee7-12a1-4aed-86f7-5d7757af7022.jpg"
   },

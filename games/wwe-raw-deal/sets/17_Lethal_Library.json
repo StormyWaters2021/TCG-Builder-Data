@@ -198,7 +198,7 @@
     "Set": "17. Lethal Library",
     "index": "OE",
     "Designer": "Official",
-    "Text": "Can only be revealed from your Backstage area when you reveal your Superstar card. Your cards titled Falling Fist are -4F and you may ignore the 'Can only be played after...'text. When you successfully play that card, hide this card.",
+    "Text": "Can only be revealed from your Backstage area when you reveal your Superstar card. Your cards titled Falling Fist are -4F and you may ignore the 'Can only be played after...' text. When you successfully play that card, hide this card.",
     "Type": "Backstage Card",
     "set_id": "1702d3cc-399f-4010-8e8a-922e96347977",
     "image": "48e71445-39a0-659f-474b-a8c1538c36af.jpg"
@@ -340,7 +340,7 @@
     "Set": "17. Lethal Library",
     "index": "OD",
     "Designer": "Official",
-    "Text": "Can only be revealed if your Superstar card says you can reveal an Enforcer card. Can be revealed by any GM Superstar. During your turn, you may allow your opponent to draw 2 cards. If you do, switch to 1 of these Enforcers. ≥ Hand Size: +6 Superstar Value: +3 Superstar Ability: +Replace the 'Can only be played after...' text on your High Risk maneuvers with 'Can only be played after a successfully played card.' You cannot play Grapple or Submission maneuvers. The non-F:0 maneuvers you play can only be Foreign Object or High Risk maneuvers. ≥ Hand Size: +7 Superstar Value: +2 Superstar Ability: +When your opponent's Superstar Ability does not have the word 'Enforcer' in its text, your Superstar Ability reads the same as his.",
+    "Text": "Can only be packed by Superstars that can pack Enforcers. During your turn when your Enforcer is on this card, you may allow your opponent to draw 2-, and change your Enforcer (on this card only). ≥ Hand Size: +6 ≥ Superstar Value: +3 ≥ Superstar Ability: +Replace 'Can only be played after...' with 'Can only be played after a successful card' on your High Risks. You can only play non-Grapple non-Submission maneuvers that are F:0, Foreign Object, or High Risk. ≥  Hand Size: +7 ≥ Superstar Value: +2 ≥ Superstar Ability: +When their Superstar Ability does not have 'Enforcer' in the text, your Ability is the same as theirs.",
     "Type": "Enforcer",
     "set_id": "1702d3cc-399f-4010-8e8a-922e96347977",
     "image": "2da3c1bd-5d03-9fe8-04a8-5ea84701381e.jpg"
@@ -484,7 +484,7 @@
     "Set": "17. Lethal Library",
     "index": "OF",
     "Designer": "Official",
-    "Text": "Cannot be packed in a Tag Team format game. Cannot be played when any player has an Enforcer revealed. When this card is in your Ring area, once during each player's turn that player may randomly discard 1 Backlash deck card. If he does, he switches Superstar Abilities with his opponent or both players switch back to their printed Superstar Ability.",
+    "Text": "Cannot be played when any player has an Enforcer revealed. ACE: During any player's turn, they may RFG 1 random Backlash card, and then add their opponent's Ability to their own until their next turn begins.",
     "Type": "Pre-match Event",
     "set_id": "1702d3cc-399f-4010-8e8a-922e96347977",
     "image": "d5aba271-4c60-8041-16c4-a1dc5e128386.jpg"

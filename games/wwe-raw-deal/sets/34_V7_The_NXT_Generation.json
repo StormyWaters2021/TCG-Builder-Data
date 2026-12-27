@@ -1043,7 +1043,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1Ew",
     "Designer": "Official",
-    "Text": "Once during each of your turns, you may put 1 card in your hand on the bottom of your Arsenal, then you may play 1 card from your Backlash face-down, now titled European Uppercut instead, as an F: 0 D: 6 Strike with 1 Stun Value until the end of the turn; when successfully played and damage is applied, put it under this card and draw 1 card. Your Fortitude Rating is +5F for every card under this card. You can pack Backed by Paul Heyman. Your Ability cannot be blanked or switched.",
+    "Text": "Once during each of your turns, you may play 1 Backlash card face-down as an F: 0 D: 6 S: 1 Strike titled 'European Uppercut' until the end of the turn. When successful and damage is applied, put it under this card and draw 1-. Your Fortitude is +6 for each card under this card. You can pack Backed by Paul Heyman. Your Ability cannot be blanked or switched.",
     "Type": "Superstar Card",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "ed3c08e6-1497-6304-24c7-ab34975f57b9.jpg"
@@ -1343,7 +1343,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1Ic",
     "Designer": "Official",
-    "Text": "Cannot be packed when packing Corners. Your Billy and Chuck-specific Pre-match cards cannot be blanked and your Pre-match Capacity is +2. Do not remove Heat cards from the game when your Superstar-specific actions move cards from Ringside. Once during each of your turns, you may discard 1 maneuver and choose one: reveal cards from the top of your Arsenal until you reveal a maneuver, put that card in your hand, and shuffle; OR your next maneuver played this turn is Multi.",
+    "Text": "Your Billy and Chuck-specific Pre-match cards cannot be blanked, and your Pre-match Capacity is +2. Once during each of your turns, you may discard 1 maneuver and choose one: reveal your top Arsenal cards until a maneuver is revealed, put that card in your hand, and shuffle; OR your next maneuver played this turn is Multi.",
     "Type": "Backstage Card",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "55392480-9545-7377-5dc5-de83ef6f6096.jpg"
@@ -1398,13 +1398,13 @@
     "Hand Size": "",
     "SSV": "",
     "Logos": "The Miz",
-    "Traits": "Unique, Multi",
+    "Traits": "Unique",
     "Stun": "",
     "CardRef-Target": "",
     "Set": "34. V7: The NXT Generation",
     "index": "1JY",
     "Designer": "Official",
-    "Text": "Can only be reversed by 2 D: 0 reversal cards. When this card is in your Ring, discard 1 less card for your Ability, and when your other cards would cause you to draw a number of cards, or cause your opponent to discard or overturn a number of cards, that number is increased by 1. ACE: When your opponent successfully plays a maneuver, you may put this card into your Ringside, his maneuver is blank until the end of the turn and deals no damage.",
+    "Text": "Can only be reversed by 2 D: 0 reversal cards. In Ring: discard 1 less card for your Ability, and when your other cards cause you to draw or your opponent to discard or overturn (except for Damage), increase the number of cards by 1. ACE: When their maneuver is successful, you may Eliminate this card and then their maneuver is blank until the end of the turn and deals no damage.",
     "Type": "Mid-match Action + Action",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "a87453f4-a5fa-15a2-17a2-8e355ce335ad.jpg"
@@ -4235,7 +4235,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1Ge",
     "Designer": "Official",
-    "Text": "When your card is completely reversed and damage is resolved, you may Promo: 2 and when any of the reversals to that card were printed D: 1+, you may put the card not chosen on the top or bottom of your Arsenal instead. You can pack Ole! as if it was not Face, Fan Favorite, or Unique, and you can pack High-Flying Style.",
+    "Text": "When your card is completely reversed and damage is applied, you may Promo: 2, and when any reversals to your card were printed D: 1+, you may Stack or Bury the card not chosen. You can pack ¡Ole! as if it was not Face, Fan Favorite, Unique, or WWF Classic; you can pack High-Flying Style.",
     "Type": "Superstar Card",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "83f8ad5c-1435-9698-9d62-2ac123ce67d3.jpg"
@@ -5349,7 +5349,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1EW",
     "Designer": "Official",
-    "Text": "When packing this card, you cannot pack Interviewed by Mean Gene Okerlund. When this card is revealed, you cannot flip cards face-up. Your Here Comes the Pain is F: 0 and can only be reversed by Unique reversals. When you would overturn more than 1 card for your oponent's non-damage effects or discard more than 1 card for his effects, you may flip 1 card in your Ring face-down, and the number is reduced to 1.",
+    "Text": "You cannot flip cards face-up. Your Here Comes the Pain is F: 0 and can only be reversed by Unique reversals. When you would overturn or discard for your opponent's non-damage non-Ability effects, you may discard 1, flip 1 Ring card face-down, and overturn 1 instead.",
     "Type": "Backstage Card",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "ed429089-2ecf-2004-726f-712b5fbd11af.jpg"
@@ -5718,7 +5718,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1Ex",
     "Designer": "Official",
-    "Text": "Before your first Draw Segment of the game, put any number of cards from hand on the bottom of your Arsenal and draw the same number of cards. Once during each of your turns, you may put 2 cards from hand on the bottom of your Arsenal and choose one: put 1 printed Set-up card from your Ringside into your hand, or draw up to 2 cards, and you may shuffle. During your turn, you may hide this card, and then search your Arsenal and Ringside for The Cesaro Swing, reveal it, put it into your hand, and shuffle.",
+    "Text": "Packed: you may pack 5- Set-up cards with different titles in your Backstage. Revealed: put them in your Ringside. Before your first Draw Segment, Bury any number of Hand cards and draw that many. Once during each of your turns, you may Bury 2 Hand cards and choose 1: Ringside Search 1 printed Set-up card or draw 2-. During your turn, you may hide this card and Arsenal/Ringside Search The Cesaro Swing.",
     "Type": "Backstage Card",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "9673ff5c-16cb-3f26-2171-4b61343513e7.jpg"
@@ -6369,7 +6369,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1Jp",
     "Designer": "Official",
-    "Text": "As an action, your opponent cannot prevent you from playing this card and he cannot respond to it. As a reversal, this card is F:0, completely reverse any Run-in, or any card with 'GM' or 'Chairman' in the text. Shuffle up to 1 card removed from the game into your Arsenal. ACE: When this card or No Sell Maneuver would be removed from the game by another effect, put up to 2 of your cards removed from the game on the bottom of your Arsenal and then remove this card from the game.",
+    "Text": "As an action, cannot be blocked and your opponent cannot respond to it. As a reversal, F:0, completely reverse any Run-in, or any card with 'GM' or 'Chairman' in the text. When successful, Recover 1- RFG card. ACE: When another effect would RFG this card or No Sell Maneuver, you may Bury 2- RFG cards and then RFG this card.",
     "Type": "Mid-match Action / Reversal: Special",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "4746d3d9-12a4-256e-7380-05e7dfe64539.jpg"
@@ -6490,7 +6490,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1FZ",
     "Designer": "Official",
-    "Text": "Cannot be blanked. Cannot be played when you have a Manager in your Ring. Your High Risks with 'splash' in the title are +2D, Multi, and they are Strikes instead with blank text. ACE: Once during each of your turns, you may reveal 1 card in your hand with 'splash' in the title, and then draw 2 cards and shuffle the revealed card into your Arsenal. ACE: During your turn, you may put this card into your Ringside and then reveal Backed by The Funkadactyls.",
+    "Text": "Cannot be blanked.  Cannot be played when you have a Ring Manager. In Ring: Your printed 'Splash' High Risks are +2D Multi Strikes instead with blank text. ACE: Once during each of your turns, you may reveal 1 Hand 'Splash' card and then draw 2 and Recover the revealed card. ACE: During your turn, you may Eliminate this card and then reveal Backed by The Funkadactyls.",
     "Type": "Pre-match Event",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "a6d87d2d-77d5-4cf3-6d98-f0fc34dc1f89.jpg"
@@ -6530,7 +6530,7 @@
     "Set": "34. V7: The NXT Generation",
     "index": "1GI",
     "Designer": "Official",
-    "Text": "Once during each of your turns, you may reveal any number of D:10+ cards from hand, then your next maneuver played is -#F, where # is the number of cards revealed and cannot be greater than 6; when that maneuver is successfully played, draw up to 1 card. You can pack No Sell Maneuver, but you cannot pack The Nexus Armband.",
+    "Text": "Once during each of your turns, you may reveal 1+ D: 10+ Hand cards, and your next maneuver this turn is -#F, your opponent cannot play 'Reach' reversals to it, and when successful, draw 1- (# = number of revealed cards, max. 6). You can pack No Sell Maneuver. You cannot pack The Nexus Armband.",
     "Type": "Superstar Card",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "323b5cff-5c17-6c6e-443e-dfb954096ffa.jpg"
@@ -6908,13 +6908,13 @@
     "Hand Size": "",
     "SSV": "",
     "Logos": "Road Dogg",
-    "Traits": "Unique, Multi",
+    "Traits": "Unique",
     "Stun": "",
     "CardRef-Target": "",
     "Set": "34. V7: The NXT Generation",
     "index": "1IV",
     "Designer": "Official",
-    "Text": "When played by Road Dogg, this card is -9F and can only be reversed by 2 reversal cards. Put up to 2 non-hybrid maneuvers from your Ringside into your hand, and shuffle up to 6 cards from your Ringside into your Arsenal. When your next card played this turn is a maneuver, choose one: it is -5F, +3D, or +2 Stun Value.",
+    "Text": "When you are Road Dogg, -9F and can only be reversed by 2 reversal cards. Ringside Search 2- non-Hybrid maneuvers and Recover 6- Ringside cards. When your next card played this turn is a maneuver, choose one: it is -5F, +3D, or +2 Stun.",
     "Type": "Action + Action",
     "set_id": "3402d3cc-cc2c-4432-b0a1-cc6428b280f2",
     "image": "55fd54cf-9cdb-4d37-8893-fe0c87e62adc.jpg"

@@ -1306,7 +1306,7 @@
     "Set": "Promos",
     "index": "1tB",
     "Designer": "Official",
-    "Text": "Can only be played when you have a card in your Ring area with a Survivor Series logo and a card in your Ring area without a Survivor Series logo. When this card is in your Ring area, during your turn you may put this card into your Ringside pile and then remove any number of cards in your Ringside pile from the game and then shuffle up to the same number of cards with a Survivor Series logo from your Ringside pile into your Arsenal.",
+    "Text": "Requirement: Survivor Series Ring card. ACE: During your turn you may Eliminate this card and then RFG any number of Ringside cards and Recover up to that many Survivor Series Cards.",
     "Type": "Pre-match Pay-Per-View Event",
     "set_id": "9802d3cc-3a6f-40d1-aabe-f1ab230aef8e",
     "image": "f97ef4e5-1730-a723-51a6-645d33da2708.jpg"
@@ -1494,6 +1494,27 @@
     "image": "bd15d95d-577a-4bfa-bda4-1395a1d499b0.jpg"
   },
   {
+    "id": "2a52b462-1a13-0c53-8d5f-617ec0361234",
+    "name": "The Road to Victory",
+    "size": "Wide",
+    "Format": "VirtualClassic",
+    "Fortitude": "0",
+    "Damage": "0",
+    "Hand Size": "",
+    "SSV": "",
+    "Logos": "",
+    "Traits": "Unique, Throwback",
+    "Stun": "",
+    "CardRef-Target": "",
+    "Set": "Promos",
+    "index": "23R",
+    "Designer": "Official",
+    "Text": "As an action, discard this card and draw 1 card. As a reversal, can only be played after a successfully played non-unique Mid-match card. Blank that card's text and damage until the end of the turn and end your opponent's turn. When he has 15 or more cards in his hand, he discards until he has 6 cards in his hand.",
+    "Type": "Mid-match Action / Reversal: Special",
+    "set_id": "9802d3cc-3a6f-40d1-aabe-f1ab230aef8e",
+    "image": "2a52b462-1a13-0c53-8d5f-617ec0361234.jpg"
+  },
+  {
     "id": "8fb8dccc-82c7-9a18-75b9-3d65f2f88669",
     "name": "Tonight I Unleash Hell",
     "Format": "Classic",
@@ -1609,7 +1630,7 @@
     "Set": "Promos",
     "index": "1uL",
     "Designer": "Official",
-    "Text": "All players' Calling You Out, First of All, Throwback Inferno Match, It's All About the Game, Piper's Pit, non-Throwback Premiere WWF Superstar, Run the Gauntlet, and Yo! Kill da Beat! are blank. When any player has 4- Hand cards, they may overturn instead of discarding to reverse a Chain card. When a player would discard their Hand or Backlash for their opponent's effects, they can instead randomly discard # (# = half their Hand cards, rounded down). No player can continue their turn more than 3 times or continue the game more than once.",
+    "Text": "The Fortitude of all players' overturned printed F: 5- reversals is not affected by their opponent's effects. When any player has 4- Hand cards, they may overturn instead of discarding to reverse a Chain card. When a player would discard their Hand or Backlash for their opponent's effects, they can instead randomly discard # (# = half their Hand cards, rounded down). No player can continue their turn more than 3 times or continue the game more than once.",
     "Type": "Backstage Card",
     "set_id": "9802d3cc-3a6f-40d1-aabe-f1ab230aef8e",
     "image": "ce3f6379-91fb-4948-8ece-f214bb6299ab.jpg"
@@ -1694,7 +1715,8 @@
     "Text": "Search your Arsenal for any number of non-unique cards with 'hell' in the title, put them into your Ringside, and shuffle. Your opponent draws up to 1 card. ACE: During your turn, you may put this card into your Ringside and then put 1 card with 'hell' in the title from your Ringside into your hand.",
     "Type": "Pre-match Event",
     "set_id": "9802d3cc-3a6f-40d1-aabe-f1ab230aef8e",
-    "image": "848717c3-4396-1207-5404-85ad52b20a71.jpg"
+    "image": "848717c3-4396-1207-5404-85ad52b20a71.jpg",
+    "size": "Wide"
   },
   {
     "id": "cdc85cfc-61b5-3b2e-21cd-2e47939b5786",

@@ -505,7 +505,7 @@
     "Set": "29. V3: The Legacy",
     "index": "x6",
     "Designer": "Official",
-    "Text": "Once during each of your opponent's turns, when he plays a card, you may overturn 1 card and his card is considered to be both Face and Heel until the end of the turn. When he wins via card effect, you may hide this card and then ignore the Permanent trait on that card and remove it from the game instead, then shuffle up to 7 cards from your Ringside into your Arsenal and end the current turn. When he is Hollywood Hulk Hogan or The Immortal One, his Ability is blank.",
+    "Text": "Once during each of your opponent's turns when they play a card, you may overturn 1 and their card counts as Face and Heel this turn. When they win the game with a non-damage card effect, you may hide this card, the game continues, ignore Permanent on their card and RFG it, Recover 7- Ringside cards, and end the turn. When they are Hollywood Hogan or The Immortal One, their Ability is blank.",
     "Type": "Backstage Card",
     "set_id": "2902d3cc-c635-448f-9011-b52811cea30e",
     "image": "604d3919-9636-a1d7-89e1-2c2b876e5fd5.jpg"
@@ -1391,7 +1391,7 @@
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
-    "Damage": "3",
+    "Damage": "0",
     "Hand Size": "",
     "SSV": "",
     "Logos": "Jack Swagger",
@@ -1769,7 +1769,7 @@
     "Set": "29. V3: The Legacy",
     "index": "uc",
     "Designer": "Official",
-    "Text": "When you successfully play a maneuver, reveal the top card of your opponent's Arsenal. When it is a maneuver, search your Arsenal for 1 non-Superstar-specific maneuver, reveal it, put it in your hand, and shuffle your Arsenal. When it is an action or an antic, draw 1 card. When it is a non-hybrid reversal, remove it from the game, and after damage has been applied by your maneuver, end your turn.",
+    "Text": "When your maneuver is successful, RFG the top card of your opponent's Arsenal. When that card is a maneuver, Arsenal Search 1 non-Superstar-specific maneuver without \"reverse\" in the text. When it is an action or an antic, draw 1 card. When your Superstar-specific Pre-match card would be moved from your Ring by his effect, you may instead move 1 other Pre-match card in your Ring.",
     "Type": "Superstar Card",
     "set_id": "2902d3cc-c635-448f-9011-b52811cea30e",
     "image": "2d2741e6-24a7-171e-4b46-da5b44dd681c.jpg"
@@ -1890,7 +1890,7 @@
     "Set": "29. V3: The Legacy",
     "index": "wf",
     "Designer": "Official",
-    "Text": "Once during each of your turns, you may put 1 non-Unique Spirit Squad-specific maneuver from Ringside into your hand. Once during each of your turns, you may reveal 1 Spirit Squad-specific maneuver in your hand and put it on the bottom of your Arsenal, and then look at your opponent's hand and choose 1 reversal that is hybrid or Face, and he puts the chosen card on the bottom of his Arsenal.",
+    "Text": "Once during each of your turns, Ringside Search 1- non-Unique Spirit Squad-specific maneuver. Once during each of your turns, you may Reveal and Bury 1 Spirit Squad-specific Hand maneuver, look at your opponent's hand, choose 1 reversal that is hybrid or Face (when you have no Ring maneuvers, any reversal), and they Bury it.",
     "Type": "Backstage Card",
     "set_id": "2902d3cc-c635-448f-9011-b52811cea30e",
     "image": "e08e565e-3ac8-8ab1-6fe4-e64c550b02b3.jpg"
@@ -2219,7 +2219,7 @@
     "Set": "29. V3: The Legacy",
     "index": "wh",
     "Designer": "Official",
-    "Text": "ACE: Once during each of your turns, you may reveal your hand and when you have no action cards, you may search your Arsenal for 1 non-Unique non-Foreign Object action card, reveal it, put it in your hand, and shuffle. When this card is used for your Ability, put it on the bottom of your Arsenal instead.",
+    "Text": "Before your Draw Segment, you may Bury 1 Ringside 'Give Me' card; if you do, draw 1-. In Ringside: when your maneuver is unsuccessful, you may put this card in your hand.",
     "Type": "Action",
     "set_id": "2902d3cc-c635-448f-9011-b52811cea30e",
     "image": "7b928ccb-3f4b-6627-6178-4231f6c58f9d.jpg"
@@ -2360,7 +2360,7 @@
     "Set": "29. V3: The Legacy",
     "index": "wi",
     "Designer": "Official",
-    "Text": "Your non-Unique Spirit Squad-specific maneuvers are now Submissions instead, and ignore their 'Can only be played...' text.",
+    "Text": "Your non-Unique Spirit Squad-specific maneuvers count as Submissions for your Ability. When you have lower Fortitude, and your non-Chain Grapple or non-Chain Submission is unsuccessful: before your turn ends you may overturn 2, you may immediately play the same maneuver again as if from Hand (even from Ringside/RFG), but you cannot play other cards this turn.",
     "Type": "Backstage Card",
     "set_id": "2902d3cc-c635-448f-9011-b52811cea30e",
     "image": "368dc73c-1282-56c3-4460-aebd43e42bca.jpg"
