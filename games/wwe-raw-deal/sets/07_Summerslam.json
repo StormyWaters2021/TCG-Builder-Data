@@ -1068,14 +1068,14 @@
     "Set": "07. Summerslam",
     "index": "BY",
     "Designer": "Official",
-    "Text": "You cannot pack non-Unique non-Strike maneuvers except Headlock Takedown, Body Slam, Press Slam, Scoop Slam, Standing Side Headlock, or Elbow Drop.",
+    "Text": "You cannot play non-Unique non-Strike maneuvers except Headlock Takedown, Body Slam, Press Slam, Scoop Slam, Standing Side Headlock, or Elbow Drop.",
     "Type": "Superstar Card",
     "set_id": "07a02d3c-601f-4a9b-ae1c-1dd0a5685769",
     "image": "1509fcfc-538d-4ab6-0168-0093c08805ab.jpg"
   },
   {
     "id": "bf8597d1-0b6d-0b24-3c0e-8b6c7edfa3e4",
-    "name": "Hogan Leg Drop",
+    "name": "Hogan's Leg Drop",
     "Format": "Classic",
     "Fortitude": "25",
     "Damage": "20",
@@ -1088,7 +1088,7 @@
     "Set": "07. Summerslam",
     "index": "Bd",
     "Designer": "Official",
-    "Text": "Counts as Hollywood Leg Drop. Can only be played after a successful maneuver or as a Counter; when played after a 'Big Boot,' 'Clothesline,' or 'Slam' card, this card is Irreversible and cannot be reversed by 'Answers' cards. Arsenal Search Go For the Cover!.",
+    "Text": "Counts as Hollywood Leg Drop. Can only be played after a successful maneuver or as a Counter; when played after a 'Big Boot,' 'Clothesline,' or 'Slam' card, this card is Irreversible and cannot be reversed by 'Answers' cards. Arsenal Search Go For the Cover!",
     "Type": "Trademark Finisher",
     "set_id": "07a02d3c-601f-4a9b-ae1c-1dd0a5685769",
     "image": "bf8597d1-0b6d-0b24-3c0e-8b6c7edfa3e4.jpg"
