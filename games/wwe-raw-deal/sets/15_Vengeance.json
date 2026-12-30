@@ -22,6 +22,7 @@
   {
     "id": "ae0796d3-214a-710d-91f0-7a9e51a01325",
     "name": "A Chorus of Boos",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -83,6 +84,7 @@
   {
     "id": "25e7429e-7510-a6c4-410c-8be3ff3c4f05",
     "name": "All That ... and Nothing?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -104,6 +106,7 @@
   {
     "id": "9225cd43-4f69-a5e1-1683-aa59e35d683f",
     "name": "All Things Are Possible",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -125,6 +128,7 @@
   {
     "id": "a0f1b113-6fef-4a3a-8a7c-5d07f2129289",
     "name": "Anaheim, California",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -226,6 +230,7 @@
   {
     "id": "3c04cd1c-35ca-5b4f-186a-caa374ef7b90",
     "name": "Atlanta, Georgia",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -247,6 +252,7 @@
   {
     "id": "ad61e197-0c18-9abd-4b39-09beb9925fd2",
     "name": "Bad Blood",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -268,6 +274,7 @@
   {
     "id": "6529e853-72b3-70fd-7843-8a7abe135be8",
     "name": "Bald is Beautiful!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -329,6 +336,7 @@
   {
     "id": "c88f8e6f-2c54-0e75-1c2e-0cab2b852cb5",
     "name": "Bitter Rivals",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -450,6 +458,7 @@
   {
     "id": "f13c4d2d-1700-2761-a462-ab54cc9066bc",
     "name": "Blood Is Thicker Than Wood",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -491,6 +500,7 @@
   {
     "id": "8f71f47c-5fa5-2ed7-2c7c-06971541565a",
     "name": "Calgary, Alberta, Canada",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -512,6 +522,7 @@
   {
     "id": "54154c37-30ff-36a6-8095-927798827ca2",
     "name": "Chain Finisher",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -573,6 +584,7 @@
   {
     "id": "309f3fff-6807-9156-9e28-37324f4652fa",
     "name": "Cheap Accolades",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -634,6 +646,7 @@
   {
     "id": "195c2b1f-3cbf-7a75-87ff-a27ac32c4cb8",
     "name": "Control Your World",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -695,6 +708,7 @@
   {
     "id": "bffdb659-246a-a5cd-62d9-a05b261c79dd",
     "name": "Desperate Tag",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -736,6 +750,7 @@
   {
     "id": "595effd7-64ff-a74d-2bd2-e2c5e8197bc0",
     "name": "Divas Revealed",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -917,6 +932,7 @@
   {
     "id": "c8e5d0c6-5dcf-3e3b-84e2-79a821619d51",
     "name": "Evolution Is a Mystery",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -998,6 +1014,7 @@
   {
     "id": "1411238e-72f7-10bc-936a-13ec1d731e4f",
     "name": "First Blood Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1059,6 +1076,7 @@
   {
     "id": "016b987e-170d-7b09-3965-dd1ed945a2bc",
     "name": "Golden Thong Award",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1080,6 +1098,7 @@
   {
     "id": "0cd2e733-0474-a3e4-3ee1-b06307ee8603",
     "name": "Grab the Ref",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1101,6 +1120,7 @@
   {
     "id": "f2dbecf7-95f6-958f-8878-9211fe740c88",
     "name": "Greco Roman Specialists",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1122,6 +1142,7 @@
   {
     "id": "0df855f3-4d43-a2f9-8a7e-a8acb35a6add",
     "name": "Hardcore Style",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1203,6 +1224,7 @@
   {
     "id": "13fa0ee1-1131-9fb8-51a3-2a5a7dce508c",
     "name": "Houston, Texas",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1344,6 +1366,7 @@
   {
     "id": "80df5458-2783-1ed8-4ba2-c05f9e017356",
     "name": "Immune to Pain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1385,6 +1408,7 @@
   {
     "id": "e2fd7933-9ca3-7fd4-0236-fe93277632c8",
     "name": "It's All About the Game",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1586,6 +1610,7 @@
   {
     "id": "49bbc5fb-6076-92f4-023b-219738d837dc",
     "name": "Know Your Role and Shut Your Mouth",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1627,6 +1652,7 @@
   {
     "id": "aef06eb2-193d-4ed9-1f08-af17578da0b4",
     "name": "Las Vegas, Nevada",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1748,6 +1774,7 @@
   {
     "id": "bf1f4001-3db8-5bba-9bab-2eb47a0e2206",
     "name": "Let the Bodies Hit the Floor",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1769,6 +1796,7 @@
   {
     "id": "75c89a20-3895-520d-7a4c-8f112fc36a71",
     "name": "Listen Up, Junior: Don't Be an Ass-clown!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -1810,6 +1838,7 @@
   {
     "id": "ebc473be-68d1-66ab-7cea-f8fc0e0a8d61",
     "name": "Managed by Dawn Marie",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1831,6 +1860,7 @@
   {
     "id": "d28d4d31-4ecc-1ab6-58f3-6622a16f3781",
     "name": "Managed by Kyo Dai",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1852,6 +1882,7 @@
   {
     "id": "c7ec7f36-2b25-6ea9-35ce-00cbbc4123c5",
     "name": "Managed by Paul Bearer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1953,6 +1984,7 @@
   {
     "id": "c5e6771a-6d1e-0547-3cc2-4165b65126ed",
     "name": "New York, New York",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1974,6 +2006,7 @@
   {
     "id": "3166f8d2-2559-8b6a-37dd-83e5637a326a",
     "name": "Newcastle, England",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1995,6 +2028,7 @@
   {
     "id": "1d075b99-833d-64ef-4bb4-249e850b6fd1",
     "name": "Nidia's Mink Coat",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2076,6 +2110,7 @@
   {
     "id": "0f295723-3c77-4bd1-6870-2c7923237794",
     "name": "Number One Contender",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2117,6 +2152,7 @@
   {
     "id": "624b0c9f-29ad-6107-01b0-6324e2b164e2",
     "name": "Old School Beating",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2138,6 +2174,7 @@
   {
     "id": "965bd081-8685-506e-0305-238eebd50920",
     "name": "Omaha, Nebraska",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2179,6 +2216,7 @@
   {
     "id": "31684a9d-2d72-640a-2f93-4030ffb36df9",
     "name": "Pain is Inevitable",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -2220,6 +2258,7 @@
   {
     "id": "18dcf016-57c5-020d-13a3-cec85fc1727b",
     "name": "Philadelphia, Pennsylvania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2301,6 +2340,7 @@
   {
     "id": "e8e4af3a-278e-5d7e-72c5-93520afa51b8",
     "name": "Raleigh, North Carolina",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2322,6 +2362,7 @@
   {
     "id": "71460ef0-4112-176f-3cf2-7d01592e07ee",
     "name": "Revolutionizing the Business",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "13",
@@ -2403,6 +2444,7 @@
   {
     "id": "403fb770-7dee-38ae-8ba2-ee03117877f2",
     "name": "Ringside Assistance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2444,6 +2486,7 @@
   {
     "id": "af4f8151-6970-86d5-602d-d5d635bf1de7",
     "name": "Saskatoon, Saskatchewan, Canada",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2545,6 +2588,7 @@
   {
     "id": "ea8566c3-a247-6937-87bb-0866be5c8f0d",
     "name": "Snot Rocket",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2566,6 +2610,7 @@
   {
     "id": "ab8b15a1-32f0-3ff5-711f-5054e77239e3",
     "name": "So ... You Think You're Untouchable?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "9",
@@ -2607,6 +2652,7 @@
   {
     "id": "b7dd9331-06bd-99e8-77d4-6e9ed3d58b83",
     "name": "Spontaneous Combustion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2628,6 +2674,7 @@
   {
     "id": "e561b02a-5e2a-11b8-9f23-0a1a6a6a7191",
     "name": "Springfield, Illinois",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2849,6 +2896,7 @@
   {
     "id": "63edd6ac-5daf-0797-5e0e-b3c9002a6552",
     "name": "The Beautiful People",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -2870,6 +2918,7 @@
   {
     "id": "76fdfe27-3e9e-8197-2887-124ca19f0e68",
     "name": "The Best Surprises Sneak Up From Behind",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2911,6 +2960,7 @@
   {
     "id": "a6492917-5bc4-01b0-38cb-18798fa61744",
     "name": "The Edgeucation of Adam Copeland",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -3072,6 +3122,7 @@
   {
     "id": "af74b599-a6ec-1451-2c57-9abc88b893b8",
     "name": "The Title Is On the Line!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3113,6 +3164,7 @@
   {
     "id": "2427374a-21d3-7c50-7763-62f30eee1601",
     "name": "This Is Gonna Be a Rocket Buster",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3194,6 +3246,7 @@
   {
     "id": "4754bb0e-055c-2d8e-99f2-ad8b9ceb319b",
     "name": "To the Rescue!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -3295,6 +3348,7 @@
   {
     "id": "ffbe1011-9ce0-6990-2320-ee5b1eae8d53",
     "name": "Unleash the Beast",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3316,6 +3370,7 @@
   {
     "id": "43cfc554-61e6-6441-034d-d58277fb342a",
     "name": "Unscrupulous S.O.B.",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -3377,6 +3432,7 @@
   {
     "id": "2e6b298f-1760-2f18-0453-ecdd366d59e1",
     "name": "Viva La Raza! Low Rider",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3438,6 +3494,7 @@
   {
     "id": "a954c3cf-377e-7e38-61ed-e491e5960f65",
     "name": "Who's That Jumpin' Out The Sky?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -3499,6 +3556,7 @@
   {
     "id": "20834e47-504a-58be-11ad-de971a3b1a0f",
     "name": "WWE Commentators",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3540,6 +3598,7 @@
   {
     "id": "d2d37311-5cde-1dd7-7a1a-d9ff5cad8eb1",
     "name": "You Don't Want to Go Where I've Been",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -3561,6 +3620,7 @@
   {
     "id": "6573b1f4-36db-156f-26e9-9b5436de2d2f",
     "name": "You Rang?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3582,6 +3642,7 @@
   {
     "id": "c66283a1-3a67-0a77-a264-ced711cf7347",
     "name": "You Sanctimonious Son of a B!tch",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3603,6 +3664,7 @@
   {
     "id": "b8dff96a-5e7f-6fae-4108-efa4c87c3460",
     "name": "You're as Graceful as a Cow on Ice",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3624,6 +3686,7 @@
   {
     "id": "332dbeb2-8ce9-96b6-276d-507d49e16d90",
     "name": "You're Dangerously Close",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -3645,6 +3708,7 @@
   {
     "id": "c7abe727-531c-98d6-82ff-d44c4e458968",
     "name": "You, Me, and Whoever!?!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

@@ -202,6 +202,8 @@
   {
     "id": "cdf3b9de-3ca1-8ae2-9319-44e43b4b40dd",
     "name": "Cheap Pops Rule",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
     "Damage": "0",
@@ -222,6 +224,7 @@
   {
     "id": "a7c7e9da-61dc-8ad6-a3b8-3e139fbc7bac",
     "name": "Cheap Pops Rule!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -323,6 +326,8 @@
   {
     "id": "ac449a33-1abe-02ea-037e-480bb00f9a96",
     "name": "Cut the Ring in Half",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "7",
     "Damage": "0",
@@ -343,6 +348,8 @@
   {
     "id": "30da8b26-0526-7fd2-814d-7a7e86c38194",
     "name": "Desperate Tag",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
     "Damage": "2",
@@ -483,6 +490,7 @@
   {
     "id": "8fcd8a4d-0b10-6dda-a027-aaa8dab3425a",
     "name": "Four Years in the Making: Survivor Series 3",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -504,6 +512,7 @@
   {
     "id": "c6dc8ba4-1f35-8af9-346c-5edffa6c218c",
     "name": "Gen Con 2005",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -525,6 +534,8 @@
   {
     "id": "23ad965d-9d7d-8686-9ac0-6c619fda2c35",
     "name": "Give and Take Strategy",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
     "Damage": "0",
@@ -545,6 +556,8 @@
   {
     "id": "faa68188-16b6-14ce-36b6-aba80f194735",
     "name": "Glad Someone Has My Back",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
     "Damage": "3",
@@ -605,6 +618,8 @@
   {
     "id": "7d0ee5a3-03df-7044-3631-89f93bab2973",
     "name": "It's All in the Teamwork!",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "14",
     "Damage": "0",
@@ -665,6 +680,7 @@
   {
     "id": "599d1f92-26f5-4b83-a03a-c5ae8f7916f8",
     "name": "Legendary Management",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -766,6 +782,7 @@
   {
     "id": "1c2a2a72-3963-a144-46a8-442efef48fdb",
     "name": "No Way Out",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -807,6 +824,7 @@
   {
     "id": "0dd8daae-3eeb-9a69-9790-266d08d6426c",
     "name": "Origins 2005",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -848,6 +866,8 @@
   {
     "id": "01847507-687a-8db6-40a7-bbadec7ea4f7",
     "name": "Perennial Fan Favorites",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
     "Damage": "0",
@@ -1008,6 +1028,7 @@
   {
     "id": "58948d3b-40aa-469d-ab1e-b4d75f431c82",
     "name": "Restricted Use in This Area",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1029,6 +1050,7 @@
   {
     "id": "3ffbe65e-41e9-6405-3aae-74c53caf65cf",
     "name": "Revolution 4ever: No Mercy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1110,6 +1132,8 @@
   {
     "id": "5a6e8f15-5838-7ec8-94f7-176638070e7b",
     "name": "Revolution One For the Money...",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "1",
     "Damage": "1",
@@ -1170,6 +1194,7 @@
   {
     "id": "98556430-6aab-249e-73f5-0ed568a553b0",
     "name": "Revolution You're Drafted",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1211,6 +1236,7 @@
   {
     "id": "6fab8656-306f-5e17-5037-c63083f2156e",
     "name": "Ruthless Aggression",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1252,6 +1278,7 @@
   {
     "id": "7be67cc0-5242-7397-7473-bcb01078259a",
     "name": "Summer of Slam",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1293,6 +1320,7 @@
   {
     "id": "f97ef4e5-1730-a723-51a6-645d33da2708",
     "name": "Survivor Series",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1334,6 +1362,8 @@
   {
     "id": "4d100072-5d67-6c20-2274-ab69e2b43a77",
     "name": "Tag Out",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
     "Damage": "0",
@@ -1414,6 +1444,7 @@
   {
     "id": "174f2995-5aff-4a67-a41e-2cb3ea2ea616",
     "name": "The Champ Is Here!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1435,6 +1466,7 @@
   {
     "id": "9e776821-1d01-a392-737b-ce54f7575ea2",
     "name": "The Great American Bash",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1496,6 +1528,7 @@
   {
     "id": "2a52b462-1a13-0c53-8d5f-617ec0361234",
     "name": "The Road to Victory",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1597,6 +1630,7 @@
   {
     "id": "af325897-a5a5-40d1-8034-587d2322c9c5",
     "name": "Victim of the Revolving Cheap Pop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -1658,6 +1692,7 @@
   {
     "id": "f7483d46-8a13-5e00-4bba-b19fb3da664e",
     "name": "Where The HELL Did Everyone Go?!?!?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -1679,6 +1714,7 @@
   {
     "id": "3dce9b41-2cdc-0c9b-7ef2-96aca6ed79b0",
     "name": "Where the Hell is this?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1700,6 +1736,7 @@
   {
     "id": "848717c3-4396-1207-5404-85ad52b20a71",
     "name": "Where the Hell Is This?",
+    "Orientation": "Horizontal",
     "Format": "VirtualClassic",
     "Fortitude": "0",
     "Damage": "0",
@@ -1781,6 +1818,7 @@
   {
     "id": "f42e2751-7cb6-6737-063f-068d66664362",
     "name": "Your Town",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

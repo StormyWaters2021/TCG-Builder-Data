@@ -42,6 +42,7 @@
   {
     "id": "1d4315cb-a1f8-759c-99d1-dda280e58262",
     "name": "Adversity Introduces a Man to Himself",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
@@ -263,6 +264,7 @@
   {
     "id": "36c604f9-25be-3fda-7af2-5775f2e23e51",
     "name": "Backed by Jesse",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -284,6 +286,7 @@
   {
     "id": "4078ac5e-65f4-2523-4e3a-20f10e3c2491",
     "name": "Backed by the BFFs",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -305,6 +308,7 @@
   {
     "id": "6dbd4480-68b3-7877-6ff3-a69040ff37ec",
     "name": "Backed by The Hitman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -386,6 +390,7 @@
   {
     "id": "8f61da0a-94dd-28e1-5ea0-3ff78acd02f9",
     "name": "Beatdown by a Nation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -487,6 +492,7 @@
   {
     "id": "1b91dad1-3907-81da-5446-ae2bd47f4fc5",
     "name": "Big in Japan",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -508,6 +514,7 @@
   {
     "id": "a68158a4-07f5-8faa-2296-9049a7599580",
     "name": "Biscuits and Gravy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -589,6 +596,7 @@
   {
     "id": "e37727c1-4267-28f2-6a4d-2ac79c0c7fc9",
     "name": "Booty O's! They Make Sure You Ain't Booty",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -790,6 +798,7 @@
   {
     "id": "6cc54fa0-6157-673c-260f-b58349fb5ae6",
     "name": "bWo Comes to Ringside",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "13",
@@ -811,6 +820,7 @@
   {
     "id": "e97ee24a-4470-1aaf-2b85-3d5f4194536c",
     "name": "Cha Cha La La",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -1172,6 +1182,7 @@
   {
     "id": "894adbde-081b-6c33-7260-a97e439a5481",
     "name": "Desperate Struggle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1213,6 +1224,7 @@
   {
     "id": "79bfa054-050b-6516-810d-1bae24f7570b",
     "name": "Dishing Out Old School Beatings",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1254,6 +1266,7 @@
   {
     "id": "cf040a09-16a0-6b48-4d7d-179534dd1d7d",
     "name": "Don't Sell Out - Buy In",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1315,6 +1328,7 @@
   {
     "id": "9d20495a-5c04-185f-1bd7-4999006c5abe",
     "name": "Dramatic Pause",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -1356,6 +1370,7 @@
   {
     "id": "64e60ba4-5ffd-69c7-3094-803710a88318",
     "name": "Dubuque, Iowa",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1417,6 +1432,7 @@
   {
     "id": "045055f1-8cc1-8f90-5e3f-350628f81f63",
     "name": "Dusty's Legendary Longevity",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1538,6 +1554,7 @@
   {
     "id": "d0075bf7-6db1-a0c2-9b0a-b41015ad9a5e",
     "name": "Evan's Flying Spin Kick",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -1639,6 +1656,7 @@
   {
     "id": "5adb233e-4ae4-6afb-43d6-cb759bcb11f4",
     "name": "Fandango's Dancing Entrance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1780,6 +1798,7 @@
   {
     "id": "adc97159-227f-a67d-3034-908e91873d17",
     "name": "From Daredevil to WWE Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1821,6 +1840,7 @@
   {
     "id": "f5a9125f-35f5-62b1-61fb-97ebbebb81c8",
     "name": "From The Double Cross Ranch",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1982,6 +2002,7 @@
   {
     "id": "f60baab5-9500-3628-41f6-ca6cda3f8330",
     "name": "Hail to The Victors",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -2003,6 +2024,7 @@
   {
     "id": "ee2eab89-7f14-91b0-42e9-43d399907013",
     "name": "Hall of Fame Perfection",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -2224,6 +2246,7 @@
   {
     "id": "3823ce82-7a17-61d4-4ac3-58570e914e02",
     "name": "Hostile Takeover",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2245,6 +2268,7 @@
   {
     "id": "a984b8a9-a73f-8730-493f-e32af8337f32",
     "name": "How About a Beer?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -2326,6 +2350,7 @@
   {
     "id": "f4cf0b62-161c-178b-6707-bc5b7b0548d0",
     "name": "I'm Your Biggest Fan!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2427,6 +2452,7 @@
   {
     "id": "516431d8-6e0d-7694-0b19-0c516a1c8d33",
     "name": "It's Summer Time",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2528,6 +2554,7 @@
   {
     "id": "579b888f-3bb4-9950-7760-a928c10d73d5",
     "name": "Jericho's Cocky Pin",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "30",
@@ -2669,6 +2696,7 @@
   {
     "id": "f1747c2d-6a98-00b8-0f36-11be6aba74d2",
     "name": "Ladder Match Innovators",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2730,6 +2758,7 @@
   {
     "id": "c8f49a71-11fd-943d-2d3d-daaa58812069",
     "name": "LayCool's Shared Women's Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2771,6 +2800,7 @@
   {
     "id": "36b7768d-034d-0014-a5e4-cb4ec1d6675f",
     "name": "Led by a Vampire Warrior",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -2812,6 +2842,7 @@
   {
     "id": "9a08cf66-1ae8-69a1-908c-ece232c96246",
     "name": "Legit Boss",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2833,6 +2864,7 @@
   {
     "id": "9a04e928-0bda-97a9-91e4-80a9b3f60248",
     "name": "Let's Make It a Tag Team Match, Playa!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -3014,6 +3046,7 @@
   {
     "id": "34a59110-7187-51ca-41c5-6c6850f92494",
     "name": "Man of 1,004 Holds",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3035,6 +3068,7 @@
   {
     "id": "6a1630c8-5ba6-6c3a-8ec1-9c8d5c790179",
     "name": "Managed by Sakamoto",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3056,6 +3090,7 @@
   {
     "id": "e7487960-280e-8f15-9405-dbe0c10311a8",
     "name": "Managed by Sapphire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3077,6 +3112,7 @@
   {
     "id": "73311e58-5d3f-2b46-55c9-f814708e4386",
     "name": "Managed by Summer Rae",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3118,6 +3154,7 @@
   {
     "id": "97d9dd57-645d-4429-07a7-9eaf81eaa797",
     "name": "Masters of Disguise",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3179,6 +3216,7 @@
   {
     "id": "d7554370-6cab-1a4f-902d-239f8ba46182",
     "name": "Mickie's Flying Head Scissors",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -3260,6 +3298,7 @@
   {
     "id": "864bb59e-7e61-6dd8-5ca7-b8e914416727",
     "name": "Never Give Up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3581,6 +3620,7 @@
   {
     "id": "52608da6-9622-6401-3519-6a86d85e6c8c",
     "name": "Rip Through You Like a Chainsaw",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -3602,6 +3642,7 @@
   {
     "id": "98cce4e2-737e-76a7-8844-d344fa640904",
     "name": "Rising Through Flames",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3863,6 +3904,7 @@
   {
     "id": "bb818b07-32bc-2d59-7a24-7b8946f5856a",
     "name": "Score One More for the Bad Guys",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4084,6 +4126,7 @@
   {
     "id": "45ddb5d7-853b-310c-2f66-b8ee2fc112e5",
     "name": "Special Guest Referee",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4125,6 +4168,7 @@
   {
     "id": "4a816b07-50c8-2c5e-5544-720597235c18",
     "name": "Steamboat's Legendary Ring Skill",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -4166,6 +4210,7 @@
   {
     "id": "13cfbd99-76e9-4c2f-a4a9-6dc4ba345e6b",
     "name": "Stone Cold: Special Referee",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4187,6 +4232,7 @@
   {
     "id": "25ec3206-9455-3e10-4eba-247351a22282",
     "name": "Stopping the Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -4248,6 +4294,7 @@
   {
     "id": "ebf751c1-39d9-8b67-2b6f-82de3a87451c",
     "name": "Summer Rae's Indian Deathlock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -4429,6 +4476,7 @@
   {
     "id": "544c33cd-16a5-0d9c-4654-76a172f94d0d",
     "name": "Texas Bullrope Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4450,6 +4498,7 @@
   {
     "id": "ef13db24-1cc5-2e48-4968-d9063b2484ca",
     "name": "That's Not a Bad Thing, That's a Good Thing!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -4531,6 +4580,7 @@
   {
     "id": "1d72d76e-91c8-4465-a3a0-52aa424f00a5",
     "name": "The Ambrose Asylum",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4632,6 +4682,7 @@
   {
     "id": "0afd3048-7be5-1399-4441-f2c67b30a328",
     "name": "The Brood Have My Back",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -4733,6 +4784,7 @@
   {
     "id": "a581a6c4-561d-78c8-7628-f42991d88c12",
     "name": "The Cosmic Wasteland",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4754,6 +4806,7 @@
   {
     "id": "cde9bc5b-3d8c-8452-0cab-a91a0f587a75",
     "name": "The Devastation Continues",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "25",
@@ -4835,6 +4888,7 @@
   {
     "id": "2822bbec-8785-707b-1b50-b757b6496755",
     "name": "The Enforcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4876,6 +4930,7 @@
   {
     "id": "5d294a16-9f67-8e98-984c-554958687d56",
     "name": "The Evolution of Teamwork",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
@@ -4957,6 +5012,7 @@
   {
     "id": "454ac1fa-3456-54bf-a71f-5c5943aa362c",
     "name": "The First European Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4998,6 +5054,7 @@
   {
     "id": "6e1bcea1-a522-a0b3-0b70-497b894b9c92",
     "name": "The Gift of Jericho",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -5019,6 +5076,7 @@
   {
     "id": "779307a0-5c94-57ae-2e93-3568dc0f925b",
     "name": "The GORE Machine",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5100,6 +5158,7 @@
   {
     "id": "767917dd-586c-24d4-8b00-fa7d23bd3142",
     "name": "The Heenan Family Enforcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5121,6 +5180,7 @@
   {
     "id": "4dca6713-5805-a06d-8d70-7172ecc53171",
     "name": "The Horsemen Have Something to Say About That",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
@@ -5222,6 +5282,7 @@
   {
     "id": "2798fe67-793e-3f15-9053-6cb67ce74ef4",
     "name": "The Lion's Den Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5283,6 +5344,7 @@
   {
     "id": "e4230537-2f06-5fd3-267e-e64b36ff5e01",
     "name": "The Love Shack",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5344,6 +5406,7 @@
   {
     "id": "bdc82cb0-1186-a652-008a-3ebadf2b638b",
     "name": "The Mastodon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5445,6 +5508,7 @@
   {
     "id": "dade7174-3ddd-414c-934a-766525b6597d",
     "name": "The New Foundation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5526,6 +5590,7 @@
   {
     "id": "be81bd78-5628-1345-3309-ab18db10718f",
     "name": "The Queen of Harts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5747,6 +5812,7 @@
   {
     "id": "4b998f52-5380-a4b3-7af7-5fbf9ccd870b",
     "name": "The Women's Evolution",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -5768,6 +5834,7 @@
   {
     "id": "5ca39092-80cc-5fb4-9a1e-72021dca48c4",
     "name": "The World's Most Dangerous Man",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5849,6 +5916,7 @@
   {
     "id": "8588e198-46f8-5e57-6f6d-d2bc5c189922",
     "name": "This is MY Hometown!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5890,6 +5958,7 @@
   {
     "id": "98cffc1e-3f25-153c-68ef-f00aa5ed5c6e",
     "name": "This IS What We Came To See!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5971,6 +6040,7 @@
   {
     "id": "53778b44-1266-3497-a630-f33f314b70d0",
     "name": "Time To Be Yourself At Last",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5992,6 +6062,7 @@
   {
     "id": "31cb2a08-6f9a-49d1-1e46-6c7326e4a115",
     "name": "Too Dynamic To Hold Down",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6133,6 +6204,7 @@
   {
     "id": "ba3a4887-6c11-7f74-7ef5-1219a34e2601",
     "name": "Uso Crazy Teamwork",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6374,6 +6446,7 @@
   {
     "id": "fe4cc9e4-a5d8-4a96-a65d-c0ce629f7084",
     "name": "We Are The Nation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6395,6 +6468,7 @@
   {
     "id": "50dc302a-81fb-a563-144c-64abf0408052",
     "name": "We're Taking Over",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6456,6 +6530,7 @@
   {
     "id": "e190be84-4866-2518-7d0d-709426b3a4ec",
     "name": "What 'Chu Lookin' At?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6657,6 +6732,7 @@
   {
     "id": "1c3a4568-205a-8af7-3246-1aecea7e1d38",
     "name": "Yo! Kill da Beat!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6678,6 +6754,7 @@
   {
     "id": "5c6ee480-13d6-67db-a259-c4854d779cc5",
     "name": "You Don't Shoot on Shamrock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "3",
@@ -6779,6 +6856,7 @@
   {
     "id": "21d2808d-a304-6b7a-7de6-dfc5bb714b3e",
     "name": "Your Feature Presentation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

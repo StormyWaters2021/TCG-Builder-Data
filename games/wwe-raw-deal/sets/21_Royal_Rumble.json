@@ -22,6 +22,7 @@
   {
     "id": "8af63c20-31c2-1669-1d6b-30ee6223716c",
     "name": "A Technical Shoot",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -83,6 +84,7 @@
   {
     "id": "deb381ea-3b40-15de-646d-be6ae8ed47a9",
     "name": "Argue With Tony Chimel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -184,6 +186,7 @@
   {
     "id": "1892f56c-285d-a102-2110-2ef8c57407d4",
     "name": "Because the Fans Demanded It",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -225,6 +228,7 @@
   {
     "id": "c6b4eb2e-7b46-1fae-9d33-aaf8baf080ef",
     "name": "Boot Camp Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -246,6 +250,7 @@
   {
     "id": "d50c93ce-4f93-9989-3f5c-c8d5008c9020",
     "name": "Break It Out, Break You Down, Breakin' Rules, Breakin' Ground",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "14",
@@ -267,6 +272,7 @@
   {
     "id": "22042a23-99ab-66bc-826b-a95536dc3c31",
     "name": "Chain Barrier",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -288,6 +294,7 @@
   {
     "id": "daf922f0-a5ca-217d-a4dc-d65296502cfe",
     "name": "Chain Reaction",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -489,6 +496,7 @@
   {
     "id": "41c31706-61ed-72ea-3442-aa9bab809aeb",
     "name": "Flurry of Finishers",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "50",
@@ -510,6 +518,7 @@
   {
     "id": "4a4c25d7-2f13-4169-6343-40c501146fb1",
     "name": "Future Considerations",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -611,6 +620,7 @@
   {
     "id": "e0984356-52ba-7f4c-58c8-914711de0f84",
     "name": "Heat Barrier",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -812,6 +822,7 @@
   {
     "id": "97418f25-3b45-9189-93c0-55b5822f2451",
     "name": "It's Getting Hot in Here",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -893,6 +904,7 @@
   {
     "id": "d6873b17-01b8-6a9a-2d26-444a45fa0ef9",
     "name": "Let's Get It On!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -914,6 +926,7 @@
   {
     "id": "8e0acd16-a2f7-4bcf-1fda-a205f9fc3393",
     "name": "Managed by Lita",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -975,6 +988,7 @@
   {
     "id": "f0daf35e-75f4-29f1-636d-9e1b16965012",
     "name": "On Your Home Turf",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1036,6 +1050,7 @@
   {
     "id": "a1b4e3c4-a005-8f78-5faf-bc1b7f09815a",
     "name": "Product Endorsements",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1057,6 +1072,7 @@
   {
     "id": "005928e8-5b6f-a10f-a105-b13cc3345a9c",
     "name": "Quick Poke",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1078,6 +1094,7 @@
   {
     "id": "856bf531-552c-0e37-3374-d3d0b40f32b3",
     "name": "Ready to Fight",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "8",
@@ -1119,6 +1136,7 @@
   {
     "id": "d5129632-6d08-46cc-5a92-d572d8b27957",
     "name": "Restart the Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1240,6 +1258,7 @@
   {
     "id": "1d92de22-11c8-473d-4fd6-3f65138122fb",
     "name": "Sit Right Here and Bide My Time",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1301,6 +1320,7 @@
   {
     "id": "3d3db5ec-915f-8799-7ef8-b35a137596ef",
     "name": "Small Concealed Foreign Object",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1482,6 +1502,7 @@
   {
     "id": "332cf8af-4d85-7994-0b2c-607d0cdc1a55",
     "name": "The Motor Pool",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1523,6 +1544,7 @@
   {
     "id": "704f9a2e-9f82-9eeb-9f37-725492d27be5",
     "name": "The Sex, the Gods, the Freaks, the Frauds",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -1604,6 +1626,7 @@
   {
     "id": "5312f097-25b9-6530-2327-37ce29f68e67",
     "name": "Too Hot to Handle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -1645,6 +1668,7 @@
   {
     "id": "85a28ef6-3027-07d2-1f97-f8b00c975a04",
     "name": "Unrelenting Assault",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1666,6 +1690,7 @@
   {
     "id": "96f0bddf-9841-6d1e-8e89-1994c9561d2f",
     "name": "USA! USA! USA!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1707,6 +1732,7 @@
   {
     "id": "d3422d3f-75f3-9782-399b-28d9575b13e9",
     "name": "Volley Barrier",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1768,6 +1794,7 @@
   {
     "id": "ef439cb5-04f3-a257-5e07-e44f627c9b64",
     "name": "Whatcha Gonna Do, Brother?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1789,6 +1816,7 @@
   {
     "id": "60679a17-5cc7-10e8-1468-39bc5d6e64a5",
     "name": "When Hulkamania Runs Wild on You!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",

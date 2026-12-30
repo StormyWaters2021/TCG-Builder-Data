@@ -42,6 +42,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7015",
     "name": "Alpha Academy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -83,6 +84,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7033",
     "name": "Arm Wrestling Champion of the World",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -364,6 +366,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7010",
     "name": "Sensational Sherri",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -445,6 +448,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7016",
     "name": "SHOOOOOOOOOOOSH Please!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -506,6 +510,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7028",
     "name": "Textbook Crossface Chickenwing",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "40",
@@ -547,6 +552,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7022",
     "name": "The Caterpillar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "30",
@@ -588,6 +594,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7034",
     "name": "The Man of the Hour",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -629,6 +636,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7021",
     "name": "The Number 1 Guy!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "1",
@@ -710,6 +718,7 @@
   {
     "id": "50889ee7-12a1-4aed-86f7-5d7757af7003",
     "name": "You've Not Been Beaten Until You've Been Beaten By Bundy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

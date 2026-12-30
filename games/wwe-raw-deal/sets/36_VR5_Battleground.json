@@ -62,6 +62,7 @@
   {
     "id": "0493829b-595d-1eeb-1acf-33f21ed72a13",
     "name": "Revolution A Ruckus At Ringside",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -83,6 +84,7 @@
   {
     "id": "06a32432-37a2-3563-6cd0-4a11855c0e97",
     "name": "Revolution Aid From the King's Court",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "10",
@@ -124,6 +126,7 @@
   {
     "id": "e7f61928-1a54-92da-37b1-0cdf52cd94ce",
     "name": "Revolution Andre The Giant",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -165,6 +168,7 @@
   {
     "id": "a31751eb-9062-46f3-6e11-5b4fa62f08aa",
     "name": "Revolution Are You Ready?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -206,6 +210,7 @@
   {
     "id": "425f1dfb-6247-32a6-9ecb-1ab1680b9bf9",
     "name": "Revolution Backed By The Nest",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -227,6 +232,7 @@
   {
     "id": "e63e3839-0e53-5bd0-77e3-b73c7fbe63c2",
     "name": "Revolution Backed by The Sinister Minister",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -268,6 +274,7 @@
   {
     "id": "19b53c31-6203-0f08-0b8c-224e6a8e3a4f",
     "name": "Revolution Beat Me If You Can...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "0",
@@ -309,6 +316,7 @@
   {
     "id": "b90c0457-7078-10b1-0ad4-bc42d4474e8c",
     "name": "Revolution Believe the Hype",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "17",
@@ -350,6 +358,7 @@
   {
     "id": "02cce65b-6804-5696-3aae-b5ee53886ed7",
     "name": "Revolution Bray's Rocking Chair",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "10",
@@ -391,6 +400,7 @@
   {
     "id": "9a793873-6898-0b3e-5053-ba28c61288cb",
     "name": "Revolution Brothers Of Destruction",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -452,6 +462,8 @@
   {
     "id": "f9f93d5b-2cbb-098f-86b7-1cf687a97995",
     "name": "Revolution bWo",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
     "Damage": "",
@@ -492,6 +504,7 @@
   {
     "id": "1827b0e6-79b9-050d-462b-ca62a4a8530c",
     "name": "Revolution Cesaro",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -573,6 +586,7 @@
   {
     "id": "783ac216-18e5-763a-5750-18e9f6200547",
     "name": "Revolution Crank the Walls Down",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "10",
@@ -614,6 +628,7 @@
   {
     "id": "8ce3553a-24d8-4787-0591-95fcec079648",
     "name": "Revolution Defiance of Authority",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -635,6 +650,7 @@
   {
     "id": "303136b1-6815-2760-7a3a-199c733c2403",
     "name": "Revolution Destructive Attitude",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "6",
@@ -776,6 +792,7 @@
   {
     "id": "4eaccebd-372d-4afa-944b-e1a8c0f4178e",
     "name": "Revolution Dudley Boyz",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -797,6 +814,7 @@
   {
     "id": "e6b09ccd-1749-39f4-0735-e8386fd45b2a",
     "name": "Revolution DX",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -938,6 +956,7 @@
   {
     "id": "cee92a5f-7a48-0d12-a778-a59a4d2f9eaf",
     "name": "Revolution Extremely Popular With The Peeps!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "15",
@@ -959,6 +978,7 @@
   {
     "id": "ab425e11-3a71-a39e-1596-2787df5d4294",
     "name": "Revolution Feed Me More!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -980,6 +1000,7 @@
   {
     "id": "2a559568-391d-8b74-3e36-2d277d1436da",
     "name": "Revolution Filling in the Blanks",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1041,6 +1062,7 @@
   {
     "id": "de89612e-67da-5aa1-285e-27a50d20a4b4",
     "name": "Revolution Flying Forearm",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "4",
@@ -1082,6 +1104,7 @@
   {
     "id": "d2553381-830a-9f08-9246-c46c02628482",
     "name": "Revolution From Darkness and Hellfire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1103,6 +1126,7 @@
   {
     "id": "c041bfbe-4206-90f7-4ac2-23ae9eb00d0a",
     "name": "Revolution Get the Table!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1224,6 +1248,7 @@
   {
     "id": "46ec0686-68d8-51c5-0247-d626c7e70a97",
     "name": "Revolution Goldberg",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1345,6 +1370,7 @@
   {
     "id": "80fcc88b-9e90-966d-3780-7f783c1a5b71",
     "name": "Revolution Goooooldberg! Goooooldberg!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1366,6 +1392,7 @@
   {
     "id": "4290f815-2497-a4df-4945-08e83dfa7d1d",
     "name": "Revolution Hardy Boyz",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1467,6 +1494,7 @@
   {
     "id": "6bb15db7-7644-3c3e-7644-225a30e0956b",
     "name": "Revolution Hulk Hogan",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1528,6 +1556,7 @@
   {
     "id": "bc50ecbc-49de-9807-4b1b-f51b6c0425aa",
     "name": "Revolution Hulkamania Runs Wild On You",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "18",
@@ -1609,6 +1638,7 @@
   {
     "id": "a36af1ff-2b7a-5bc4-076e-b3babb8a89b7",
     "name": "Revolution Incredible High Flyers",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1670,6 +1700,7 @@
   {
     "id": "e5f0b8c7-3d65-3a0e-7e5e-be2074327ad0",
     "name": "Revolution JeriShow",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1771,6 +1802,7 @@
   {
     "id": "e9cf991b-0cc0-2d16-128c-42e8505247be",
     "name": "Revolution Luck Is On MY Side!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "5",
@@ -1792,6 +1824,7 @@
   {
     "id": "8d287278-7b79-1e24-17c8-9733f0fe21a2",
     "name": "Revolution Making a Legendary Comeback",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "20",
@@ -1833,6 +1866,7 @@
   {
     "id": "72ac56e3-0577-7e2d-521e-16719d553be1",
     "name": "Revolution Matt Hardy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1994,6 +2028,7 @@
   {
     "id": "bd08c298-31e1-862a-9e8d-1eba2ad071f0",
     "name": "Revolution Obey",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "8",
@@ -2015,6 +2050,7 @@
   {
     "id": "618f467f-2ed1-177b-75cf-82f9460450f4",
     "name": "Revolution Old School Before Old School Was Cool",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "0",
@@ -2076,6 +2112,7 @@
   {
     "id": "082e5b71-487e-55b9-8944-2e9d44e480e1",
     "name": "Revolution Piper's Pit",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2117,6 +2154,7 @@
   {
     "id": "0cd4b7e0-39b6-a068-70a2-077af69da1f1",
     "name": "Revolution Powerful and Devastating",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "10",
@@ -2158,6 +2196,7 @@
   {
     "id": "48af98a3-44a4-9f4b-7469-ecd29350646e",
     "name": "Revolution Powerful Resistance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2199,6 +2238,7 @@
   {
     "id": "cb7a6161-80d0-198d-0fb5-f3b5ba0f1fdd",
     "name": "Revolution Putting On the Warpaint",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2240,6 +2280,7 @@
   {
     "id": "f561a652-58bf-45c0-0122-3fcb40315410",
     "name": "Revolution Raven",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2341,6 +2382,7 @@
   {
     "id": "1f8bff09-8717-6773-68f8-513afb186e76",
     "name": "Revolution Rhyno",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2462,6 +2504,7 @@
   {
     "id": "9d58c21f-8235-0ca5-08d5-157b81c63a9e",
     "name": "Revolution Rowdy Roddy Piper",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2483,6 +2526,7 @@
   {
     "id": "a7c01a23-1cd3-5015-13ab-67a6b2821d2b",
     "name": "Revolution Royal Rumble",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2504,6 +2548,7 @@
   {
     "id": "43c3586f-5d0e-69e5-5847-9444978f529a",
     "name": "Revolution Ryback",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2525,6 +2570,7 @@
   {
     "id": "d12848ee-956f-9f91-2c17-42c2651f19ff",
     "name": "Revolution Ryback Rules",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "8",
@@ -2586,6 +2632,7 @@
   {
     "id": "7ca8e882-2a8a-1182-a0b3-28ea921d52f5",
     "name": "Revolution Setting Him Up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2667,6 +2714,7 @@
   {
     "id": "c6c676b9-384f-22b9-3fc5-29d1888f927a",
     "name": "Revolution Slumped in the Corner",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "0",
@@ -2748,6 +2796,7 @@
   {
     "id": "0a8db807-1b34-1f28-5786-58ba32373211",
     "name": "Revolution SummerSlam",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2809,6 +2858,7 @@
   {
     "id": "256458f6-6ce9-63a5-a64a-2d7f07e745c0",
     "name": "Revolution Survivor Series",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2850,6 +2900,8 @@
   {
     "id": "49e4aec0-0edd-321d-8902-97528e636f3e",
     "name": "Revolution Tajiri",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
     "Damage": "",
@@ -2950,6 +3002,7 @@
   {
     "id": "1628cf28-07b4-5829-5af8-899608a34bdd",
     "name": "Revolution Tazz",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2991,6 +3044,7 @@
   {
     "id": "6db21641-2ab8-53c1-125f-1d4a96a934ce",
     "name": "Revolution Team X-Treme",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3032,6 +3086,7 @@
   {
     "id": "1f6bf8e5-a309-a70a-2a47-1c462828488f",
     "name": "Revolution That's What I Do!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "10",
@@ -3053,6 +3108,7 @@
   {
     "id": "97ba6b73-0676-6ef7-316c-4a8982454bee",
     "name": "Revolution The 8th Wonder of the World",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3094,6 +3150,7 @@
   {
     "id": "9f9ae9da-8582-105b-154d-17e94c9440b6",
     "name": "Revolution The Celtic Warrior",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3155,6 +3212,7 @@
   {
     "id": "e0b51799-93d6-90a8-02c9-b12a372b7542",
     "name": "Revolution The FTW Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3196,6 +3254,7 @@
   {
     "id": "45dc6b77-0b31-14c0-1e56-8cb142e970b7",
     "name": "Revolution The Highlight Reel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3217,6 +3276,7 @@
   {
     "id": "21f6ff56-8b78-83ca-5cec-d7c0395c1e6f",
     "name": "Revolution The Hounds of Justice",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3238,6 +3298,7 @@
   {
     "id": "29dc6dd0-1257-4662-517c-2715610a6f43",
     "name": "Revolution The Hulkster",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3319,6 +3380,7 @@
   {
     "id": "a8e3a3c3-8fa3-1322-8122-e2f1ab12708f",
     "name": "Revolution The Manbeast",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3480,6 +3542,7 @@
   {
     "id": "bc356577-18be-425e-912a-f531d5a63368",
     "name": "Revolution The Sensei of Mattitude",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "9",
@@ -3501,6 +3564,7 @@
   {
     "id": "745c7afb-1b7d-0da9-461e-edf150b3a0b0",
     "name": "Revolution The Shield",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3542,6 +3606,7 @@
   {
     "id": "ae40eace-56fa-9f87-2da2-4f92bdb65a04",
     "name": "Revolution The Swiss Superman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3583,6 +3648,7 @@
   {
     "id": "00387b4a-09d3-1a54-9a0b-0ba4eb551abc",
     "name": "Revolution The Ultimate Warrior",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3604,6 +3670,7 @@
   {
     "id": "17d57fec-4a05-486a-6c4e-ce4c5ba677dc",
     "name": "Revolution The Wyatt Family",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3625,6 +3692,7 @@
   {
     "id": "24d476a7-1f42-68c5-0ab8-4e25f93a4546",
     "name": "Revolution The YES! Movement",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "3",
@@ -3666,6 +3734,7 @@
   {
     "id": "c7db3b8f-215c-7c42-6603-b44d25ba97fb",
     "name": "Revolution Version 1.0",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3727,6 +3796,7 @@
   {
     "id": "3256e01b-1703-68b7-502b-9a57eb1f3d1c",
     "name": "Revolution Warrior's Dash to the Ring",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "0",
@@ -3848,6 +3918,7 @@
   {
     "id": "89f096f6-3cac-5164-096d-3cd9c0e6756d",
     "name": "Revolution We're Here",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3869,6 +3940,8 @@
   {
     "id": "367bc69f-8c81-6ecf-389c-6460270a6aa3",
     "name": "Revolution We're Taking Over!",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
     "Damage": "",
@@ -3889,6 +3962,7 @@
   {
     "id": "666f8d82-1acb-0b1d-0b7c-c8687c8e113f",
     "name": "Revolution We, The People!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "7",
@@ -3950,6 +4024,7 @@
   {
     "id": "6efe8afa-33c6-1113-4160-8e4d57e730e8",
     "name": "Revolution Wrestlemania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3971,6 +4046,7 @@
   {
     "id": "411a04f1-48e0-9b24-47e7-9ec7882c4c71",
     "name": "Revolution WWE's Extremely Charismatic Wrestlers",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3992,6 +4068,7 @@
   {
     "id": "fdabc13f-5a44-80ed-3c8b-91ec8559437a",
     "name": "Revolution WWE's Powerhouses",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",

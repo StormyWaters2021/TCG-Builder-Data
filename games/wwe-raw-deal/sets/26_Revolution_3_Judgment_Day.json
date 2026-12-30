@@ -82,6 +82,7 @@
   {
     "id": "03864768-8254-93a8-31fb-45df95e0776a",
     "name": "Revolution A Major Impact",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -163,6 +164,7 @@
   {
     "id": "9e3fb783-57c7-8643-3b42-86c015027e3b",
     "name": "Revolution Arm Drag",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -204,6 +206,7 @@
   {
     "id": "eb882f83-9ef5-2e27-9261-07d650e9136c",
     "name": "Revolution Armando Alejandro Estrada: 'For Samoa!'",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "15",
@@ -305,6 +308,7 @@
   {
     "id": "279681b8-0bd5-a54b-27f3-c2982d91a2ed",
     "name": "Revolution Attitude Adjusters",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -386,6 +390,7 @@
   {
     "id": "92d9ae8e-6de0-0f41-0364-de8f34a06295",
     "name": "Revolution Batista is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -427,6 +432,7 @@
   {
     "id": "c8dc76ef-1c57-5fef-48ae-cb8f8bb98dac",
     "name": "Revolution Body Lock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -468,6 +474,7 @@
   {
     "id": "8ca2fdda-a748-9006-000d-85f0a7c89ceb",
     "name": "Revolution Boot Lace",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "3",
@@ -529,6 +536,7 @@
   {
     "id": "2e21642d-048b-3fd9-72e4-a69236279153",
     "name": "Revolution Burn Out Attitude",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "5",
@@ -590,6 +598,8 @@
   {
     "id": "06dc9d63-354f-3566-249c-1991e5d01074",
     "name": "Revolution Caution: You're Entering the O-Zone",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "8",
     "Damage": "0",
@@ -790,6 +800,7 @@
   {
     "id": "6c970b8f-2115-4bb1-478d-26f919fa525d",
     "name": "Revolution ECW Originals",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -831,6 +842,7 @@
   {
     "id": "5faa817e-9256-89e1-22a3-4a105f546c3e",
     "name": "Revolution Edge is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -892,6 +904,7 @@
   {
     "id": "46662ac8-0923-0947-40fd-7dd055812fe7",
     "name": "Revolution Even Good Guys Do Bad Things",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -933,6 +946,7 @@
   {
     "id": "1e52f57b-578a-6d3d-2697-48ab96137297",
     "name": "Revolution Fisherman's Suplex",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "29",
@@ -1014,6 +1028,7 @@
   {
     "id": "5c09bc03-5fcf-451e-0d3c-7d53c88b3de3",
     "name": "Revolution For Many Are Called But Few Are Chosen",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1135,6 +1150,7 @@
   {
     "id": "ace4a927-748f-a730-14bf-037b6b9a14ec",
     "name": "Revolution Have a Look at Brooke",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1276,6 +1292,7 @@
   {
     "id": "bf05ef31-356e-1a76-5f9f-31b5140f55b3",
     "name": "Revolution Hurricane Clothesline",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "33",
@@ -1357,6 +1374,7 @@
   {
     "id": "0b3daf91-86a9-4d5e-4392-c3d9d9448f4f",
     "name": "Revolution I'm Not Afraid Anymore",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "5",
@@ -1378,6 +1396,7 @@
   {
     "id": "eaf35285-8285-7a1c-7716-643916511a2f",
     "name": "Revolution I've Trained for This Day All My Life",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1479,6 +1498,7 @@
   {
     "id": "cd978803-9484-58c9-2892-762284399de6",
     "name": "Revolution Jeff Hardy is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1500,6 +1520,7 @@
   {
     "id": "f15abb53-31c3-8da2-7fed-a5f3efa90abc",
     "name": "Revolution John Cena is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1521,6 +1542,7 @@
   {
     "id": "939276e2-3b44-361c-9c05-78033b722243",
     "name": "Revolution Kane is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1782,6 +1804,7 @@
   {
     "id": "c516cbc7-12c9-92b2-9bd1-5ea83ae85ef0",
     "name": "Revolution Man of 1000 Moves",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1803,6 +1826,7 @@
   {
     "id": "041ffa75-8544-365f-7dbd-1f8eaef72993",
     "name": "Revolution Maryse's French Finish",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "40",
@@ -1884,6 +1908,7 @@
   {
     "id": "f3218935-70e3-a563-42ce-938d9bd63a43",
     "name": "Revolution Modified Bow and Arrow",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "25",
@@ -1945,6 +1970,7 @@
   {
     "id": "75dbf50b-0701-02d9-6fb8-a958e2a71bda",
     "name": "Revolution Mr. McMahon is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2306,6 +2332,7 @@
   {
     "id": "ba28b0db-7363-1e20-1e50-373ab55e7f5e",
     "name": "Revolution Randy Orton is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2367,6 +2394,7 @@
   {
     "id": "2159186e-79e3-12d4-4bea-9541a3c2a447",
     "name": "Revolution Rey Mysterio is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2408,6 +2436,7 @@
   {
     "id": "f2c82b95-9bbf-85da-9808-fef3c91e1740",
     "name": "Revolution Ric Flair",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2429,6 +2458,7 @@
   {
     "id": "bd858470-17ef-3bc0-9d7e-e0dcf7667857",
     "name": "Revolution Ric Flair is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2490,6 +2520,7 @@
   {
     "id": "b4d88d07-905b-6f29-11d3-9be88f1c8eaa",
     "name": "Revolution See Kristal Clear",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2511,6 +2542,7 @@
   {
     "id": "9df33aa1-10fa-74d0-8565-76e93c8e34ac",
     "name": "Revolution Set the Table",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "6",
@@ -2552,6 +2584,8 @@
   {
     "id": "f614ecda-30ff-782d-138d-5bf7d4f675c3",
     "name": "Revolution Shawn Michaels",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
     "Damage": "",
@@ -2572,6 +2606,7 @@
   {
     "id": "ac295296-627e-6ef6-68b2-1f9624620084",
     "name": "Revolution Shawn Michaels is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2793,6 +2828,7 @@
   {
     "id": "6ba33b19-37d7-8580-4d64-5619bd45084b",
     "name": "Revolution Spinning Kick",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -2954,6 +2990,7 @@
   {
     "id": "3300d56e-9e51-7d2d-0e04-37acd8a75220",
     "name": "Revolution Stone Cold Steve Austin",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2975,6 +3012,7 @@
   {
     "id": "c89f3868-41b7-029b-3607-20d044ff76ea",
     "name": "Revolution Stone Cold Steve Austin is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3156,6 +3194,7 @@
   {
     "id": "c2d3e8b1-082c-7a9e-9f6f-a2ec4cb4450e",
     "name": "Revolution Taunt You All I Want!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3197,6 +3236,7 @@
   {
     "id": "c52e5d12-5957-a463-5856-c48ed3399443",
     "name": "Revolution The Conscience of the WWE",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3218,6 +3258,7 @@
   {
     "id": "4a4b5b78-a508-554b-9985-367bf2be42f9",
     "name": "Revolution The Degenerates",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3299,6 +3340,7 @@
   {
     "id": "370702e5-1974-8bcc-9eb3-b58696f3365f",
     "name": "Revolution The Founder of the Four Horsemen",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3320,6 +3362,7 @@
   {
     "id": "bf074a39-6fa0-33f7-6bd3-d8b66a8e13fc",
     "name": "Revolution The Great Khali",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3341,6 +3384,7 @@
   {
     "id": "a348d492-6124-6bc6-27dd-d9492dd14f28",
     "name": "Revolution The Great Khali is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3402,6 +3446,7 @@
   {
     "id": "f183dd95-51fd-7513-4235-90fbf55a27e4",
     "name": "Revolution The New Breed",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3603,6 +3648,7 @@
   {
     "id": "826032a1-2575-507d-5b7d-fce6ba518bc4",
     "name": "Revolution The Stone Cold Truth",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "16",
@@ -3624,6 +3670,7 @@
   {
     "id": "e1d1d9f6-2554-9e50-80d0-e14aa77036d8",
     "name": "Revolution The Texas Rattlesnake",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3685,6 +3732,7 @@
   {
     "id": "4f8b0d05-09ba-1a9b-2230-9fbec3430d7e",
     "name": "Revolution Theodore Long is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3706,6 +3754,7 @@
   {
     "id": "30207eec-2cb9-5aa4-a7b3-d61cf2970a00",
     "name": "Revolution Tiger Tamer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3767,6 +3816,7 @@
   {
     "id": "bae0e046-a1b0-0e1c-60a2-f6169217a10a",
     "name": "Revolution Tomorrow's WWE Legends",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3788,6 +3838,7 @@
   {
     "id": "12aae9e4-2423-50f6-071c-6a85eba31033",
     "name": "Revolution Torrie! Torrie! Torrie!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3829,6 +3880,7 @@
   {
     "id": "847416e6-3d97-3d1a-5077-26b5e9056db2",
     "name": "Revolution Triple H is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3870,6 +3922,7 @@
   {
     "id": "d8161e8d-4f9f-8242-7223-2a321a2a85a2",
     "name": "Revolution Umaga",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3891,6 +3944,7 @@
   {
     "id": "961d246c-147c-795f-70dc-2c74d5c87dae",
     "name": "Revolution Umaga is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3912,6 +3966,7 @@
   {
     "id": "ed2b4197-896b-466a-6788-14e898e1658c",
     "name": "Revolution Undertaker",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -3933,6 +3988,7 @@
   {
     "id": "8544a59b-7c12-7b28-5083-620be7e19c4d",
     "name": "Revolution Undertaker is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -4014,6 +4070,7 @@
   {
     "id": "3ecfbb8a-65ba-8b17-42e2-c4a158598afc",
     "name": "Revolution Vince McMahon's Billion Dollar Representative",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -4135,6 +4192,7 @@
   {
     "id": "ad4bd792-85a6-0d6a-200c-36b7e2248931",
     "name": "Revolution WWE Tribute to the Troops",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",

@@ -82,6 +82,7 @@
   {
     "id": "dba6027e-73a1-905a-1a64-78e321ac3043",
     "name": "A No Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -103,6 +104,7 @@
   {
     "id": "cd18fc70-26d5-6d48-31f6-4b53382c5600",
     "name": "A Phoenix Rising",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -144,6 +146,7 @@
   {
     "id": "a0a6780b-2d8f-28db-7aa4-9fa070054817",
     "name": "All Together Now",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -205,6 +208,7 @@
   {
     "id": "8c8c6409-75c2-67a2-8e6e-5cba97140df3",
     "name": "Backed by Virgil",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -226,6 +230,7 @@
   {
     "id": "c57c6a48-6399-7c84-2489-9a714ce82450",
     "name": "Backfire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -467,6 +472,7 @@
   {
     "id": "1378bddb-1c49-7bdc-214b-03553bd91d43",
     "name": "BASH: Great American Style",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "50",
@@ -588,6 +594,7 @@
   {
     "id": "0fa57d6f-6d55-873f-1d97-fbab1f588257",
     "name": "Blindside Spinebuster",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -649,6 +656,7 @@
   {
     "id": "e346d0a6-43bc-a395-7e98-0e31f5417940",
     "name": "Can U Believe the Witte Retort?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -690,6 +698,7 @@
   {
     "id": "a519afda-7301-3b85-5166-2f27d28267b7",
     "name": "Cheaters Never Win",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -711,6 +720,7 @@
   {
     "id": "a36df92c-9d1c-6e74-5eb8-a48c9a8902c3",
     "name": "Chloe: Best In Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -852,6 +862,7 @@
   {
     "id": "c75eabdb-3429-04da-8aaa-c73b5997662f",
     "name": "Don't BASH the Star",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -953,6 +964,7 @@
   {
     "id": "de9e95aa-7745-95cf-25d5-7930a4091a8b",
     "name": "Find Out How to Fight From Finlay",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -974,6 +986,7 @@
   {
     "id": "00c8844e-7614-946e-323e-2017c43e76f3",
     "name": "First of All",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1015,6 +1028,7 @@
   {
     "id": "303b683d-82df-a0c1-882a-049a0cc621f4",
     "name": "For the Love of The Game",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1256,6 +1270,7 @@
   {
     "id": "c772193d-0ecf-37fc-022b-d76b30230142",
     "name": "Hulkamania: Always in Style",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1277,6 +1292,7 @@
   {
     "id": "2981aeba-0b8e-6929-9169-618a4ae78ad4",
     "name": "I Ain't the Lady to Mess With",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -1418,6 +1434,7 @@
   {
     "id": "2076828a-5d05-7b5c-0740-33d3687615f2",
     "name": "Inspiration for a New Generation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1459,6 +1476,7 @@
   {
     "id": "7dac9517-4fb7-2d63-928a-612ed2b44a86",
     "name": "It's Time for a Great American BASH",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1700,6 +1718,7 @@
   {
     "id": "a76bb2ab-5f83-0d3f-7b3b-db872f8a6d56",
     "name": "Managed by Shane O'Mac",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1881,6 +1900,7 @@
   {
     "id": "c89da841-2e61-495f-06d3-9ddc59f65703",
     "name": "Mr. Kennedy's Mic",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1922,6 +1942,7 @@
   {
     "id": "7738186d-6e40-6123-6772-29cf479b9e3a",
     "name": "My Name is Matt Striker... and I Am Your Teacher",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2003,6 +2024,7 @@
   {
     "id": "2ced125b-3749-6352-765e-c7b0a3a898f3",
     "name": "Not On My Broadcast",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2124,6 +2146,7 @@
   {
     "id": "68777af5-a1c0-736e-2323-5c4207369b87",
     "name": "Regal Readying",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2145,6 +2168,7 @@
   {
     "id": "68ef934b-0bcf-6fe3-4d1b-0b78326c2bd3",
     "name": "S-P-I-R-I-T-S-Q-U-A-D ... SPIRIT SQUAD!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2206,6 +2230,7 @@
   {
     "id": "cd0eaf9d-51a8-38ef-995a-dd4f580d6196",
     "name": "Seen the Glory - Told the Story",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2347,6 +2372,7 @@
   {
     "id": "d3c2e167-9e9d-681f-0a1d-b8139575640a",
     "name": "Size Matters",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2488,6 +2514,7 @@
   {
     "id": "b78e06fa-0648-7dff-0b2d-6b2e6bf933c1",
     "name": "Straight-Shootin' Interview",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2689,6 +2716,7 @@
   {
     "id": "975e3ca9-55cc-2ee0-2ad2-dbb95c560a57",
     "name": "The Best Laid Plans...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2890,6 +2918,7 @@
   {
     "id": "4a74ac7e-8954-7647-5c39-c1c30b985b28",
     "name": "The Luck of the Draw",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3031,6 +3060,7 @@
   {
     "id": "4b34a155-5c2f-8f7f-08ac-87edb5569cdb",
     "name": "The Size Advantage",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -3112,6 +3142,7 @@
   {
     "id": "20287cbf-249b-5d21-410f-b22b3a684c2e",
     "name": "The Tick Tock of the Clock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3153,6 +3184,7 @@
   {
     "id": "fa2b5fdc-1762-17ed-7a04-cce83d1c9a72",
     "name": "This Is Between You and Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3174,6 +3206,7 @@
   {
     "id": "9451dcd9-0023-4207-4ad4-9e4838ec9c89",
     "name": "Throw Down - Don't Kiss Up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -3235,6 +3268,7 @@
   {
     "id": "92b0ddbf-3b1a-81d0-82f9-7f9beeaf7263",
     "name": "Trevor Murdoch Is Gonna BASH Your Brains In",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3276,6 +3310,7 @@
   {
     "id": "6c9f1b77-9f43-054f-a00d-8cb27bea5c5f",
     "name": "Unscripted",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3357,6 +3392,7 @@
   {
     "id": "62d725b7-520e-0c64-8b41-05f3debe134a",
     "name": "You Couldn't Pay Me Enough",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3378,6 +3414,7 @@
   {
     "id": "d1066dac-3d38-6db5-0376-3fae3fac3891",
     "name": "You Think I'm a Psycho?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

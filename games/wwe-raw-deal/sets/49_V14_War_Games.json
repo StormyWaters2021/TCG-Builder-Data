@@ -202,6 +202,7 @@
   {
     "id": "77d13e95-baa4-463d-ab70-ce153ea396f7",
     "name": "Almost Only Counts in Horseshoes and Hand Grenades",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -283,6 +284,7 @@
   {
     "id": "8aa23a47-ddc3-4579-9310-2631b57e4160",
     "name": "Banger After Banger...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -304,6 +306,7 @@
   {
     "id": "259a966c-c939-4333-923c-f8ad26be7ed2",
     "name": "BASH at the Beach",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -505,6 +508,7 @@
   {
     "id": "8060a826-2034-49dc-99fa-1c18d40280ed",
     "name": "Catch-as-Catch-Can",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -526,6 +530,7 @@
   {
     "id": "c56a5ceb-180e-49e7-8caa-25292cf5c10e",
     "name": "Chase University",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -567,6 +572,7 @@
   {
     "id": "b3287521-2e56-4df2-b08b-a2053b200497",
     "name": "Crown Jewel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -588,6 +594,7 @@
   {
     "id": "b3ca3c0f-8858-4f8f-ab01-19e305fefac6",
     "name": "CTRL The Stage, CTRL The Cage",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -689,6 +696,7 @@
   {
     "id": "4fec1fe7-f625-4acb-9c45-36be0252fbb5",
     "name": "Ding Dong! Hello?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -870,6 +878,7 @@
   {
     "id": "d9e6d19e-d11b-4df0-af5a-13365cabdf63",
     "name": "ECW Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -891,6 +900,7 @@
   {
     "id": "cc9daf6a-39da-44e4-a4be-90d7ea3b245f",
     "name": "Everyone Is Jealous of Me!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -972,6 +982,7 @@
   {
     "id": "abdd0df0-1f15-4d72-990d-7e79a196d6df",
     "name": "For the Greater Good",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1013,6 +1024,7 @@
   {
     "id": "46992a57-323c-4ec9-a125-fb2cab9af2c0",
     "name": "From Deepest Darkest Africa",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1034,6 +1046,7 @@
   {
     "id": "f7350fb9-8b86-4789-a9d8-dfe338c1560c",
     "name": "G.O.D. Mode",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1115,6 +1128,7 @@
   {
     "id": "23cf0c8d-15f2-488b-8eb5-e8ba6ae0a91e",
     "name": "Good Old Fashioned Donnybrook Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1196,6 +1210,7 @@
   {
     "id": "2b5c2848-12a8-450b-bea6-d33a48d52580",
     "name": "I'm Coming For You",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1217,6 +1232,7 @@
   {
     "id": "789f2dfd-0e5a-4492-b648-1d7272ad5e7d",
     "name": "Inclusivity, Acceptance, Resilience",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1238,6 +1254,7 @@
   {
     "id": "36e6015e-3cb8-445c-94bf-2792062805d1",
     "name": "Innovative, Aggressive, Unpredictable",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -1439,6 +1456,7 @@
   {
     "id": "3fb55f62-811f-4128-96d9-153836d41422",
     "name": "Kabuki Mist",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -1520,6 +1538,7 @@
   {
     "id": "c4ccc4e4-21bd-442a-b230-dee48213519f",
     "name": "King Kota",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1641,6 +1660,7 @@
   {
     "id": "2c1a9370-4fc4-4bfb-908e-bdde2bf991e5",
     "name": "Longest Reigning SmackDown Women's Champion In History!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1702,6 +1722,7 @@
   {
     "id": "8908821d-445d-46f7-ab01-5dd41b9ca6f8",
     "name": "Lose Yer Head",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1783,6 +1804,7 @@
   {
     "id": "ebeb0f88-bc00-4511-be8e-67a819e28f65",
     "name": "Managed by Clarence Mason",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1804,6 +1826,7 @@
   {
     "id": "c212c208-18cc-4db6-ad27-a1481e36fff6",
     "name": "Managed by Kim Chee",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1825,6 +1848,7 @@
   {
     "id": "641fecc0-b4ed-48a7-adbe-8c079ef92d9b",
     "name": "Managed by Scarlett",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1866,6 +1890,7 @@
   {
     "id": "785aa75e-b063-48d0-b306-6690a41b81d5",
     "name": "Mr. McMahon's Vested Interest",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1927,6 +1952,7 @@
   {
     "id": "abdcf968-ba86-4a3d-99f2-24e1de3201b4",
     "name": "Now You're Going to School!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -1948,6 +1974,7 @@
   {
     "id": "2f7677f9-51cd-452a-933e-b9a4f72e60ca",
     "name": "Nuclear Heat",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1969,6 +1996,7 @@
   {
     "id": "248cf707-1411-47a0-aea5-4f6d78211e2b",
     "name": "NXT Womens Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2050,6 +2078,7 @@
   {
     "id": "02aed069-8896-456f-bf0e-541870d9a4d9",
     "name": "Played to the Ring by Rick...BOOGS!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2071,6 +2100,7 @@
   {
     "id": "2635fefa-a3a6-4cc2-a254-29a5ff60c49e",
     "name": "Precision Flurry",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "30",
@@ -2132,6 +2162,7 @@
   {
     "id": "a19698ba-d631-4827-87c7-a9f22f0a266a",
     "name": "Profits Are Up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2153,6 +2184,7 @@
   {
     "id": "1ba19ab1-6571-436a-9d46-b0f8a27cdb8c",
     "name": "Punisher",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2214,6 +2246,7 @@
   {
     "id": "914739f0-bd4a-43bd-9e3f-6abe703a062d",
     "name": "Riding the Edge",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -2335,6 +2368,7 @@
   {
     "id": "c6f3046f-5c15-4a79-ac1c-dff287804ac5",
     "name": "Self-Made Millionaire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2376,6 +2410,7 @@
   {
     "id": "bfdc43d8-83eb-45b8-94ad-62e62552d06e",
     "name": "Snitches Get Stiches",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2517,6 +2552,7 @@
   {
     "id": "db9d1fa8-26ce-43bc-b844-11e8a90a4cd2",
     "name": "Strong Style",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3258,6 +3294,7 @@
   {
     "id": "275c22a0-9467-40ca-95b5-b324a8a662e8",
     "name": "The Authority of Adam Pearce",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3299,6 +3336,7 @@
   {
     "id": "e7fb175f-bb75-4f93-bc5c-ab2a9a361ee3",
     "name": "The Big Bad Booty Nephew",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3380,6 +3418,7 @@
   {
     "id": "288e3b61-8fc3-467d-8dc7-5e13d03f2bc3",
     "name": "The Call",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -3401,6 +3440,7 @@
   {
     "id": "2f215caa-3754-4d28-a192-d936cd592c8a",
     "name": "The Captain of Team Kick",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3422,6 +3462,7 @@
   {
     "id": "0c7639d3-dafa-40dc-8d64-41ce80990f28",
     "name": "The Dogfaced Gremlin",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3483,6 +3524,7 @@
   {
     "id": "3fef7de0-0911-45bd-a5dd-e33ede3bafc2",
     "name": "The First Father and Son WWE Tag Team Champions",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "16",
@@ -3704,6 +3746,7 @@
   {
     "id": "4a73ef6e-7a92-45f3-8bb9-fc6a819260f2",
     "name": "The Problem",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -3765,6 +3808,7 @@
   {
     "id": "c6da4000-d0ba-49ef-a039-119b4d457a7c",
     "name": "The Reckoning Is Undeniable",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3866,6 +3910,7 @@
   {
     "id": "d0d7b190-17bc-45b4-87ce-86855eedaccd",
     "name": "The Street Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3887,6 +3932,7 @@
   {
     "id": "a4698c28-5c24-4701-8dc8-54ebfdc7e290",
     "name": "The Twin Towers",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4108,6 +4154,7 @@
   {
     "id": "0df6db95-3f02-4fe2-b5dd-1bf3944ba3ad",
     "name": "Tokyo Shock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4149,6 +4196,7 @@
   {
     "id": "62622d45-7c64-4b6d-bf55-96b0d3cdf70e",
     "name": "Victory Foot Stomp",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "40",
@@ -4170,6 +4218,7 @@
   {
     "id": "d2f454a3-8b5e-4ac2-b6cd-67ddbdc4b58e",
     "name": "War Games",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4291,6 +4340,7 @@
   {
     "id": "1c240312-19d7-4d44-a7ed-893c0a47beed",
     "name": "Wrestling's Greatest Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -4332,6 +4382,7 @@
   {
     "id": "4c16b86a-cd51-40a0-b56f-2337ddb5e180",
     "name": "WWWF Heavyweight Championship Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -4373,6 +4424,7 @@
   {
     "id": "c76c877a-a643-49cf-b477-afb2ed4dd8ee",
     "name": "You Gotta be JOKING Me!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "11",
@@ -4414,6 +4466,7 @@
   {
     "id": "6b933909-0414-43c8-b508-b8f9e459e63f",
     "name": "You Think You Know Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",

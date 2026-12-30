@@ -42,6 +42,7 @@
   {
     "id": "95645ec4-4488-4ca0-9603-a11b64ea2a97",
     "name": "Drums in the Night",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -103,6 +104,7 @@
   {
     "id": "3835ea32-cb73-4f34-a417-2cc9ea1dbcc4",
     "name": "Flyin' Brian",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -184,6 +186,7 @@
   {
     "id": "88ecf813-4415-410b-8834-d2a2aa13a5e6",
     "name": "How Do Ya Like Me Now?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -265,6 +268,7 @@
   {
     "id": "6d54cac7-94b8-4e16-884c-26055c375648",
     "name": "One Ember Sparks a Fire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -346,6 +350,7 @@
   {
     "id": "1786d5e2-8eb5-4927-a1ac-3ba79589f4e8",
     "name": "The Greatest Wrestler on God's Green Earth",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -447,6 +452,7 @@
   {
     "id": "3c8a0c51-f50e-4720-a69c-b9afc372ac20",
     "name": "The Pirate's Treasure",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

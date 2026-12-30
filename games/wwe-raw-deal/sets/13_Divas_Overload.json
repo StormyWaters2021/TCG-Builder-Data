@@ -2,6 +2,7 @@
   {
     "id": "b55534ce-083d-9f5c-6164-e002ba1e3e91",
     "name": "...And the Men that Come to See Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -63,6 +64,7 @@
   {
     "id": "8fba28d5-a32b-365b-9060-f1331a8f80ef",
     "name": "A Beating You'll Never Forget",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -144,6 +146,7 @@
   {
     "id": "79a906bf-86f0-4ae9-6b4b-f11e4be62b35",
     "name": "Asset Retrieval",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -205,6 +208,7 @@
   {
     "id": "936bf0ed-7949-0963-1b21-32b7ff3933c0",
     "name": "Back to Basics",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -226,6 +230,7 @@
   {
     "id": "5b0b8608-9e0e-7bea-46f7-67f96ecd6a8a",
     "name": "Backstage Interview with Terri",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -407,6 +412,7 @@
   {
     "id": "09460d5e-6feb-77e8-04e1-3da4d5d487f1",
     "name": "Dare to Take a Challenge",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -428,6 +434,7 @@
   {
     "id": "98356249-94ec-84b4-0dfe-6c7efd173a39",
     "name": "Distractingly Divalicious",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -449,6 +456,7 @@
   {
     "id": "edc1772b-5089-574c-44e0-8847b5bc1347",
     "name": "Divas Overload!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -490,6 +498,7 @@
   {
     "id": "99dba2b6-05e0-075c-8802-aac54e56454b",
     "name": "Do You Want a Hug?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -591,6 +600,7 @@
   {
     "id": "d6f8a6dd-7843-4a80-3780-a8b426e29557",
     "name": "Drinking Beer - Raising Hell - Kicking Ass",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -692,6 +702,7 @@
   {
     "id": "1a6020e5-1385-3178-a0c6-0a38f0063fb7",
     "name": "Falls Count Anywhere Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -833,6 +844,7 @@
   {
     "id": "5307791e-369d-04e4-13b0-244ce0b43696",
     "name": "Get the Tables!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -854,6 +866,7 @@
   {
     "id": "511960bc-94de-8848-a769-6c983d065956",
     "name": "GGGGGGoooooolllllldddddd-berg!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -995,6 +1008,7 @@
   {
     "id": "a52ee01b-17ee-0824-2494-353dc0408880",
     "name": "Gregory Helms, Ace Reporter",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1036,6 +1050,7 @@
   {
     "id": "135ba111-3282-5134-2c71-6bc02b921ddc",
     "name": "Highlight Reel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1137,6 +1152,7 @@
   {
     "id": "dacce037-6892-6ad6-1524-0d846062531a",
     "name": "I'm Always on Top...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1158,6 +1174,7 @@
   {
     "id": "d8d659ec-360c-6512-8f11-90ed46da6355",
     "name": "I'm Gonna Break You",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1219,6 +1236,7 @@
   {
     "id": "d73c7772-6ffe-7da9-8458-38845c4a70d0",
     "name": "I'm Trying Not to Lose My Temper",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1280,6 +1298,7 @@
   {
     "id": "b7b6dbc5-8e38-1a48-8ccc-36d07f7c0bdc",
     "name": "I've Had More Championships than You've Had Women",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1321,6 +1340,7 @@
   {
     "id": "5fadf4e5-5468-0d3a-36e4-ac5920978726",
     "name": "It Doesn't Stop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -1342,6 +1362,7 @@
   {
     "id": "a862f338-2be1-992f-6c63-a238efda208e",
     "name": "It's Over",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -1503,6 +1524,7 @@
   {
     "id": "278b4798-07a6-3143-682d-de4f1bb58902",
     "name": "Managed by Jamie Noble",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1524,6 +1546,7 @@
   {
     "id": "0f85a79e-5683-6711-6462-baedcb726615",
     "name": "Managed by Miss Jackie",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1545,6 +1568,7 @@
   {
     "id": "4ed29cf3-99f3-2e4f-6d19-58f15ab57ee4",
     "name": "Managed by Stevie Richards",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1566,6 +1590,7 @@
   {
     "id": "d119206a-821a-a445-8a56-306468e002ee",
     "name": "Managed by Theodore Long",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1647,6 +1672,7 @@
   {
     "id": "b6df3be9-059b-1f60-a117-f2db07391168",
     "name": "Mr. Monday Night",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1748,6 +1774,7 @@
   {
     "id": "969bcd5b-8436-a0f4-92b2-40857fd78b09",
     "name": "Not Today, Cupcake!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1769,6 +1796,7 @@
   {
     "id": "77abcaa5-7d79-9729-3149-500e859c8c34",
     "name": "Old School Psychology",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1790,6 +1818,7 @@
   {
     "id": "602dc3c6-52f2-5c93-74ec-8222273e7e20",
     "name": "Once You Go Test, You Forget the Rest",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1831,6 +1860,7 @@
   {
     "id": "806cd876-2e60-8d47-009f-4ef5641d25ab",
     "name": "Panic Assault",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1852,6 +1882,7 @@
   {
     "id": "85779720-1695-36f6-40dc-8a217980159e",
     "name": "Panic Grab",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1873,6 +1904,7 @@
   {
     "id": "00030945-0543-1ec6-998b-eda1adae0444",
     "name": "Panic Throw",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1894,6 +1926,7 @@
   {
     "id": "b1764b3b-6970-529c-53bf-8f15980a7453",
     "name": "Perennial Fan Favorites",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2015,6 +2048,7 @@
   {
     "id": "f46d137e-4bbf-7e75-7150-792212c7159b",
     "name": "Reverse 180-Degree Chair Shot",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -2096,6 +2130,7 @@
   {
     "id": "279c91e6-14a4-5f67-1fb1-56475e526e8f",
     "name": "Rules Were Meant to be Broken",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2117,6 +2152,7 @@
   {
     "id": "58c4c18e-2811-71dc-2f4c-a5a2c3402a88",
     "name": "Run the Gauntlet",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2218,6 +2254,7 @@
   {
     "id": "a816c73d-9374-9c1c-493a-de54891b8ff5",
     "name": "Sable-licious",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2299,6 +2336,7 @@
   {
     "id": "8ea7be13-351f-7607-5cc6-f0e134db6d21",
     "name": "Showdown!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -2340,6 +2378,7 @@
   {
     "id": "fc7391c6-231a-40f3-4c00-d42b4ed97276",
     "name": "Skirt the Issue",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -2361,6 +2400,7 @@
   {
     "id": "79e38f5f-0b70-2b77-84cf-adcdd4a16b97",
     "name": "Skirt vs. Skirt Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2502,6 +2542,7 @@
   {
     "id": "1a0d97b9-8457-369b-4005-7ac9f118a5af",
     "name": "Straddle the Ropes",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2583,6 +2624,7 @@
   {
     "id": "a953c5b5-3878-1588-913e-c997d7eb9da5",
     "name": "Superior Leg Work",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -2624,6 +2666,7 @@
   {
     "id": "99466510-271d-8c76-6b64-e04db93e1beb",
     "name": "Teaser Mode",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2685,6 +2728,7 @@
   {
     "id": "8c2f9282-9509-8971-9c0f-b3de3e2438db",
     "name": "That's Gonna Leave a Mark!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2806,6 +2850,7 @@
   {
     "id": "de91fdc0-1075-2471-1d45-4fd0e5b21979",
     "name": "The Peep's Champ",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2887,6 +2932,7 @@
   {
     "id": "9652af73-74ad-919c-53e8-f10a19847eec",
     "name": "This Is Going Nowhere Fast",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -2928,6 +2974,7 @@
   {
     "id": "b4990d0b-0b7f-6386-95cd-07ec5c679646",
     "name": "Took That on the Chin",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3009,6 +3056,7 @@
   {
     "id": "00c0325d-a16a-1f7b-40c2-0ec6c2d24927",
     "name": "Tough Enough Head Trainer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -3150,6 +3198,7 @@
   {
     "id": "1a3698bd-3579-043e-7c4b-f4803bfe27f0",
     "name": "Victory Roll",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "30",
@@ -3311,6 +3360,7 @@
   {
     "id": "3fb12374-0bf5-a76c-6f6f-7fe6d3223ee6",
     "name": "Wrestling with a Broken Freakin' Neck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -3332,6 +3382,7 @@
   {
     "id": "9c6ba054-1230-7b78-43c9-6b30a5469535",
     "name": "WWE Centerfold of the Year",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3373,6 +3424,7 @@
   {
     "id": "287882b9-a417-50df-7676-05a0f3224062",
     "name": "Yo! Kill da Beat!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3434,6 +3486,7 @@
   {
     "id": "3f896674-3a79-6a55-740b-bab2112a16fb",
     "name": "You Should Cover Your Eyes",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3475,6 +3528,7 @@
   {
     "id": "3d25983a-4063-7e6e-86a4-cd1838a46944",
     "name": "You're Gonna Pay!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

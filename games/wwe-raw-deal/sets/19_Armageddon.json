@@ -122,6 +122,7 @@
   {
     "id": "9f54dddd-a060-5231-52f9-710acafe7605",
     "name": "All Alone in the Night",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -163,6 +164,7 @@
   {
     "id": "571c9327-5d52-26cd-6c05-bc9a7f6d015a",
     "name": "Anybody Can Be King of This Town!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -204,6 +206,7 @@
   {
     "id": "c006a829-6f6e-1ea7-0a60-a77c28d193a6",
     "name": "Armageddon Is Upon Us",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -265,6 +268,7 @@
   {
     "id": "96ba7c70-74cf-a78b-98e8-da0664709892",
     "name": "Atomic Bear Hug",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -386,6 +390,7 @@
   {
     "id": "124a2c4e-9131-4eb0-0e08-9bcc1d361579",
     "name": "Boston, Massachusetts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -427,6 +432,7 @@
   {
     "id": "0702b795-578f-463d-003c-1936d048423d",
     "name": "Buried Alive Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -488,6 +494,7 @@
   {
     "id": "bb3e3f5c-7e41-826e-97da-9d88b0d07f24",
     "name": "Cerebral Spray",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -569,6 +576,7 @@
   {
     "id": "3a0e91d6-a7ad-07da-9e7e-b523066086d7",
     "name": "Clear the Way",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -690,6 +698,7 @@
   {
     "id": "3ed37f3b-a2bd-8641-8cbe-7adcfa6e8eca",
     "name": "Don't You Wish You Were Me?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -791,6 +800,7 @@
   {
     "id": "b849447b-81cf-8153-033d-1bf915321d4a",
     "name": "Dudleyville, USA",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -832,6 +842,7 @@
   {
     "id": "aa5bb38a-4360-95f0-0779-9f5523b66086",
     "name": "El Paso, Texas",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -933,6 +944,7 @@
   {
     "id": "c3f21586-922a-22ad-52c7-5b7ea3e232d5",
     "name": "Evening Gown Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1094,6 +1106,7 @@
   {
     "id": "6fa036e4-9146-255e-5834-644163545ff6",
     "name": "For Real",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -1195,6 +1208,7 @@
   {
     "id": "a758fb2f-7226-3f01-959d-940044f027dc",
     "name": "Goodnight, Everybody!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "70",
@@ -1276,6 +1290,7 @@
   {
     "id": "ec59c3d6-4dbd-6a45-5b59-e4fce2826ce6",
     "name": "Here Comes The Coach",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -1297,6 +1312,7 @@
   {
     "id": "67f4ef65-05d1-531f-8efa-221b8e7c7000",
     "name": "Here Comes the Headache!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1438,6 +1454,7 @@
   {
     "id": "5a74411c-8bb5-39ef-336e-f30f54124160",
     "name": "I Want to Play the Game",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1519,6 +1536,7 @@
   {
     "id": "9f2834e4-9470-3d7b-a557-9c35982855e8",
     "name": "I'm Making This Up As I Go Along",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "40",
@@ -1600,6 +1618,7 @@
   {
     "id": "6037af7b-963e-07e6-1999-b896113f1375",
     "name": "It's All For My Fans",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1721,6 +1740,7 @@
   {
     "id": "eb441889-5d42-457a-21d5-6bc2a84284f8",
     "name": "JBL's Limo",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1862,6 +1882,7 @@
   {
     "id": "704ae527-9e17-0a5d-0998-2512f8733f7b",
     "name": "Little Rock, Arkansas",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1883,6 +1904,7 @@
   {
     "id": "6be64fe1-3f0c-3e14-4392-d867baa20ea5",
     "name": "Managed by Fifi",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1904,6 +1926,7 @@
   {
     "id": "3345b94b-645a-5ba7-5202-ed7a8bd4878f",
     "name": "Managed by The Coach",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1925,6 +1948,7 @@
   {
     "id": "7e12b406-90fb-8e78-8e58-0aa0a0285314",
     "name": "Managed by William Regal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1966,6 +1990,7 @@
   {
     "id": "9ec37332-2572-730e-9209-8fed1d5b39bb",
     "name": "Mean Streets of Greenwich, CT",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2027,6 +2052,7 @@
   {
     "id": "55fda014-603a-8392-182d-b9332882368d",
     "name": "New Orleans, Louisiana",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2048,6 +2074,7 @@
   {
     "id": "12e94213-9c5a-23c4-045d-ac44349a034f",
     "name": "Old School Antics",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2069,6 +2096,7 @@
   {
     "id": "2a4f4586-8025-a30d-51e2-4c6e1b740137",
     "name": "Old-fashioned Lock-up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2090,6 +2118,7 @@
   {
     "id": "63197506-315e-3b17-798d-43097f741075",
     "name": "Out of Control",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -2151,6 +2180,7 @@
   {
     "id": "239a8e99-0644-8a95-5a52-ca3a1f048789",
     "name": "Pago Pago, American Samoa",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2172,6 +2202,7 @@
   {
     "id": "76b71486-5c9b-4b49-913a-9daefecd55c3",
     "name": "People Like Us Are Just Born Naughty",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2213,6 +2244,7 @@
   {
     "id": "ed88d5a7-8212-9373-1304-114e8ea031b2",
     "name": "Pop You One",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2394,6 +2426,7 @@
   {
     "id": "12545423-498e-6b39-263c-3813bdd90a5f",
     "name": "San Diego, California",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2535,6 +2568,7 @@
   {
     "id": "d2856206-2055-64bf-5e48-c2d5bf92a167",
     "name": "Singapore City, Singapore",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2596,6 +2630,7 @@
   {
     "id": "68948ce7-6b92-77ec-7a55-08cfa6674baa",
     "name": "Sometimes You Need to Take a Chance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2697,6 +2732,7 @@
   {
     "id": "6cace2e1-2a87-8f4f-89bd-d80f55fe23ce",
     "name": "Suicide Plancha",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -2738,6 +2774,7 @@
   {
     "id": "1f7c2f00-9fdf-7ecd-7bc9-56e6d7aa73a3",
     "name": "Superhero in Training",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -2819,6 +2856,7 @@
   {
     "id": "dfbb7851-61aa-9599-412a-32f81c0f2814",
     "name": "Taunt the Crowd",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -2900,6 +2938,7 @@
   {
     "id": "0e2815db-37f8-3140-9849-1b8dfe9432bc",
     "name": "The Darkness Before The Dawn",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -3001,6 +3040,7 @@
   {
     "id": "4551b720-090e-a370-06f8-56413fa3a12e",
     "name": "The French Tickler",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -3082,6 +3122,7 @@
   {
     "id": "141b5560-16c2-4fd2-3460-8ebe80c6a6b5",
     "name": "The Legend Killer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -3223,6 +3264,7 @@
   {
     "id": "cac4c562-6f36-90cf-943e-9efc572f2d98",
     "name": "The Urn",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3244,6 +3286,7 @@
   {
     "id": "86caf315-684b-1efc-1d9c-6cc115b231ea",
     "name": "The World's Greatest Upset in the Making",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3445,6 +3488,7 @@
   {
     "id": "3ae15325-9b91-770a-63a9-204969c12622",
     "name": "Unbreakable Chain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3526,6 +3570,7 @@
   {
     "id": "d4bd5004-a3d1-0d2e-51d6-38f870a0764d",
     "name": "Washington, DC",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3627,6 +3672,7 @@
   {
     "id": "7f1d8fa3-1fe4-7fc1-9d07-972783727f56",
     "name": "You'll Really Be Stunned",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",

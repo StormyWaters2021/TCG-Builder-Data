@@ -142,6 +142,7 @@
   {
     "id": "f230c750-4120-909d-4eaa-8efe566d3c32",
     "name": "A Great Deal Of Confusion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -163,6 +164,7 @@
   {
     "id": "def37b66-57d7-6015-0741-81aa140e9357",
     "name": "A Punch That'll Take Someone's Head Off",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "8",
@@ -444,6 +446,7 @@
   {
     "id": "04fe7787-7ef8-6d77-394b-00cc51f5118f",
     "name": "Blindsided Rage",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "14",
@@ -545,6 +548,7 @@
   {
     "id": "af749155-2b6c-7bb4-27fd-7509affaa73b",
     "name": "Carlito's Cabana",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -706,6 +710,7 @@
   {
     "id": "1850cf3f-170e-8a6c-0670-bbfd0d145dd3",
     "name": "Denville, New Jersey",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1227,6 +1232,7 @@
   {
     "id": "0d61dd9a-2557-a58c-988f-fb84737d7f2a",
     "name": "Givin' 'em High Fives",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1248,6 +1254,7 @@
   {
     "id": "97e13226-5ee4-9b5e-5820-2b01fd9f6a26",
     "name": "Go For the Cover!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -1269,6 +1276,7 @@
   {
     "id": "2fb4e276-7b07-8b54-3311-476fa8926ad9",
     "name": "Guerreros por Siempre!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1310,6 +1318,7 @@
   {
     "id": "05b07e4d-37c4-6215-a090-2e6538213fce",
     "name": "I Am a Wrestling God",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1331,6 +1340,7 @@
   {
     "id": "47aae11c-6e8c-354f-9127-b1267c3f6956",
     "name": "I Have A Major Announcement",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1412,6 +1422,7 @@
   {
     "id": "1b95cea4-0b52-7d36-34dc-8b3f1a9c2b8c",
     "name": "In The Interest Of Fairness",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1593,6 +1604,7 @@
   {
     "id": "7b6988d8-7755-8412-6673-5082bbae5511",
     "name": "Journey Into Darkness",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1674,6 +1686,7 @@
   {
     "id": "b013ba56-9aeb-59fa-9c6a-22757feb191a",
     "name": "Lawn Maintenance Professionals",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1695,6 +1708,7 @@
   {
     "id": "ba8eafc8-8aa2-0e10-2e7b-bfe4a2a587ee",
     "name": "Liaison with Lita",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -1756,6 +1770,7 @@
   {
     "id": "8997c846-4d8e-76bf-1010-69699d98916b",
     "name": "Lucifer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1777,6 +1792,7 @@
   {
     "id": "6cd3bd4d-1279-0152-6193-6ae00ec05953",
     "name": "Managed by Sharmell",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1878,6 +1894,7 @@
   {
     "id": "f9a9c5f0-5554-034c-4b1e-caae7037874f",
     "name": "Mine Is Bigger Than Yours",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1899,6 +1916,7 @@
   {
     "id": "63d493b0-4164-1ad3-702e-6e4b5adf5b25",
     "name": "My Life For You",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1960,6 +1978,7 @@
   {
     "id": "72ce65ad-423f-725b-0d04-3d0e362092b5",
     "name": "Old School Luche Libre Extravaganza",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2061,6 +2080,7 @@
   {
     "id": "206d891a-8235-4784-a34d-426acc435ba6",
     "name": "Overwhelming Crowd Support",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -2082,6 +2102,7 @@
   {
     "id": "dd1db246-6805-47d1-0e4f-f53b288e2fea",
     "name": "Pails o' Fun",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2163,6 +2184,7 @@
   {
     "id": "55ca3be1-1255-9de7-9dc0-601798baa678",
     "name": "Precision Personified",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2364,6 +2386,7 @@
   {
     "id": "ff749d9b-8321-49a7-9e14-7c92dd329cc1",
     "name": "Shoot Counter",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -2465,6 +2488,7 @@
   {
     "id": "b68634f6-0115-7eef-0c4e-0d3fae1f7569",
     "name": "Springboard Body Block",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -2626,6 +2650,7 @@
   {
     "id": "ac25cc8e-4fff-33c8-4b77-4af1db6b2519",
     "name": "Technically Sound and Brutal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2647,6 +2672,7 @@
   {
     "id": "d8e412d3-3c71-74d8-1c17-677af7da9fc1",
     "name": "That's Value!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2908,6 +2934,7 @@
   {
     "id": "002202be-75de-5324-14e9-8faa893966c2",
     "name": "The Million Dollar Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3049,6 +3076,7 @@
   {
     "id": "5dedeaf9-865e-34c1-231b-4f93c7c064a5",
     "name": "There Is No Escape",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3130,6 +3158,7 @@
   {
     "id": "781f142f-10af-76a6-66ad-88ff0c357459",
     "name": "Tormented Tomfoolery",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -3271,6 +3300,7 @@
   {
     "id": "348a992f-9376-7d36-52ab-4d2d64a00efe",
     "name": "Volley Finisher",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "35",
@@ -3292,6 +3322,7 @@
   {
     "id": "01f55359-2f6c-1925-0338-a7966f674b93",
     "name": "Walk That Aisle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3353,6 +3384,7 @@
   {
     "id": "7d1e4223-8149-a005-8f97-e74fb2aa7f5f",
     "name": "WWE Homecoming",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3454,6 +3486,7 @@
   {
     "id": "96fcbbe4-8e29-5462-2247-730712132935",
     "name": "You Will Witness History",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

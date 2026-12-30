@@ -122,6 +122,7 @@
   {
     "id": "8e732470-4d57-3a3b-a24d-e54445ef06e3",
     "name": "Managed by Paul Heyman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -143,6 +144,7 @@
   {
     "id": "c52697cd-3295-0c57-9d0b-6d9be586a319",
     "name": "Managed by Vince McMahon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -224,6 +226,7 @@
   {
     "id": "a578501b-0d68-a038-27b8-1c6df66444f6",
     "name": "Settle Down, Son",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -305,6 +308,7 @@
   {
     "id": "9d61256c-47d2-3cff-1aec-12c05f7d591b",
     "name": "Twelve Years of Terror",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",

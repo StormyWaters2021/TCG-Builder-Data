@@ -42,6 +42,7 @@
   {
     "id": "b3036ff7-0955-0831-4c6b-83676af65714",
     "name": "Al Snow, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -123,6 +124,7 @@
   {
     "id": "3c0ae7c7-09de-441e-6c0c-702857197c77",
     "name": "Big Show, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -224,6 +226,7 @@
   {
     "id": "55e6605b-9d51-2289-0a12-02acfd577c19",
     "name": "Candice Michelle, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -245,6 +248,7 @@
   {
     "id": "3567e833-13bd-46ed-209d-a650dd3808bc",
     "name": "Chris Nowinski, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -266,6 +270,7 @@
   {
     "id": "13e44cec-a214-8e27-6d34-2fa241489879",
     "name": "CM Punk, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -287,6 +292,7 @@
   {
     "id": "9cbafa02-909f-630e-351b-da81fe21a21b",
     "name": "Cruiserweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -308,6 +314,7 @@
   {
     "id": "4ba772ef-7ce9-264a-a06b-6e653f7104c6",
     "name": "Cruiserweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -409,6 +416,7 @@
   {
     "id": "0aea5d7e-a630-4740-4b06-cbbe84d21571",
     "name": "ECW Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -430,6 +438,7 @@
   {
     "id": "cd810c26-334e-1ce5-641e-864063382f61",
     "name": "ECW Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -451,6 +460,7 @@
   {
     "id": "b207100b-24a6-706e-288d-a86256d84eae",
     "name": "ECW One Night Stand",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -492,6 +502,7 @@
   {
     "id": "00d932c2-2dca-7ee4-71f4-a71366614a04",
     "name": "Hardcore Holly, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -513,6 +524,7 @@
   {
     "id": "fba02195-2a49-8f8a-69e0-c8eb44259943",
     "name": "Intercontinental Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -534,6 +546,7 @@
   {
     "id": "53584ce9-938d-11ed-91c9-69a3c581a728",
     "name": "JBL, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -555,6 +568,7 @@
   {
     "id": "4097f12f-9647-7f64-0221-62a1a03d757f",
     "name": "Jesse 'The Body' Ventura, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -656,6 +670,7 @@
   {
     "id": "fb2d24f7-252b-78c0-8b86-05dbd57b5465",
     "name": "Living the Good Life",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -677,6 +692,7 @@
   {
     "id": "8b46709c-70c5-7394-8dab-a83aad469c4a",
     "name": "Managed by 'The Mouth of the South' Jimmy Hart",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -698,6 +714,7 @@
   {
     "id": "75382e8c-7692-a509-98c0-c30598793ce5",
     "name": "Managed by the WWE Divas",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -719,6 +736,7 @@
   {
     "id": "4bfceb70-6ae4-65bc-4620-43c4728939a3",
     "name": "Mr. Kennedy, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -740,6 +758,7 @@
   {
     "id": "7a0130db-60e1-64f0-a038-9c111e1c0242",
     "name": "Old School Manager",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -801,6 +820,7 @@
   {
     "id": "e296861a-371f-3f0e-a548-19879a4b99ed",
     "name": "Raw Intercontinental Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -822,6 +842,7 @@
   {
     "id": "238661cb-8d98-794f-9754-43802f0609db",
     "name": "Raw Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -843,6 +864,7 @@
   {
     "id": "645449d4-3d51-1772-959b-262a935208db",
     "name": "Raw Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -884,6 +906,7 @@
   {
     "id": "22fda7e7-5ea0-6161-681d-166d247c1f57",
     "name": "Revolution Balls Mahoney",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -905,6 +928,7 @@
   {
     "id": "cc971727-4494-a403-83d1-2972d4210cea",
     "name": "Revolution ECW World Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -926,6 +950,7 @@
   {
     "id": "212839f1-42d4-1581-475d-dde099ec6d62",
     "name": "Revolution Elijah Burke",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -947,6 +972,7 @@
   {
     "id": "a35d0136-14c4-0c90-a468-b38d45e447e8",
     "name": "Revolution Extreme Throttling",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "30",
@@ -988,6 +1014,7 @@
   {
     "id": "402ed39d-22c6-a067-863b-5de0bd4e0014",
     "name": "Revolution Judgment Day",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1009,6 +1036,7 @@
   {
     "id": "261f95c9-488f-48ee-3550-b5a4dca54407",
     "name": "Revolution Kevin Thorn",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1030,6 +1058,7 @@
   {
     "id": "00c89c5e-3f12-48c3-663f-6a930c0c98da",
     "name": "Revolution Marcus Cor Von",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1051,6 +1080,7 @@
   {
     "id": "a29a6ecb-5260-784d-291c-f700ddd65e2d",
     "name": "Revolution Matt Striker",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1072,6 +1102,7 @@
   {
     "id": "5ae45fa4-3971-7ba7-159a-3a1000bf5068",
     "name": "Revolution McMahon Family Jewels",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1093,6 +1124,7 @@
   {
     "id": "4be0d2dd-6a91-0b75-075c-5376584a7c16",
     "name": "Revolution Money in the Bank Briefcase",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1114,6 +1146,7 @@
   {
     "id": "9398a1dc-294c-79f6-2b30-ae453b3a1a8b",
     "name": "Revolution One For the Money...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "1",
@@ -1155,6 +1188,7 @@
   {
     "id": "95da27fe-31be-43b9-48a3-7c9e030e4315",
     "name": "Revolution Terry Funk",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1216,7 +1250,6 @@
   {
     "id": "0bb292a5-a067-7bc5-a3ea-3e4f31f47c21",
     "name": "Revolution The Elijah Express",
-    "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "20",
     "Damage": "20",
@@ -1277,6 +1310,7 @@
   {
     "id": "aac85d1a-96d5-8480-461b-6b5e3c419495",
     "name": "Revolution Tommy Dreamer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1338,6 +1372,7 @@
   {
     "id": "e41d07f2-7b85-9b66-7a2c-d94929e67cc8",
     "name": "Revolution WWE Championship Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1359,6 +1394,7 @@
   {
     "id": "67638848-8986-01cb-6537-64f7776928fd",
     "name": "Revolution WWE Cruiserweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1380,6 +1416,7 @@
   {
     "id": "e3f39ee1-54a6-78e5-12ab-4f73e4c09bca",
     "name": "Revolution WWE Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1401,6 +1438,7 @@
   {
     "id": "07de346d-a4d5-7960-577c-89e783b3574c",
     "name": "Revolution WWE Intercontinental Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1422,6 +1460,7 @@
   {
     "id": "994e43c4-970d-5fc6-468a-c8c0ede44c87",
     "name": "Revolution WWE Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1443,6 +1482,7 @@
   {
     "id": "cf258494-3b43-8d5c-19fb-6fc6d9457e3e",
     "name": "Revolution WWE United States Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1464,6 +1504,7 @@
   {
     "id": "72747f18-7157-a632-a08c-c3c48c5d6318",
     "name": "Revolution WWE World Heavyweight Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -1485,6 +1526,7 @@
   {
     "id": "b8efb06a-38ee-9340-9eae-dda3677174fe",
     "name": "Revolution You've Got a Lot to Learn",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "2",
@@ -1506,6 +1548,7 @@
   {
     "id": "0b784d3c-18f0-0274-4764-288b4262378c",
     "name": "Rey Mysterio, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1527,6 +1570,7 @@
   {
     "id": "e182fc98-6db7-2c41-9f30-e4288a2370b7",
     "name": "Rybaxel, Guest Ringside Announcers",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1548,6 +1592,7 @@
   {
     "id": "76d90d4e-63fd-6b95-94cf-d2762b29a2db",
     "name": "Shawn Michaels, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1569,6 +1614,7 @@
   {
     "id": "b0189358-1c43-5bbc-37fb-e83ca7338eb8",
     "name": "Smackdown Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -1590,6 +1636,7 @@
   {
     "id": "d4fc05e0-71c6-3cef-5b62-ab269db01bdb",
     "name": "SmackDown Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -1611,6 +1658,7 @@
   {
     "id": "10b9c25f-1635-352e-14b2-c57dabde2b8e",
     "name": "Smoking Skull Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -1692,6 +1740,7 @@
   {
     "id": "ed2d922e-8b8c-71e5-226b-436bfb7d6b09",
     "name": "That's Sub-optimal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1713,6 +1762,7 @@
   {
     "id": "d9580914-5581-5550-9d97-635893bc4aa6",
     "name": "The Champ Is Here!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1774,6 +1824,7 @@
   {
     "id": "e47eb825-6e00-62bf-2dc9-50fcecbb2ff7",
     "name": "Through All of These Years",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1815,6 +1866,7 @@
   {
     "id": "82a0c1b7-949b-91fc-2e58-928bebc583cd",
     "name": "Triple H, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1836,6 +1888,7 @@
   {
     "id": "612424da-015e-4194-2dba-74bb7cd83435",
     "name": "United States Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -1857,6 +1910,7 @@
   {
     "id": "aa9be874-6710-9e63-78f6-ba01199527c6",
     "name": "United States Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -1878,6 +1932,7 @@
   {
     "id": "c01bdb8a-0f70-90d1-41b9-56cb37271f6d",
     "name": "Vince McMahon, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1899,6 +1954,7 @@
   {
     "id": "54f868ae-71bc-6d35-1f50-824b14389abf",
     "name": "Vince McMahon, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1920,6 +1976,7 @@
   {
     "id": "a6ea3a17-a1a6-2d3b-6761-2483d87387aa",
     "name": "WCW Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -1941,6 +1998,7 @@
   {
     "id": "4e55402d-57d1-2577-4f8d-4a6042fa21d5",
     "name": "WCW Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -1962,6 +2020,7 @@
   {
     "id": "d26734b4-0781-8cc2-45e3-507e7be25a88",
     "name": "WCW Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2023,6 +2082,7 @@
   {
     "id": "c854ee43-4d5b-8c62-8255-f24dfd6f4123",
     "name": "World Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2044,6 +2104,7 @@
   {
     "id": "86886d96-0517-3768-36d9-28fdfe9b4e9d",
     "name": "World Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2065,6 +2126,7 @@
   {
     "id": "7a1490ef-2ff2-9e58-7443-2c2fe5b0888a",
     "name": "World Wrestling Federation European Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2086,6 +2148,7 @@
   {
     "id": "9796f510-7e3a-522b-4272-1cdc9570a59e",
     "name": "World Wrestling Federation Hardcore Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2107,6 +2170,7 @@
   {
     "id": "4117be0e-93e2-758d-0d3e-9cfb0353507b",
     "name": "World Wrestling Federation Hardcore Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2128,6 +2192,7 @@
   {
     "id": "53421729-2aef-2c2a-804a-235d99b76e68",
     "name": "World Wrestling Federation Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2149,6 +2214,7 @@
   {
     "id": "e78e0378-9235-8e22-6e08-f0aa7ddf2195",
     "name": "World Wrestling Federation Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2170,6 +2236,7 @@
   {
     "id": "1a86d6d4-2825-7133-141f-44f7904e3b0c",
     "name": "World Wrestling Federation Intercontinental Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2191,6 +2258,7 @@
   {
     "id": "32dcec0f-8af8-88aa-3868-b5bc1d1153dd",
     "name": "World Wrestling Federation Lt. Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2212,6 +2280,7 @@
   {
     "id": "fc646274-7ea5-8486-8d2d-b053ae5e7ab8",
     "name": "WWE Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2233,6 +2302,7 @@
   {
     "id": "e6b3317f-954b-9fbd-14b9-3d3157eb01d7",
     "name": "World Wrestling Federation Women's Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2254,6 +2324,7 @@
   {
     "id": "9c616666-4133-4ea8-9780-17c88d7e166c",
     "name": "WWE Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2275,6 +2346,7 @@
   {
     "id": "74c8cf1b-0a58-3bdd-6846-2d34ec0670c5",
     "name": "WWE Divas Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2296,6 +2368,7 @@
   {
     "id": "1d3cf913-44e5-2b38-6c90-fdb3b2075327",
     "name": "WWE Raw Deal Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2357,6 +2430,7 @@
   {
     "id": "a6859fb7-42f1-63c1-91af-589138103947",
     "name": "WWE Spinner Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2378,6 +2452,7 @@
   {
     "id": "eeda73af-61b4-2ac4-79af-075da0fd3a0d",
     "name": "WWE Spinner Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2399,6 +2474,7 @@
   {
     "id": "8e323016-2478-59e0-3153-3c1149a78974",
     "name": "WWE Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2440,6 +2516,7 @@
   {
     "id": "93a3309d-7257-58c4-58b5-1c68cbef4724",
     "name": "WWE Undisputed Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2461,6 +2538,7 @@
   {
     "id": "e12b3c2a-7b86-9946-5262-104173614c0f",
     "name": "WWE Undisputed Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2482,6 +2560,7 @@
   {
     "id": "d4a2e87a-37d8-7c31-1c61-073f1125568c",
     "name": "WWE Women's Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "",
@@ -2503,6 +2582,7 @@
   {
     "id": "9b502a93-88a6-5584-9f47-cbfbdef625a7",
     "name": "WWE World Heavyweight Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2524,6 +2604,7 @@
   {
     "id": "adb2cbdd-8984-4bb0-574b-ee30150d934d",
     "name": "Zack Ryder, Guest Ringside Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

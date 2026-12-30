@@ -2,6 +2,7 @@
   {
     "id": "83d8ee61-7aad-70bb-46a7-097b7ac13bfd",
     "name": "SummerSlam",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

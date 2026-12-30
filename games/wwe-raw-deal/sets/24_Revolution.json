@@ -22,6 +22,7 @@
   {
     "id": "17fedc71-8818-6b08-6799-a8cc5f531231",
     "name": "Revolution A New Plan",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -63,6 +64,7 @@
   {
     "id": "bcf7d87b-061a-a330-940a-f8043bf418c7",
     "name": "Revolution A Thousand Years of Anger",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "3",
@@ -224,6 +226,7 @@
   {
     "id": "c0736751-9ee3-3deb-1f30-61361d298b89",
     "name": "Revolution Batista",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -265,6 +268,7 @@
   {
     "id": "0d2752fd-3781-9759-2089-0db1414d556f",
     "name": "Revolution Before This Gets Out of Hand",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -366,6 +370,7 @@
   {
     "id": "4de85daa-80a0-05bc-0cd6-b96540264a9d",
     "name": "Revolution Boston Crab",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "11",
@@ -547,6 +552,7 @@
   {
     "id": "e008b877-9ab3-a74b-880b-a74b5ac31e50",
     "name": "Revolution Climbing the Ladder",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -588,6 +594,7 @@
   {
     "id": "19963428-0d1c-3cd6-241f-cb2d7f3270fa",
     "name": "Revolution CM Punk",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -669,6 +676,7 @@
   {
     "id": "731cafcb-28ac-3766-6134-103de48e1127",
     "name": "Revolution Do It For My People",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "8",
@@ -690,6 +698,7 @@
   {
     "id": "366ed0ac-11c3-8964-29b9-486dd11e1319",
     "name": "Revolution Doctor of Thuganomics",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -811,6 +820,7 @@
   {
     "id": "ffddcd3a-46ed-8b22-6f52-6f0dded04dd5",
     "name": "Revolution Fall-away Suplex",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "12",
@@ -832,6 +842,7 @@
   {
     "id": "27c8ca26-a064-378f-16c1-52c649648bc2",
     "name": "Revolution Feel Your Fear",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "18",
@@ -933,6 +944,7 @@
   {
     "id": "6c2946d7-9a72-844a-06bf-9486ad6114c8",
     "name": "Revolution From Cruiserweight to Heavyweight Champ",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -994,6 +1006,7 @@
   {
     "id": "81c1acba-9a1b-30ab-205b-32fd51394d7e",
     "name": "Revolution Gone-Not Forgotten",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1035,6 +1048,7 @@
   {
     "id": "5cca9061-249f-3560-7b1c-98c502800f2e",
     "name": "Revolution Hardcore Hell",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1156,6 +1170,7 @@
   {
     "id": "97dc8ca4-9540-0797-1b45-89148225218b",
     "name": "Revolution I Can Do Anything I Want",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "8",
@@ -1177,6 +1192,7 @@
   {
     "id": "9d8b45c9-6e57-67f2-6b4d-94c73317a569",
     "name": "Revolution I Walk Alone",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1318,6 +1334,7 @@
   {
     "id": "43ae3f9f-22a5-503d-5069-1cf089de07fe",
     "name": "Revolution It's All Led to This",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "15",
@@ -1339,6 +1356,7 @@
   {
     "id": "a4510828-9892-78fe-3f20-e790b5bda6b5",
     "name": "Revolution John Cena",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1360,6 +1378,7 @@
   {
     "id": "222b86fc-a57c-422e-5eb7-48768b0032e1",
     "name": "Revolution Keep Your Eyes Open or It's Game Over",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "3",
@@ -1421,6 +1440,7 @@
   {
     "id": "591d09a9-4a43-6eb2-5c20-1568cd4c351d",
     "name": "Revolution Knife-Edge Chop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "10",
@@ -1442,6 +1462,7 @@
   {
     "id": "f0f8b2cc-887b-3dba-2f1b-a1009cce13c1",
     "name": "Revolution Knock Your Shell Off",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "8",
@@ -1463,6 +1484,7 @@
   {
     "id": "846f5ba3-2e62-7335-3b27-6f6b49ef3129",
     "name": "Revolution Layla: WWE Diva to the Core",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -1664,6 +1686,7 @@
   {
     "id": "2337b9da-5320-6260-57f2-861951cd2fcb",
     "name": "Revolution Previously Unannounced Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1705,6 +1728,7 @@
   {
     "id": "c34803f2-7a8e-8edf-76c8-7c545825771e",
     "name": "Revolution Rey Mysterio",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1746,6 +1770,7 @@
   {
     "id": "9071f27d-3a4f-0b52-4700-99bd82868a7d",
     "name": "Revolution Ring Psychology: Assault",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1767,6 +1792,7 @@
   {
     "id": "7390e3af-33f0-043d-6b72-caef42767bc8",
     "name": "Revolution Ring Psychology: Hold",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1788,6 +1814,7 @@
   {
     "id": "42b4bd64-10c5-1757-39ae-20e777686566",
     "name": "Revolution Ring Psychology: Throw",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1909,6 +1936,7 @@
   {
     "id": "2f4f7f88-6821-988d-1f0e-7e8e8206271e",
     "name": "Revolution Sabu",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1930,6 +1958,7 @@
   {
     "id": "bbc15d75-831f-53b4-8345-11552dcf8a6c",
     "name": "Revolution Sandman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2171,6 +2200,7 @@
   {
     "id": "b0767f85-3905-626d-6dfc-de2b35f24eba",
     "name": "Revolution Suicidal-Homicidal-Genocidal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2192,6 +2222,7 @@
   {
     "id": "f7bad386-8a44-7075-3a79-275fec0b5638",
     "name": "Revolution Talk is Cheap",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -2213,6 +2244,7 @@
   {
     "id": "eb2da09b-679c-4a53-57bc-42649c3248b9",
     "name": "Revolution Ten Time World Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2234,6 +2266,7 @@
   {
     "id": "6bec4f30-9ac3-0878-2246-e437cca9a70c",
     "name": "Revolution Test",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2375,6 +2408,7 @@
   {
     "id": "1decedae-188d-632f-1c59-fb81712f1653",
     "name": "Revolution The Extreme Icon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2616,7 +2650,6 @@
   {
     "id": "e3d95dd8-388f-407c-46c5-54d355db7566",
     "name": "Revolution Too Much Damage for One to Manage",
-    "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
     "Damage": "0",
@@ -2637,6 +2670,7 @@
   {
     "id": "09e83b3f-32b6-8efb-5373-f136302b17e3",
     "name": "Revolution Triple H",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2678,6 +2712,7 @@
   {
     "id": "8b20d32f-7bd9-9c58-70c4-b72ea0b0a1f1",
     "name": "Revolution Underestimate the Competition",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2719,6 +2754,7 @@
   {
     "id": "aff73102-2b34-764c-3163-e4e07be39881",
     "name": "Revolution Wreckless Intent",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "1",
@@ -2800,6 +2836,7 @@
   {
     "id": "710cbabc-651a-9b7d-4814-14820d2e03e8",
     "name": "Revolution Your Chance in the Limelight",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",

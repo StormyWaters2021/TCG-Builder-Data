@@ -42,6 +42,7 @@
   {
     "id": "de5efb27-6479-166c-3a1f-63736ae47676",
     "name": "Revolution A WWE X-Treme Original",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -343,6 +344,7 @@
   {
     "id": "bd696765-82ba-9028-6e48-069478f23883",
     "name": "Revolution Critical Injury",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "25",
@@ -424,6 +426,7 @@
   {
     "id": "d55db2eb-4df9-3b09-0426-90ff55eda779",
     "name": "Revolution Dressed for Success",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -485,6 +488,7 @@
   {
     "id": "f40f114e-1176-1316-405a-db772d2d96a3",
     "name": "Revolution Edge",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -826,6 +830,7 @@
   {
     "id": "91d85b4c-a6fb-5e6a-04a9-1726431a4a86",
     "name": "Revolution Grab the Tights",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "15",
@@ -1007,6 +1012,7 @@
   {
     "id": "0a47fe93-7ca7-1e95-17f0-457c1f85253d",
     "name": "Revolution Hung Out to Dry",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "20",
@@ -1028,6 +1034,7 @@
   {
     "id": "292b3a3d-82fb-192e-9eef-62a3583d86b9",
     "name": "Revolution I Am the Legend Killer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1049,6 +1056,7 @@
   {
     "id": "e8c79ecb-27a6-2683-29f7-ee4044e4849a",
     "name": "Revolution I'm Baaaaack!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "13",
@@ -1070,6 +1078,7 @@
   {
     "id": "928407f9-5d44-7307-26a1-f368f85674d7",
     "name": "Revolution I'm Not Your Damn Role Model",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1091,6 +1100,7 @@
   {
     "id": "23e9d311-a5c5-4776-1e81-a888de8a9be6",
     "name": "Revolution Indian Death Lock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "22",
@@ -1232,6 +1242,7 @@
   {
     "id": "84723c32-6161-927e-1d5d-fbb55f627601",
     "name": "Revolution Jeff Hardy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1253,6 +1264,7 @@
   {
     "id": "99799742-0c48-6d29-a355-b734893f98a9",
     "name": "Revolution Kane",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1314,6 +1326,7 @@
   {
     "id": "505b1edc-8888-54ca-2315-f23f64f93cc0",
     "name": "Revolution Kelly Kelly's Exposé",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1415,6 +1428,7 @@
   {
     "id": "f72132fc-22a9-0562-0c07-be6ccd33a281",
     "name": "Revolution My Destiny",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -1456,6 +1470,7 @@
   {
     "id": "78a5a536-778d-8d28-41fb-61c7cfc25e0e",
     "name": "Revolution Nobody Messes with The McMahons",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "4",
@@ -1617,6 +1632,7 @@
   {
     "id": "838daeaa-336d-037c-4f5a-767bde5da1ce",
     "name": "Revolution Randy Orton",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1638,6 +1654,7 @@
   {
     "id": "b84e08b0-667c-5fba-7bcd-0aa54cf13e12",
     "name": "Revolution Ring Psychology: Arm",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1659,6 +1676,7 @@
   {
     "id": "df765b14-0ad9-10b5-550d-99b46ca01817",
     "name": "Revolution Ring Psychology: Back",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1680,6 +1698,7 @@
   {
     "id": "1bbd6582-199b-0d76-9ff8-f3ad01ac7305",
     "name": "Revolution Ring Psychology: Chest",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1701,6 +1720,7 @@
   {
     "id": "3b623846-4458-2f0c-9e8e-634f8c9f6162",
     "name": "Revolution Ring Psychology: Head",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1722,6 +1742,7 @@
   {
     "id": "304f7643-6a83-9636-020e-9d6f88aa41eb",
     "name": "Revolution Ring Psychology: Leg",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1743,6 +1764,7 @@
   {
     "id": "20939393-67ad-4c9b-36a3-f8eaaac37e04",
     "name": "Revolution Ring Psychology: Neck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -1924,6 +1946,7 @@
   {
     "id": "030afb2b-0a35-598e-6ce8-cd391eb52d6a",
     "name": "Revolution Sex and Violence",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "13",
@@ -2045,6 +2068,7 @@
   {
     "id": "d9855beb-5578-0df7-5de7-3ef5694928a6",
     "name": "Revolution Spinning Crescent Kick",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "8",
@@ -2166,6 +2190,7 @@
   {
     "id": "09424a72-a1bc-8c0f-6d18-9b0a843c1855",
     "name": "Revolution Take It and Like It",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "0",
@@ -2187,6 +2212,7 @@
   {
     "id": "0e178363-20cc-4c13-8b2f-969f1bcd4630",
     "name": "Revolution Taking It to the Hardcore Level",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "10",
@@ -2228,6 +2254,7 @@
   {
     "id": "9c7aeaa0-017a-5d87-7d17-b017d9620ca4",
     "name": "Revolution The Big Red Monster",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2269,6 +2296,7 @@
   {
     "id": "2fe2cdea-9175-0012-1bc7-5a6358a2581d",
     "name": "Revolution The More The Merrier",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "",
@@ -2330,6 +2358,7 @@
   {
     "id": "6feef5ea-027a-68d0-377b-8d6b55c7819e",
     "name": "Revolution Tiger Bomb",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "18",
@@ -2571,6 +2600,7 @@
   {
     "id": "d1dfea02-4512-1441-548a-0dd0de064f3c",
     "name": "Revolution X-Treme Twist of Fate",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Revolution",
     "Fortitude": "16",

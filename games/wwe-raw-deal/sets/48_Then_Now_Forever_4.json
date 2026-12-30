@@ -22,6 +22,7 @@
   {
     "id": "f80298aa-80a6-458d-a0a5-8fd1b16ff017",
     "name": "A Safe Space",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -43,6 +44,7 @@
   {
     "id": "86fc8f4c-daac-41cf-afbd-f2e9b55a6603",
     "name": "Adrenaline In My Soul",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -104,6 +106,7 @@
   {
     "id": "94e8ee36-d6c9-4659-bd52-9cb94c7b6e65",
     "name": "All-Inclusive Invitational",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -205,6 +208,7 @@
   {
     "id": "a208b5aa-68a6-4292-8016-72057bd0a23b",
     "name": "From the Land of the Rising Sun",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -306,6 +310,7 @@
   {
     "id": "2fbad03b-c8cc-48d3-9ec1-709569faf861",
     "name": "Managed by Slick",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -427,6 +432,7 @@
   {
     "id": "27b233c6-8838-4ff9-adf9-30288d53f579",
     "name": "The Ugandan Giant",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -468,6 +474,7 @@
   {
     "id": "c1c20b32-dae5-41ef-a1d7-af160be5a808",
     "name": "Wrestling Has More Than One Royal Family",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

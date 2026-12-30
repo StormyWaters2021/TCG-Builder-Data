@@ -22,6 +22,7 @@
   {
     "id": "bded3fa4-2869-9e0e-2b23-1e05a092719d",
     "name": "#Emmalution",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -43,6 +44,7 @@
   {
     "id": "1fc3bb7b-4505-03c3-6cf9-434b302d8294",
     "name": "#MMMGorgeous",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -344,6 +346,7 @@
   {
     "id": "884fb6b1-1b0b-0591-5106-f346dc485882",
     "name": "Asuka's Cross-Arm Breaker",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "25",
@@ -385,6 +388,7 @@
   {
     "id": "907dfab6-1a6c-3d83-22e4-12e0d58e2d74",
     "name": "Asuka's Furisode and Mask",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -466,6 +470,7 @@
   {
     "id": "6e3d6d8e-8192-039b-7587-45a45f49912c",
     "name": "Backed by Apollo Crews",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -487,6 +492,7 @@
   {
     "id": "aca2f85e-392b-0e39-11a1-aa0096b40ad9",
     "name": "Backed by Blue Pants",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -548,6 +554,7 @@
   {
     "id": "488b01c5-78d1-76a9-0fba-3cb83eab1402",
     "name": "Balor's Intimidating Visage",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -629,6 +636,7 @@
   {
     "id": "87ec8a25-4ce9-4ec0-5eb8-f4a79b6c0f20",
     "name": "Believe the Hype",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -650,6 +658,7 @@
   {
     "id": "28678c9f-3f07-a56b-6cf2-1097c8cb60da",
     "name": "Big Red",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -731,6 +740,7 @@
   {
     "id": "692027ac-9b54-19f5-3b8f-014bf9516c42",
     "name": "Bludgeon Brothers",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -912,6 +922,7 @@
   {
     "id": "cf82106b-4cbc-4f21-5bcf-0fdfb7795362",
     "name": "Broken Skull Ranch",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -933,6 +944,7 @@
   {
     "id": "cf4836c7-0b29-93b4-01a5-6b36230b9734",
     "name": "Burn It Down!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -954,6 +966,7 @@
   {
     "id": "3214f8f6-5793-9b09-9d6b-320b587b8113",
     "name": "Catch Your Breath",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1055,6 +1068,7 @@
   {
     "id": "3c690bfa-9af9-9b45-6bc7-f2fc06263bef",
     "name": "Corey Graves: Savior of Misbehavior",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1236,6 +1250,7 @@
   {
     "id": "9fcd7771-9d53-a420-3838-5f8732464bbb",
     "name": "Elite Wrestling Ability",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1297,6 +1312,7 @@
   {
     "id": "c7ba20ea-2577-652e-19ff-5f6f81bd4cc4",
     "name": "Emma's Amazing Dance Moves",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -1458,6 +1474,7 @@
   {
     "id": "b5e203c7-49f8-95bb-6a67-65757e83754d",
     "name": "Five Feet of Fury",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1499,6 +1516,7 @@
   {
     "id": "fe7b1b4f-0fd7-927f-0b29-e58901ae37e1",
     "name": "Funaki: WWE #1 Japanese Commentator",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1540,6 +1558,7 @@
   {
     "id": "20235f9d-734e-35ed-a407-7195b6516d36",
     "name": "Gather Around, Everyone and Witness the Debonair Devastation of Such Exquisite Sophistication!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1581,6 +1600,7 @@
   {
     "id": "482fa991-5fb0-327f-002e-19755096468d",
     "name": "Get Away From Me, Uggo!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
@@ -1842,6 +1862,7 @@
   {
     "id": "feb9426f-735f-2abe-39ff-2bd4c5501c97",
     "name": "I Don't GET Hyped...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1863,6 +1884,7 @@
   {
     "id": "15053efa-7c49-0b52-7e2a-58d47a7a9887",
     "name": "I STAY Hyped!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -1944,6 +1966,8 @@
   {
     "id": "3afd502a-a46e-7595-3836-6d0303f300af",
     "name": "JJ's Running Shoulder Tackle",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
     "Damage": "10",
@@ -1964,6 +1988,7 @@
   {
     "id": "bba9b870-6dec-15d2-722c-72effaf56e87",
     "name": "Joe's Gonna Kill You!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2045,6 +2070,7 @@
   {
     "id": "edd3b809-65d7-a230-5ea4-20f958fa76cc",
     "name": "kNOw More Bo!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2126,6 +2152,7 @@
   {
     "id": "1326ac43-26c9-9e73-619d-05b590d55d48",
     "name": "Little Miss Bliss",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -2467,6 +2494,7 @@
   {
     "id": "cd209408-6a71-8c11-a222-12c6f9d16be5",
     "name": "Nobody Is Ready For Asuka!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2508,6 +2536,7 @@
   {
     "id": "eb33a856-69d8-671b-4f30-d969acec5a83",
     "name": "NXT North American Championship Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2529,6 +2558,7 @@
   {
     "id": "7d37c585-6329-993b-071a-eb316afa08c7",
     "name": "NXT Tag Team Title Belts",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2550,6 +2580,7 @@
   {
     "id": "0695c909-4dbc-5a3b-6218-01d9dce53dcf",
     "name": "NXT Women's Championship Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -2571,6 +2602,7 @@
   {
     "id": "f3c49043-12ab-15a0-73b9-f9e8942169ac",
     "name": "NXT's Swiss Sensation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2672,6 +2704,7 @@
   {
     "id": "ca026506-513c-9d25-7bfa-92fe70ed1332",
     "name": "Prince Pretty's Ugly Temper",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2853,6 +2886,7 @@
   {
     "id": "5832eb4a-9325-495e-7936-cd0ea77f7d5a",
     "name": "Revolution Ruling From the Commissioner",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2974,6 +3008,7 @@
   {
     "id": "d7d13fce-47b1-3f86-8f72-249d9a1c9d5f",
     "name": "Sling Blade",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -2995,6 +3030,7 @@
   {
     "id": "73bad03f-10aa-56ea-1769-58c60a1e6f57",
     "name": "So Bring It On!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -3276,6 +3312,7 @@
   {
     "id": "f48c73b3-6186-331d-6b71-4e2271cb9ce1",
     "name": "The All Mighty",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3297,6 +3334,7 @@
   {
     "id": "f7d812f7-5d78-0b99-0029-44582e345d5a",
     "name": "The Alpha of NXT",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -3318,6 +3356,7 @@
   {
     "id": "04cd8fe2-7103-901e-03e1-b53a7bfa7326",
     "name": "The Arrival of Adrian Neville",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -3339,6 +3378,7 @@
   {
     "id": "6a6df27b-3168-a70b-5785-5ae5b0257c9c",
     "name": "The Artist Known as Shinsuke Nakamura",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3480,6 +3520,7 @@
   {
     "id": "a63bf1b9-70a3-7b01-0580-526c6a703106",
     "name": "The Dawn of the Altitude Era",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3561,6 +3602,7 @@
   {
     "id": "bbcf0a39-6ead-57ee-0d76-9a8250a84e84",
     "name": "The Fairy Tale Is Over",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3602,6 +3644,7 @@
   {
     "id": "6d4de720-9206-2b6c-4968-2147ee894bcc",
     "name": "The First-Ever Two-Time NXT Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "11",
@@ -3763,6 +3806,7 @@
   {
     "id": "fff52122-77d1-9699-2ff1-02a979c4040a",
     "name": "The Lone Wolf",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3804,6 +3848,7 @@
   {
     "id": "a802d34b-95ff-a731-0c8f-4f2a229b6466",
     "name": "The Modern-Day Maharaja",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3825,6 +3870,7 @@
   {
     "id": "85942b1b-845e-463d-27c3-d77eb2e6a110",
     "name": "The New Sensation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3846,6 +3892,7 @@
   {
     "id": "c92fbcd7-277b-5867-8c44-4306e0514d4b",
     "name": "The NXT Arena, Full Sail University",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3887,6 +3934,7 @@
   {
     "id": "521932bf-1a44-6055-15d0-055a72170d88",
     "name": "The Real Emma",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -3928,6 +3976,7 @@
   {
     "id": "9d0f8f5c-6d1a-5429-1dc8-576f1d6e7ac2",
     "name": "The Right Hand of Destruction",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3969,6 +4018,7 @@
   {
     "id": "e139fbc7-2d9f-2272-2547-7adaca5a14ab",
     "name": "The Second-Ever Two-Time NXT Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -4130,6 +4180,7 @@
   {
     "id": "397e7e7e-2fee-5edd-513d-fb98ce1b521c",
     "name": "Titus Worldwide",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4311,6 +4362,7 @@
   {
     "id": "b8861930-5d31-5b43-0fdb-4c8402292e64",
     "name": "Wasteland Shoulder Tackles",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -4332,6 +4384,7 @@
   {
     "id": "3b87e754-3af1-15b3-8904-6e1d73df3449",
     "name": "Welcome to the Wasteland",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4433,6 +4486,7 @@
   {
     "id": "55068802-1a76-1c05-a6d0-480ab4f11648",
     "name": "You Just Have To Bo-Lieve!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

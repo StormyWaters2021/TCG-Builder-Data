@@ -82,6 +82,7 @@
   {
     "id": "24aaf85f-a901-4671-a7a4-770a41cbc79d",
     "name": "Mockamania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -103,6 +104,7 @@
   {
     "id": "772a1ab2-9070-4489-885e-a7a141f337f0",
     "name": "Mr. Wonderful",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -224,6 +226,7 @@
   {
     "id": "23c87a89-4d19-4512-860a-b6330d0584c4",
     "name": "Toughest Woman in Wrestling",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

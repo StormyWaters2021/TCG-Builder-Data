@@ -162,6 +162,7 @@
   {
     "id": "55322a68-997e-4ac1-85cb-d9eebbc71845",
     "name": "Bring It To The Floor",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -203,6 +204,7 @@
   {
     "id": "91a5b8a1-33db-4e27-891b-fbbbe53221a2",
     "name": "Bro! Bro! Bro! Bro!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -324,6 +326,7 @@
   {
     "id": "7440c7d1-d969-4fdf-adbc-54512bacb6ac",
     "name": "Comrade of the Red Army",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -705,6 +708,7 @@
   {
     "id": "64524f5c-b35d-43f1-9b04-594a048aa304",
     "name": "Mella I$ Money",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -786,6 +790,7 @@
   {
     "id": "35f87d7a-dc70-4d39-909b-d3ada5ce8f80",
     "name": "Moustache Mountain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -887,6 +892,7 @@
   {
     "id": "82bfd74a-6346-44d6-8517-a5ba7ba89d2e",
     "name": "Pretty Mean Sisters",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "3",
@@ -908,6 +914,7 @@
   {
     "id": "f54124be-896b-48b2-a3bb-6489b8e3d372",
     "name": "Princess of Staten Island",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1109,6 +1116,7 @@
   {
     "id": "86e3c585-7255-47d2-9dc4-ab533e5e6473",
     "name": "Split Leg Drop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "2",
@@ -1190,6 +1198,7 @@
   {
     "id": "7ded3182-bf34-458b-9c4a-8f3753aba01c",
     "name": "Sustainable Eco-Friendly WWE Championship Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "",
@@ -1251,6 +1260,7 @@
   {
     "id": "b895a364-4a0a-471b-bae1-00aa2bfb5a63",
     "name": "The Deck is Stacked Against Me!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1312,6 +1322,7 @@
   {
     "id": "97b17d0c-30f1-4a2e-9a61-92d21973d063",
     "name": "The First-Ever NXT UK Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "19",
@@ -1353,6 +1364,7 @@
   {
     "id": "92be5092-0ac2-4e9a-8b46-04cde0505209",
     "name": "The Head of the Table",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1434,6 +1446,7 @@
   {
     "id": "1e655d2b-3aaf-4dee-9fa9-3677ad0c2190",
     "name": "The One and Only",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -1515,6 +1528,7 @@
   {
     "id": "1f20f607-6c59-4ecc-bed4-5abc39f1a390",
     "name": "The Stallion Battalion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1576,6 +1590,7 @@
   {
     "id": "483ec612-9574-48dc-a544-d8cc238e6df7",
     "name": "Third Generation Luchador",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1677,6 +1692,7 @@
   {
     "id": "41305f78-5100-404c-b5d2-6eaea2725559",
     "name": "UNBESIEGBAR",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

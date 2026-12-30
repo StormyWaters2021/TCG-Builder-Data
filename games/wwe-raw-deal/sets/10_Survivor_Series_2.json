@@ -82,6 +82,7 @@
   {
     "id": "d846a112-3572-67b9-846f-f34556ec11db",
     "name": "Split Personalities Have Benefits",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",

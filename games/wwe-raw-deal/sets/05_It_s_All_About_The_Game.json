@@ -42,6 +42,7 @@
   {
     "id": "d77b1768-3493-5251-94f0-6c5f97bd1d12",
     "name": "And That's the Bottom Line ...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "18",
@@ -63,6 +64,7 @@
   {
     "id": "8b220918-1525-018b-5b3b-47a1b7bb5a11",
     "name": "Backed by Mr. McMahon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -124,6 +126,7 @@
   {
     "id": "86f53d83-4639-4274-8d2e-5be9f7c81bb3",
     "name": "Calling You Out",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -225,6 +228,7 @@
   {
     "id": "5147c4f2-47f5-7ace-86e2-30d6b02b1f6c",
     "name": "Debilitating Injury: Arm/Elbow",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -246,6 +250,7 @@
   {
     "id": "40f750f3-a607-177f-90b0-16b50bb43344",
     "name": "Debilitating Injury: Knee/Leg",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "18",

@@ -2,6 +2,7 @@
   {
     "id": "aeeafa40-6452-8b29-11c6-4302013379eb",
     "name": "2004 Diva Search Winner",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -203,6 +204,7 @@
   {
     "id": "6d92d674-0659-35b3-9411-0419c6cf66a0",
     "name": "Baby Carriage",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -264,6 +266,7 @@
   {
     "id": "d48eda03-43f0-a4c8-789b-2714f55f337f",
     "name": "Backstage Shenanigans",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -285,6 +288,7 @@
   {
     "id": "1c2b4f61-0297-8987-7aeb-95459eff9e16",
     "name": "Bagpipe Introduction",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -406,6 +410,7 @@
   {
     "id": "708922fc-9eb2-18c9-5e51-96334b262108",
     "name": "Big Show's F5",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -427,6 +432,7 @@
   {
     "id": "ecdd1b73-0e99-1890-20d5-bb3b11c78c58",
     "name": "Blindsided Precision",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -768,6 +774,7 @@
   {
     "id": "e641616c-2fcd-5b26-9ae5-8fb634a18b2b",
     "name": "Disasterpiece",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -809,6 +816,7 @@
   {
     "id": "e792809b-67c0-643e-41d5-fbbf3cba6745",
     "name": "Educated Hands",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -850,6 +858,7 @@
   {
     "id": "508bc90d-879f-47aa-2bc8-908a5efd1e78",
     "name": "Eviscerated by Viscera",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -871,6 +880,7 @@
   {
     "id": "bcd82f93-1295-45b0-8a7c-6b06f2d71c9f",
     "name": "Fans Love an Underdog",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1052,6 +1062,7 @@
   {
     "id": "b4390ab1-3fe4-0a39-458e-f063287b21bc",
     "name": "Frankie Takes Ho-llywood",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1133,6 +1144,7 @@
   {
     "id": "f602f974-2bef-7264-0e7a-bd55095170f3",
     "name": "Gentlemen's Establishment",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1274,6 +1286,7 @@
   {
     "id": "5667289f-9441-54ee-5614-72c23b0f586e",
     "name": "Hardcore Originator of ECW",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1315,6 +1328,7 @@
   {
     "id": "38982648-2201-2e9d-5b06-95e95b442650",
     "name": "Haterade",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1396,6 +1410,7 @@
   {
     "id": "70e235c1-5136-6a7b-1c1f-a6bec0b87a7a",
     "name": "Hello, Ladies!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1437,6 +1452,7 @@
   {
     "id": "7dbb3c0d-8374-6bd6-56bf-17e1022ba057",
     "name": "Here Comes the Money!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1458,6 +1474,7 @@
   {
     "id": "12372dc8-2a25-7970-018d-fe2c43a13c09",
     "name": "Here I Stand: The Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1539,6 +1556,7 @@
   {
     "id": "18ebe757-1ecf-25e9-0493-2d3238e52c8a",
     "name": "I am a Real American",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1560,6 +1578,7 @@
   {
     "id": "aab6d46b-5228-93c3-6b7f-2c21f3565cfb",
     "name": "I'm Just Hitting My Stride",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -1601,6 +1620,7 @@
   {
     "id": "5b43a0ac-7e20-6a41-62f8-f004c3e38073",
     "name": "In This Ring, I Just Might Be...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -1642,6 +1662,7 @@
   {
     "id": "53e9f587-8fe1-2ff4-6e3f-e2c9a2357844",
     "name": "Inferno Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1663,6 +1684,7 @@
   {
     "id": "121b8b1f-362e-3959-7c67-adedb4788fec",
     "name": "Introduce Your Brain to Your Mouth...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -1944,6 +1966,7 @@
   {
     "id": "ea5def7b-0ce7-0646-07aa-4682f9c44e0f",
     "name": "Managed by Melina",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1965,6 +1988,7 @@
   {
     "id": "1bc40796-38bb-00a2-3214-11c84d5a58ff",
     "name": "Managed by Stacy Keibler",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1986,6 +2010,7 @@
   {
     "id": "30e69002-72a7-6f02-4ef1-26fa9da024d0",
     "name": "Managed by Tyson Tomko",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2047,6 +2072,7 @@
   {
     "id": "b8190e22-217a-0641-6d40-ca2f1f9f2550",
     "name": "McMahon-us Interrupt-us",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2228,6 +2254,7 @@
   {
     "id": "e91dc6b2-5db6-3b0d-4053-13868b3b767e",
     "name": "Not In Front of the Kids!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2269,6 +2296,7 @@
   {
     "id": "9f73110a-6445-8d23-8e36-c6bae00840b4",
     "name": "One More Time - One Last Chance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -2290,6 +2318,7 @@
   {
     "id": "6ea59e9b-13f9-93aa-40ea-e80f1dc35a4e",
     "name": "Orlando Jordan: Chief of Staff",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2371,6 +2400,7 @@
   {
     "id": "8de0f3fa-1ff2-4935-160a-f408fb484bde",
     "name": "Piper's Pit",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2472,6 +2502,7 @@
   {
     "id": "2992c71a-0835-a211-928c-8eda530c6cd5",
     "name": "Pyrotechnic Volley",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2513,6 +2544,7 @@
   {
     "id": "6493ce6a-a45b-a29f-56e1-7b2d4232286d",
     "name": "Restricted Use in This Area",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2554,6 +2586,7 @@
   {
     "id": "d6135ec8-6402-0fc4-83bc-9a0dd51480dd",
     "name": "Rochester, New York",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3135,6 +3168,7 @@
   {
     "id": "981070f7-3066-78be-842c-8f7ba71f4c11",
     "name": "Temecula, California",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3236,6 +3270,7 @@
   {
     "id": "e34af00b-3633-5528-5f6c-9ff36c59a7c5",
     "name": "The Destroyer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3257,6 +3292,7 @@
   {
     "id": "4186b549-3aeb-764a-9355-69044c4a5d0a",
     "name": "The GM of Stevie Night Heat",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3278,6 +3314,7 @@
   {
     "id": "54e84794-7b2f-a043-840d-66ef48c31523",
     "name": "The Hidden Dragon: Balance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3299,6 +3336,7 @@
   {
     "id": "b1a8cb8b-9fc1-6052-2c07-1a367fe92971",
     "name": "The Hurri-Friends' Armory",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3360,6 +3398,7 @@
   {
     "id": "9ffc89d3-4bed-6ade-62e5-0e2532372a87",
     "name": "The Kurt Angle Invitational",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3421,6 +3460,7 @@
   {
     "id": "6b665f0e-2337-504c-50d1-8dc63d73703d",
     "name": "The Old Switcheroo",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3442,6 +3482,7 @@
   {
     "id": "664db659-4a06-343a-2943-13e313581460",
     "name": "The Power of the Punch",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3483,6 +3524,7 @@
   {
     "id": "dab810ec-12e1-7715-5e3a-d49f41b82048",
     "name": "The Super Storm Front",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -3544,6 +3586,7 @@
   {
     "id": "b8824792-6a9e-7c57-83a0-062d39ca5090",
     "name": "This Is Just the Beginning",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3645,6 +3688,7 @@
   {
     "id": "ecb2d230-120a-3d4a-8dab-421693e31f9b",
     "name": "Trash Talkin' Interview",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3766,6 +3810,7 @@
   {
     "id": "e6e21321-7576-85bd-51a8-3d28091768f5",
     "name": "When You Run the Show, You Make the Rules",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -3807,6 +3852,7 @@
   {
     "id": "ce96d32e-3eec-78bb-74db-00fb62754f63",
     "name": "Who's Cooler than Michelle McCool?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3888,6 +3934,7 @@
   {
     "id": "cabde256-04d1-552b-6818-7834537191c5",
     "name": "WWE Divas Rule!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -3909,6 +3956,7 @@
   {
     "id": "6bd6ce8d-7fef-807f-8e33-ecafdec52d30",
     "name": "WWE Divas: The Next Generation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3930,6 +3978,7 @@
   {
     "id": "2621d8ad-0e49-5a34-31ee-ea08f42620a1",
     "name": "You Can't Spell 'Funaki' Without F-U-N",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3971,6 +4020,7 @@
   {
     "id": "a7b767ea-4151-212c-34f6-8b4a497f94c6",
     "name": "You Knew It Would End This Way...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",

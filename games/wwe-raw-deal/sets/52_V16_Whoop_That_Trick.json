@@ -2,6 +2,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7196",
     "name": "A Fully Loaded Arsenal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -69,6 +70,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7208",
     "name": "Art Comes From Joy and Pain...But Mostly Pain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -92,6 +94,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7129",
     "name": "Aus-zilla",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "7",
@@ -159,6 +162,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7138",
     "name": "Backed by The Secret Hervice",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -182,6 +186,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7201",
     "name": "Backlash!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -535,6 +540,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7127",
     "name": "Colossal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -558,6 +564,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7197",
     "name": "Creating a Backlash",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -735,6 +742,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7200",
     "name": "Empty Your Mind",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "70",
@@ -758,6 +766,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7199",
     "name": "Everybody Talks Too Much",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -847,6 +856,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7207",
     "name": "From Under the Ring",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -914,6 +924,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7140",
     "name": "Get Your Hands Off Me!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1113,6 +1124,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7151",
     "name": "I Am The Mountain You Cannot Climb",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -1158,6 +1170,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7139",
     "name": "I'm a Hot Mess",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1203,6 +1216,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7104",
     "name": "I'm in the Business of Taking Hope Away",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -1424,6 +1438,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7162",
     "name": "La Primera",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1557,6 +1572,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7220",
     "name": "Master of Puppets",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1602,6 +1618,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7188",
     "name": "Now Let's Talk About It",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -1669,6 +1686,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7150",
     "name": "Oba's Strut to the Ring",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1824,6 +1842,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7174",
     "name": "Samoan Nightmare",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1847,6 +1866,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7219",
     "name": "Shatter",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2046,6 +2066,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7103",
     "name": "Symphony No. 9",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2091,6 +2112,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7187",
     "name": "The Anointed One",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -2158,6 +2180,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7163",
     "name": "The First NXT Women's Double Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -2203,6 +2226,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7141",
     "name": "The Green Regime",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -2270,6 +2294,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7198",
     "name": "The Road to 'Mania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2381,6 +2406,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7128",
     "name": "The Tribal Thief",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "11",
@@ -2426,6 +2452,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7300",
     "name": "The Vision",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2537,6 +2564,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7303",
     "name": "This is The Way",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -2780,6 +2808,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7186",
     "name": "Whoop That Trick!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2847,6 +2876,7 @@
   {
     "id": "52889ee7-12a1-4aed-86f7-5d7757af7175",
     "name": "You Ain't Godzilla or King Kong, Cuz I'm BOTH!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",

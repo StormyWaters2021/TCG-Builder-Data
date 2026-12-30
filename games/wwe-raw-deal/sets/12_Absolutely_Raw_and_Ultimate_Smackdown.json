@@ -22,6 +22,7 @@
   {
     "id": "856f89c9-3bfd-067a-6520-8fb4dd371d4b",
     "name": "Banned from Ringside",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -103,6 +104,7 @@
   {
     "id": "35351420-3a15-a034-48f0-70b0cdd938c0",
     "name": "Elimination Chamber",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -164,6 +166,7 @@
   {
     "id": "35204325-0147-83cf-1827-59681aad008f",
     "name": "Get Off My Program!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -205,6 +208,7 @@
   {
     "id": "4c61fc2f-0ebe-4165-01dd-ca9b58a59852",
     "name": "Hitting the G-Spot",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -226,6 +230,7 @@
   {
     "id": "49c74adf-95e4-9b5d-9386-fbc57da35795",
     "name": "Layin' the Smacketh Down!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -287,6 +292,7 @@
   {
     "id": "8d72ea48-723e-17d9-85a4-970b32a81692",
     "name": "Raw Deal!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -448,6 +454,7 @@
   {
     "id": "f9602ef7-4466-3d40-76b4-5393abf79b7b",
     "name": "There Can Only Be One Dominant Female in WWE",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "9",
@@ -489,6 +496,7 @@
   {
     "id": "096fffc3-0737-0041-4559-a18d855f782d",
     "name": "Undermine the Competition",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -510,6 +518,7 @@
   {
     "id": "e16a7597-57df-98f2-6aef-7df47a266733",
     "name": "Vince McMahon Interferes!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

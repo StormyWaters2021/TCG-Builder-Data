@@ -162,6 +162,7 @@
   {
     "id": "1ca2103d-749e-6a83-5e0a-b37bf9fd7627",
     "name": "Backstage Ambush Attempt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -203,6 +204,7 @@
   {
     "id": "3c26be19-568d-6be3-9203-2bed26c32c3e",
     "name": "Beer, Cards, and More Beer",
+    "Orientation": "Horizontal",
     "Format": "Classic",
     "Fortitude": "25",
     "Damage": "0",
@@ -344,6 +346,7 @@
   {
     "id": "bbc5ba8c-20c3-5faf-0d87-73c59ea43ea6",
     "name": "Born of Hellfire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -465,6 +468,7 @@
   {
     "id": "69d5ad94-5360-67d3-7f52-2d58a6895dc4",
     "name": "Censorship Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -486,6 +490,7 @@
   {
     "id": "d41fb5ff-8ac9-6218-0bf7-adbd0aaa610b",
     "name": "Cerebral Assassin",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -507,6 +512,7 @@
   {
     "id": "0c4a3e13-8137-256c-2881-037c7d0e5087",
     "name": "Chicago Street Fight",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -628,6 +634,7 @@
   {
     "id": "993b5393-8109-9cf2-8b54-59385d470830",
     "name": "Debilitating Injury: Concussion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -669,6 +676,7 @@
   {
     "id": "3d798656-73f3-491a-174e-d074be883b34",
     "name": "Duchess of Queensbury Rules",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -690,6 +698,7 @@
   {
     "id": "968bc3d6-0c54-803c-834b-65c92bb06328",
     "name": "Dudley Dog",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -771,6 +780,7 @@
   {
     "id": "157ea398-7324-76e4-2d9c-4e2657e51408",
     "name": "Fan Appreciation Day!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -832,6 +842,7 @@
   {
     "id": "ca37f65f-5b2f-13f3-0e6b-8bc56afe9ad5",
     "name": "First to Tap Out Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -913,6 +924,7 @@
   {
     "id": "8ad14c40-7a44-7b69-7b05-13faa6b17ccf",
     "name": "Foley is Good!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -954,6 +966,7 @@
   {
     "id": "8f82a862-218f-3c0d-3155-f20e579f5e3e",
     "name": "Fortitude Surge",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -975,6 +988,7 @@
   {
     "id": "318bd947-6a15-48be-7c4a-7b5af1d59822",
     "name": "Four Corners Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1096,6 +1110,7 @@
   {
     "id": "0a143543-526f-266e-6c4d-28c8954f18cf",
     "name": "Greetings from Dudleyville, U.S.A.",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1157,6 +1172,7 @@
   {
     "id": "f534d6e4-8b3e-a729-70ba-8b27769b3ad4",
     "name": "Handicap Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1178,6 +1194,7 @@
   {
     "id": "0b8e8ce7-4567-47e6-3664-aafdfaa5911b",
     "name": "Happy You're Here, Happier You're Gone",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1199,6 +1216,7 @@
   {
     "id": "dd01cc71-6b37-9ef8-5f34-cb330d055e21",
     "name": "Hell in a Cell Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1220,6 +1238,7 @@
   {
     "id": "dd7f5263-2daf-a5b1-2eae-f203dc1b03b3",
     "name": "Here Comes the Money!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1301,6 +1320,7 @@
   {
     "id": "6e82b050-9151-4419-388c-d6dc37ba51fc",
     "name": "Indian Strap Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1542,6 +1562,7 @@
   {
     "id": "93b84c1b-185e-8b32-153e-cc66d2439825",
     "name": "Live for the Moment",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1623,6 +1644,7 @@
   {
     "id": "15d3689d-490f-76a3-a447-bcf653ca6a16",
     "name": "No Disqualification Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1664,6 +1686,7 @@
   {
     "id": "4719bacd-97c9-5c7c-a4d0-2d8215924865",
     "name": "Not Done with Any Flair",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1725,6 +1748,7 @@
   {
     "id": "0fa60a40-17cb-2ff7-2b02-2e73190768e3",
     "name": "Over the Barricade",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1746,6 +1770,7 @@
   {
     "id": "fc37a4cb-9f8f-2cb5-0f74-eb17b7a92bd0",
     "name": "Over the Top Rope",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1787,6 +1812,7 @@
   {
     "id": "04bc8f7c-79c8-9c81-3efd-9b59f7d14aba",
     "name": "Personal Appearance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1828,6 +1854,7 @@
   {
     "id": "3e6d40d8-31e3-21e1-68b3-cc9ade9a7b3c",
     "name": "Product Endorsements",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1909,6 +1936,7 @@
   {
     "id": "b6530383-85ea-0e3d-46a0-c22102931d0e",
     "name": "R - V - D",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1990,6 +2018,7 @@
   {
     "id": "a3c84a63-1072-850b-0237-f459340b6efb",
     "name": "Remove Corner Turnbuckle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -2111,6 +2140,7 @@
   {
     "id": "ef36ae4a-9755-7b6d-5c0a-2fc44ddf9ca2",
     "name": "Second Wind",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -2132,6 +2162,7 @@
   {
     "id": "855f6f2d-44fb-7e60-0a2a-92d90c0978e2",
     "name": "Shades of the Great One",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2193,6 +2224,7 @@
   {
     "id": "1c364e0a-628e-4b6f-83c0-71cf1b8f0c5f",
     "name": "Signed Contract with Linda McMahon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2214,6 +2246,7 @@
   {
     "id": "11c4e6b8-94af-43e2-0925-c80d1b366f3f",
     "name": "Slandered Online",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2235,6 +2268,7 @@
   {
     "id": "c831eb85-1442-92fd-88a6-939fe1bf4a3d",
     "name": "Snubbed by the Fans",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2276,6 +2310,7 @@
   {
     "id": "8a38377d-85bf-872b-586d-d51cc78b339e",
     "name": "Spinnerooni",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "13",
@@ -2417,6 +2452,7 @@
   {
     "id": "20c3b40d-1773-5b42-3f5a-62de130e4bf5",
     "name": "Superior Training",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2438,6 +2474,7 @@
   {
     "id": "a912ee88-1731-42fc-0187-4fbdea16a70b",
     "name": "Sustained Damage",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2479,6 +2516,7 @@
   {
     "id": "2067d16c-3a9c-430c-6de8-4e121f061a58",
     "name": "Test of Strength",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "8",
@@ -2520,6 +2558,7 @@
   {
     "id": "731131df-2b93-4865-9f04-9634f3823dc7",
     "name": "TLC Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2581,6 +2620,7 @@
   {
     "id": "944a0bce-10fa-404d-055e-a714e2f56647",
     "name": "Touch Turnbuckle #1",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2602,6 +2642,7 @@
   {
     "id": "d6451d4d-4393-4b67-371d-3c72b9547f54",
     "name": "Touch Turnbuckle #2",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -2623,6 +2664,7 @@
   {
     "id": "d3dc8fac-41e2-9950-8f9a-57d0c5630a26",
     "name": "Touch Turnbuckle #3",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "8",
@@ -2644,6 +2686,7 @@
   {
     "id": "d6560afd-3dfd-42a1-1978-fe6249dc3b07",
     "name": "Touch Turnbuckle #4",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -2665,6 +2708,7 @@
   {
     "id": "e19172f5-8cc8-74fe-6e2d-c55816eb0970",
     "name": "Tough Enough!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -2766,6 +2810,7 @@
   {
     "id": "2dad825f-32de-4885-4a42-d27c874105b3",
     "name": "Van Daminator",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "14",
@@ -2807,6 +2852,7 @@
   {
     "id": "89f726ec-9768-2fbc-9304-0fee5e0a9300",
     "name": "Wellllllllllll!!!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2848,6 +2894,7 @@
   {
     "id": "49ad299c-1ab4-871a-2eaf-335f01cf8113",
     "name": "What???",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2929,6 +2976,7 @@
   {
     "id": "3ecf950f-375a-6def-1496-2948c68a6b70",
     "name": "Would You Please ... Shut the Hell Up!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2970,6 +3018,7 @@
   {
     "id": "4beddbf8-946f-4234-9d04-d630dac46b65",
     "name": "X-treme Thong",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -2991,6 +3040,7 @@
   {
     "id": "596c236e-736d-4d6b-a62f-2f5485035cb8",
     "name": "You Think You Know Me?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3012,6 +3062,7 @@
   {
     "id": "246ca187-9cfe-9e53-3cc9-e97f2bfc5453",
     "name": "You Will Respect Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3033,6 +3084,7 @@
   {
     "id": "0b3928eb-732c-761e-34fa-62218c63456c",
     "name": "Último Rechazo!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

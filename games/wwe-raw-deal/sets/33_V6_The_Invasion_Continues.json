@@ -42,6 +42,7 @@
   {
     "id": "5f497dc7-352f-14cd-2a73-03626f127427",
     "name": "Accompanied by Beulah McGillicutty",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -223,6 +224,7 @@
   {
     "id": "e0d5b54c-4579-85ee-79e8-cf3a145d3d41",
     "name": "Banned from Ringside",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -244,6 +246,7 @@
   {
     "id": "8045c1d6-4a02-53d5-0d50-dcb1759a727b",
     "name": "Beer Can Smashing Entrance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -325,6 +328,7 @@
   {
     "id": "26a90f0a-2341-7f81-0898-e08068bb41ca",
     "name": "Big Sexy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -526,6 +530,7 @@
   {
     "id": "9a63333c-9888-0e5f-a105-58452deca444",
     "name": "Crucifix Roll-Up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "40",
@@ -607,6 +612,7 @@
   {
     "id": "2038d3c0-56a9-98f0-3a3f-17aa6039737a",
     "name": "Double J's Patented Guitar Shot",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "40",
@@ -808,6 +814,7 @@
   {
     "id": "c6ffc248-6edd-813a-5216-4f041c9f5104",
     "name": "Goldberg's Awesome Pyro",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -889,6 +896,7 @@
   {
     "id": "db823b8f-9540-1abe-6d19-f2e6cdc391fe",
     "name": "Hey Yo!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -970,6 +978,7 @@
   {
     "id": "affd8aa9-5e74-70e4-585d-f552a26b6cc9",
     "name": "It's Time! It's Time! It's Vader Time!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1151,6 +1160,7 @@
   {
     "id": "8023395b-a4e4-815c-044a-6ed6f8b85552",
     "name": "Managed by Debra",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1172,6 +1182,7 @@
   {
     "id": "61b43f88-6f1d-0c91-7156-bc5ca07b0c00",
     "name": "Managed by Harley Race",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1293,6 +1304,7 @@
   {
     "id": "8ce56b20-18b3-38b7-918b-f15923807e94",
     "name": "One of the Big Boys",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1394,6 +1406,7 @@
   {
     "id": "acda6429-57bd-4b6e-4231-bac946d83400",
     "name": "Ralphus Protection Agency",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1675,6 +1688,7 @@
   {
     "id": "9283b33e-2bfb-44d2-1530-d0efc463147b",
     "name": "Storm's Great Technical Skill",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1736,6 +1750,7 @@
   {
     "id": "51215ae7-2f5a-4786-506b-5f57adcb5707",
     "name": "Suicidal, Homicidal, Genocidal, Death-Defying",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1757,6 +1772,7 @@
   {
     "id": "4da8b242-4770-043a-9713-e9d51ba40408",
     "name": "That's J-E-Double-F J-A-Double-R-E-Double-T!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1778,6 +1794,7 @@
   {
     "id": "b86bf697-19f2-9450-6120-2529cbaa4c0c",
     "name": "The Ambassadors of Extreme",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "14",
@@ -1799,6 +1816,7 @@
   {
     "id": "de118ef0-0603-1553-2a8a-5bac3168968c",
     "name": "The Big Wiggle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1880,6 +1898,7 @@
   {
     "id": "3b7b89da-645c-0523-8951-f98461ee6176",
     "name": "The Heart and Soul of ECW",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -1941,6 +1960,7 @@
   {
     "id": "4bb2a6b7-2190-65d5-4aa0-6c274b20696e",
     "name": "The Man Called Sting!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2002,6 +2022,7 @@
   {
     "id": "7da2ed00-38d3-79f9-2d83-2555651a339b",
     "name": "The Original Beer-Swilling Foul-Mouthed Icon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -2083,6 +2104,7 @@
   {
     "id": "4252a188-3ce7-86c9-1941-577b744ea3aa",
     "name": "The Un-Americans",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2324,6 +2346,7 @@
   {
     "id": "71300400-9463-87a1-77a1-c313a53160b0",
     "name": "We Are In Control!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -2405,6 +2428,7 @@
   {
     "id": "1340e29b-31fe-8d4d-8012-4091910b7cde",
     "name": "Wrestling in the ECW Arena",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

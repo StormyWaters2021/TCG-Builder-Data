@@ -182,6 +182,7 @@
   {
     "id": "ca6a349d-a115-92ee-568e-ff7a23641061",
     "name": "I'll Shoot You Right Between the Eyes!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -203,6 +204,7 @@
   {
     "id": "d57475e9-6c95-143e-88da-3894092098f0",
     "name": "Ice, Ice, Ice... Cold, Cold, Cold...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -224,6 +226,7 @@
   {
     "id": "2e2d84a0-946d-2bed-33b2-50b7c7f44c04",
     "name": "It's Me... It's Me... It's D-D-P",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -245,6 +248,7 @@
   {
     "id": "8824463c-89d1-7156-085d-7ce1052f53da",
     "name": "It's Showtime!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -346,6 +350,7 @@
   {
     "id": "7a89c1f9-7cf2-9280-1e5d-8262048f0942",
     "name": "Managed by Miss Elizabeth",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -367,6 +372,7 @@
   {
     "id": "ee834251-13ab-72e7-0430-291e1daf0cd3",
     "name": "Managed by Sherri Martel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -468,6 +474,7 @@
   {
     "id": "b1b15b51-a627-9f8e-8425-993cd4e20ce3",
     "name": "Piper's Pit",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -549,6 +556,7 @@
   {
     "id": "4bd6913c-503a-33a8-5f49-9da4ab4127f9",
     "name": "Sculpted Like a Statue",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -570,6 +578,7 @@
   {
     "id": "24fd3bd9-a03f-3664-98ef-f97a468466f9",
     "name": "Self High-Five",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -851,6 +860,7 @@
   {
     "id": "1810a0c4-5296-6b7d-148b-0250e719579a",
     "name": "The Steinerline",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -872,6 +882,7 @@
   {
     "id": "4a24deb5-3104-45fc-48f2-a375494e0baf",
     "name": "Time to Pay the Piper",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -893,6 +904,7 @@
   {
     "id": "d9bc8044-5f7a-9827-92b3-af628bb740d7",
     "name": "University of Michigan",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -934,6 +946,7 @@
   {
     "id": "5dab6ede-0806-2612-361c-ed46bedf62a7",
     "name": "Wolfpack Is Back, Causin' Mass Destruction",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -955,6 +968,7 @@
   {
     "id": "fb3da6e5-817b-9da2-42fd-2fe32c485a12",
     "name": "You Might Wind Up in a Body Bag",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "30",

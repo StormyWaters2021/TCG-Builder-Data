@@ -82,6 +82,7 @@
   {
     "id": "55aceee2-385d-2476-0ebf-befa4e367794",
     "name": "12 Rounds",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -123,6 +124,7 @@
   {
     "id": "6d5d5041-658b-1d6b-a1d1-0ecb27764399",
     "name": "5 Questions With the Champ",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -164,6 +166,7 @@
   {
     "id": "3e63f5e4-8019-88c4-3878-75983c111668",
     "name": "A McMahon Family Prayer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -185,6 +188,7 @@
   {
     "id": "a84ff7e5-649c-0a7d-36a2-acf3bd6d4a45",
     "name": "A New Era in WWE",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -246,6 +250,7 @@
   {
     "id": "44ebfe74-5792-7570-656e-968b29470e43",
     "name": "A-List Aggression",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
@@ -267,6 +272,7 @@
   {
     "id": "01cce998-4ded-0fb0-4031-20fa0356188e",
     "name": "Accompanied by Ranjin Singh",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -288,6 +294,7 @@
   {
     "id": "1ad4ab37-3f66-8fa4-46b5-94fdc32d4a77",
     "name": "Again With This Crap?!?!?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -329,6 +336,7 @@
   {
     "id": "5f598c67-0a04-1aa9-457d-018e25ca56be",
     "name": "Allentown, Pennsylvania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -370,6 +378,7 @@
   {
     "id": "4efbd1fa-033e-a352-64d0-bf41cb953305",
     "name": "Are You Ready?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -391,6 +400,7 @@
   {
     "id": "1ef528d9-48b4-7cae-74ba-f8bcfe735960",
     "name": "Armageddon Is Upon Us",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -472,6 +482,7 @@
   {
     "id": "87cf655c-a5a5-78a1-5566-1128484a7420",
     "name": "BASH Down The Walls!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -513,6 +524,7 @@
   {
     "id": "26c406b7-7073-040b-3158-b646fbcda050",
     "name": "Be Jealous",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -534,6 +546,7 @@
   {
     "id": "c1b880bc-4743-3fd0-6580-cf4cc23a55ff",
     "name": "Behind Enemy Lines",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "13",
@@ -655,6 +668,7 @@
   {
     "id": "f49e1e8a-07a4-80c7-a410-588841673eca",
     "name": "Boom! Boom! Boom! The Thunderclap",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -676,6 +690,7 @@
   {
     "id": "52759f69-38e2-0617-0388-3970322c626f",
     "name": "Born Better",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -697,6 +712,7 @@
   {
     "id": "79a0b509-818c-4b74-0ff8-b79f572da39f",
     "name": "Bourne To Fly",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -778,6 +794,7 @@
   {
     "id": "fef72483-6114-7d2f-32dc-5d9610998e8f",
     "name": "Bring On the Brain Barometer!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -879,6 +896,7 @@
   {
     "id": "a21c35d3-3b07-4fa8-1fec-0bb4f2907008",
     "name": "Cheat To Win",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -900,6 +918,7 @@
   {
     "id": "adb876b9-66d9-978a-99bd-c81a9b3f1a50",
     "name": "Cheating Out of a Pinfall",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -941,6 +960,7 @@
   {
     "id": "c3e036c2-9970-96e5-006a-b706e11a35b1",
     "name": "Collegiate Champions",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1002,6 +1022,7 @@
   {
     "id": "afcfec5c-881c-518f-3cf0-9e904f019209",
     "name": "Don't Question the Fire That Burns Inside",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1063,6 +1084,7 @@
   {
     "id": "cfa652b5-5549-9945-8d33-f91d06325046",
     "name": "Double Diva Deception",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1124,6 +1146,7 @@
   {
     "id": "61bf92e2-2b61-56e4-a5bd-f0fc6a8494db",
     "name": "Drawing a Blank",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1265,6 +1288,7 @@
   {
     "id": "92bb0c8f-7845-4de8-5e3b-3c8aeaa96684",
     "name": "Flanked by Arena Security",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1286,6 +1310,7 @@
   {
     "id": "f45fa33f-8ac5-70f4-1ed6-7f90fe441341",
     "name": "Forming a United Front",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1307,6 +1332,7 @@
   {
     "id": "819bbf56-a2ca-8553-4a4e-ebe317e16aad",
     "name": "G is for Gail",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1388,6 +1414,7 @@
   {
     "id": "1dbffffa-a312-3a2c-6c6d-52ca15a6201a",
     "name": "Get Down On Your Knees!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -1429,6 +1456,7 @@
   {
     "id": "dde1f07e-27da-197a-909d-e2d025d72b4f",
     "name": "God-Given Talent",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1450,6 +1478,7 @@
   {
     "id": "fdeca0ba-4fd3-5e51-7165-dc2c1d145db0",
     "name": "Green Bay, Wisconsin",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1591,6 +1620,7 @@
   {
     "id": "ec29b1d3-6ed3-2c27-9a43-392aa4f886af",
     "name": "Hold On! Its Not Time to Show Yet!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1612,6 +1642,7 @@
   {
     "id": "3de8e647-7bf4-a4a6-19a1-86a080b04fcb",
     "name": "I Hear Voices In My Head",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1633,6 +1664,7 @@
   {
     "id": "497725f7-49b2-9906-9c3f-9d27d45d1640",
     "name": "I Know Who Pays My Salary!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1654,6 +1686,7 @@
   {
     "id": "5e46f607-a2fe-902a-62d7-c184b45e24c9",
     "name": "I Want You to Remember Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -1675,6 +1708,7 @@
   {
     "id": "6218683b-6b28-6446-5a77-ef0512740fbe",
     "name": "I'm Always On the Winning Side - MY Side!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1736,6 +1770,7 @@
   {
     "id": "01fa8864-2d11-933c-13ca-07687c63363a",
     "name": "It's the Oldest Ride in the Park, But It Still Has the Longest Line",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1777,6 +1812,7 @@
   {
     "id": "e25221ae-1c83-4c54-3ed5-95dc3dbe07b0",
     "name": "Japanese Flag",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1918,6 +1954,7 @@
   {
     "id": "ee811f00-728c-95b8-5e7c-f9f18b2035af",
     "name": "Khali's Kiss Cam",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -1959,6 +1996,7 @@
   {
     "id": "e5c8dbe7-4be8-6672-2439-279af5eb2bf6",
     "name": "Legendary Offense",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1980,6 +2018,7 @@
   {
     "id": "336c816b-5f84-78d2-61d4-510fab269a32",
     "name": "Let's Check the Honk-a-Meter",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2021,6 +2060,7 @@
   {
     "id": "87e1d87e-1c7b-19bd-a646-cb51de648039",
     "name": "Living the Good Life",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "18",
@@ -2042,6 +2082,7 @@
   {
     "id": "4999a2b5-3cb8-90d8-5b56-326f12718001",
     "name": "Managed by Armando Alejandro Estrada",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2063,6 +2104,7 @@
   {
     "id": "3e8eefdc-8615-41ff-4fda-50d0366c9452",
     "name": "Managed by Daivari",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2084,6 +2126,7 @@
   {
     "id": "bb92e1af-3be6-1234-23c6-23417e5d363c",
     "name": "Managed by Eric Bischoff",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2125,6 +2168,7 @@
   {
     "id": "0ca165d1-33b2-7e6a-5a5a-dc6222852d8b",
     "name": "McMahon's Million Dollar Mania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "1",
@@ -2146,6 +2190,7 @@
   {
     "id": "316f7497-10fa-3594-2e72-48bb7059a174",
     "name": "McMahonism",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2267,6 +2312,7 @@
   {
     "id": "769c5203-4095-1f7c-207d-6776ee45808c",
     "name": "Mouths Writing Checks Bodies Can't Cash",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2368,6 +2414,7 @@
   {
     "id": "a03a1636-a1de-3d03-1c6d-0c85bdec863e",
     "name": "Night of Champions",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2449,6 +2496,7 @@
   {
     "id": "de723dd9-0759-3c22-5c89-feacfcd87f3a",
     "name": "nWo T-Shirt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2510,6 +2558,7 @@
   {
     "id": "146f584b-6e92-0ab8-65c3-b2cffd544cbb",
     "name": "Outsmarting the Competition",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -2551,6 +2600,7 @@
   {
     "id": "ffe7777b-5815-44dc-285e-aa55b54a6bfc",
     "name": "Pimpin' Ain't Easy!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2572,6 +2622,7 @@
   {
     "id": "41ef62b8-77b9-279e-17aa-e345013d710a",
     "name": "Playing Head Games",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2593,6 +2644,7 @@
   {
     "id": "81dfc577-88f8-2728-a44b-d635021012f5",
     "name": "Power - Desire - Results",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -2614,6 +2666,7 @@
   {
     "id": "f68a8a59-0d1f-25f0-8b25-269f5d1f3e0f",
     "name": "Prepare For Takeoff",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2815,6 +2868,7 @@
   {
     "id": "e9605498-60e0-864e-7e53-19a706e776bc",
     "name": "Reinforcements from the DX Army",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "30",
@@ -2856,6 +2910,7 @@
   {
     "id": "0387bb05-0bba-5c86-9441-891ea9e61396",
     "name": "Revolution Angle Lock",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "40",
@@ -2897,6 +2952,7 @@
   {
     "id": "af4fbd58-4e86-0017-5708-8ea21e0f6b97",
     "name": "Revolution Angle's Extreme Wrestling Skill",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2918,6 +2974,7 @@
   {
     "id": "866c3f05-820b-6f26-3905-4796c350785d",
     "name": "Revolution Backed by Kozlov and Jackson",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2959,6 +3016,7 @@
   {
     "id": "65cf502f-a50a-333e-5b3a-84e79d972a97",
     "name": "Revolution Christian",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -2980,6 +3038,7 @@
   {
     "id": "a6f32cc4-6b7d-707b-a2b1-7979291f6f20",
     "name": "Revolution Christian is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3001,6 +3060,7 @@
   {
     "id": "b2a254bc-1509-4b2e-072d-dbdb7d537f58",
     "name": "Revolution Don't Take This A$%-Whuppin' Personally",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3122,6 +3182,7 @@
   {
     "id": "89d4fb98-61a4-8927-4ba5-7f2989c71973",
     "name": "Revolution Kurt Angle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3143,6 +3204,7 @@
   {
     "id": "28aaa6ad-2676-8c66-34a8-7962319f80b2",
     "name": "Revolution Kurt Angle is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3164,6 +3226,7 @@
   {
     "id": "ea087de0-3fdc-40b8-5225-a199037e1912",
     "name": "Revolution Let the Peeps Decide",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "12",
@@ -3285,6 +3348,7 @@
   {
     "id": "9e24654e-53ed-43ba-653d-13e361a114ab",
     "name": "Revolution The Alpha Males of Extreme",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3306,6 +3370,7 @@
   {
     "id": "c716fdbc-0067-832c-8a09-bd96d05c98ff",
     "name": "Revolution The Big Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3367,6 +3432,7 @@
   {
     "id": "1f8472c3-2bec-29f7-5831-a6a7562e9eef",
     "name": "Revolution The Peep Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3428,6 +3494,7 @@
   {
     "id": "f69b9603-2635-8d08-9ad7-56e1d5f58d2f",
     "name": "Revolution Time to Start the Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "8",
@@ -3469,6 +3536,7 @@
   {
     "id": "2474d02a-7171-0b07-270f-cf4b94335a7f",
     "name": "Revolution William Regal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3490,6 +3558,7 @@
   {
     "id": "3b2d2ab8-59f4-5097-072a-44917e022cc1",
     "name": "Revolution William Regal is In My Corner!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3531,6 +3600,7 @@
   {
     "id": "eb897f1f-9880-5a2a-5c76-d0290a1f741a",
     "name": "Revolution You're Drafted",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualRevolution",
     "Fortitude": "",
@@ -3552,6 +3622,7 @@
   {
     "id": "4ac00fb1-0b17-6d42-4ef8-ffb5a6a043dd",
     "name": "Rhyno's Extreme Intensity",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3633,6 +3704,7 @@
   {
     "id": "350e0f9e-1553-6969-944e-f8f00b2aa021",
     "name": "S.O.S. I Hear Them Shouting",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3714,6 +3786,7 @@
   {
     "id": "e97cd971-017b-39b5-7a77-0aa8cf733a6b",
     "name": "Santino's Casa",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3735,6 +3808,7 @@
   {
     "id": "39867544-7528-70f2-2c59-90d48fc959ef",
     "name": "Sculpted Like a Statue",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3776,6 +3850,7 @@
   {
     "id": "f1feba82-206f-39cd-088e-50c725716c6b",
     "name": "Second-Generation Caribbean Cool",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3837,6 +3912,7 @@
   {
     "id": "448042a2-6eea-5c62-2a5d-ae61cceb68fc",
     "name": "Sheriff Austin's Quad Runner",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3858,6 +3934,7 @@
   {
     "id": "62e0e578-8aa1-1089-9e23-267803b82ae9",
     "name": "Simply Priceless",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -3879,6 +3956,7 @@
   {
     "id": "993a2ed9-214e-3fac-a595-7eb332e5686f",
     "name": "Slow-Motion Entrance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4040,6 +4118,7 @@
   {
     "id": "b45373f5-78f5-16b4-8595-7d6c8c3b3f48",
     "name": "That's Not Cool",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -4061,6 +4140,7 @@
   {
     "id": "ef8176cb-0d7f-6339-324a-fed70b4e9294",
     "name": "The Abraham Washington Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4082,6 +4162,7 @@
   {
     "id": "c9da8718-49b2-15bb-1bca-770f02f37e4f",
     "name": "The All-American American",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4123,6 +4204,7 @@
   {
     "id": "da884786-088a-576b-8fe1-6ac3d0027254",
     "name": "The Best Defense is a Good Offense",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4144,6 +4226,7 @@
   {
     "id": "7c2f3e0a-0d71-5836-3457-4aa2736518ba",
     "name": "The Best in the World at What We Do",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4205,6 +4288,7 @@
   {
     "id": "31e9a4f2-34bd-2991-0d8d-6c565afa628a",
     "name": "The Chairman's Powerwalk to the Ring",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4246,6 +4330,7 @@
   {
     "id": "d0c33561-3de9-7d91-898c-b99067cba0f0",
     "name": "The Corn-Fed Colossus",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4267,6 +4352,7 @@
   {
     "id": "be7c038b-2acc-220d-00a7-e407164e9846",
     "name": "The Dirt Sheet",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4388,6 +4474,7 @@
   {
     "id": "e9100b13-69a0-a3be-2b1d-75bfdae773c3",
     "name": "The Glamazon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4569,6 +4656,7 @@
   {
     "id": "5b78c2b2-0be2-a582-0f28-af6806886efb",
     "name": "The Moscow Mauler",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4650,6 +4738,7 @@
   {
     "id": "486e76b6-9d97-3f35-059e-3a1f0767701d",
     "name": "The Price is Raw",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4671,6 +4760,7 @@
   {
     "id": "6b8db9dc-66e5-9215-36a0-39f282594745",
     "name": "The Punjabi Playboy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4732,6 +4822,7 @@
   {
     "id": "4091329b-6c18-84fc-6bcb-7166cb47530c",
     "name": "The Samoan Spike",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "55",
@@ -4773,6 +4864,7 @@
   {
     "id": "3cb48746-1f29-8e22-5706-f1fe64e16285",
     "name": "The Straight-Edge Superstar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4834,6 +4926,7 @@
   {
     "id": "fde932d3-4a15-788d-a5f6-43735bc20222",
     "name": "There Is No 'I' in Team",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4855,6 +4948,7 @@
   {
     "id": "81d01e0e-7a76-2feb-02b5-2c6d34271c79",
     "name": "Through All of These Years",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4916,6 +5010,7 @@
   {
     "id": "6cb6142c-238b-9e5c-a24f-e582d4610123",
     "name": "Trinity: Tempting Teammate",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5097,6 +5192,7 @@
   {
     "id": "dca9effa-86b1-4e68-21d8-8f21beae66b5",
     "name": "Walking Out of WCW",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -5178,6 +5274,7 @@
   {
     "id": "77347202-36b5-150a-1512-e0e71f3d28a1",
     "name": "We Do Everything Together",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5199,6 +5296,7 @@
   {
     "id": "03ee9d54-3229-5dae-8a6d-6d33e8f1357a",
     "name": "When You Run the Show, You Make the Rules",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -5220,6 +5318,7 @@
   {
     "id": "85a753ff-54da-4c46-6b6f-bbb7f1a50f14",
     "name": "Where the Big Boys Play",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5261,6 +5360,7 @@
   {
     "id": "5a8cd7cf-1afc-8140-a35e-fa3fc9167112",
     "name": "Y2J No More!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5282,6 +5382,7 @@
   {
     "id": "ee3043aa-1ee2-9e2c-9aaa-6dd0fec42cbd",
     "name": "You Are Nothing! I Demand Better Competition!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -5383,6 +5484,7 @@
   {
     "id": "269252cd-0394-33e9-2452-acc926c7501b",
     "name": "Your Reach Exceeds Your Grasp",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

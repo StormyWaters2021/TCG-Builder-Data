@@ -162,6 +162,7 @@
   {
     "id": "f69f7e9e-838c-2dcc-9d55-d9233f2c1d30",
     "name": "Controlling the Pace of the Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -223,6 +224,7 @@
   {
     "id": "648a67e6-197e-63da-0a46-d808f9f09799",
     "name": "Don't Call Me Cody!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -244,6 +246,7 @@
   {
     "id": "bb956db2-4ab5-1929-7a6b-60e969414bab",
     "name": "Don't You Dare Be Sour...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -325,6 +328,7 @@
   {
     "id": "5802942c-119c-60be-124a-3bf0b37a0b08",
     "name": "Fight Owens Fight",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -346,6 +350,7 @@
   {
     "id": "7f5f3e58-1fd8-45d3-8dbd-ae58dd917668",
     "name": "From the Outer Reaches of the Galaxy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -367,6 +372,7 @@
   {
     "id": "4c3f938b-5fce-727b-5c02-be02770d8d7c",
     "name": "Hailing from Angel Grove, California",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -388,6 +394,7 @@
   {
     "id": "a3424fe9-5342-988b-5910-a2a7c64738e8",
     "name": "Hero of the Russian Federation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -429,6 +436,7 @@
   {
     "id": "21c792ab-170e-54f1-94d9-8ba86d956a6d",
     "name": "I Need Five!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -470,6 +478,7 @@
   {
     "id": "066fc0b3-914c-8a8e-2f2e-b676b1cb0391",
     "name": "If I Can Do That to Him, What Can I Do to You?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "14",
@@ -631,6 +640,7 @@
   {
     "id": "26a904f4-2fb3-5703-a5b8-b1b0cf4a76b3",
     "name": "Managed by The Ravishing Russian, Lana",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -652,6 +662,7 @@
   {
     "id": "ad2dfd8b-3526-3cd3-6a28-f40affab5285",
     "name": "New... Day Rocks!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -1073,6 +1084,7 @@
   {
     "id": "7edd1127-285a-6fce-5cc5-844f3bab998c",
     "name": "The Prince of Dark Matter",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1154,6 +1166,7 @@
   {
     "id": "38673d85-403b-0216-5404-3f2bdc7334f2",
     "name": "The Super Athlete",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",

@@ -42,6 +42,7 @@
   {
     "id": "34671ecf-4fbd-204f-98c3-5c298ad8413f",
     "name": "Change in Programming Lineup",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -63,6 +64,7 @@
   {
     "id": "5f4e773e-6491-0036-4a71-1941ae5103c4",
     "name": "Counterproductive Ambitions",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -124,6 +126,7 @@
   {
     "id": "b8b99a13-a7a1-62a0-3355-da531a70a231",
     "name": "How Important Is It?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -145,6 +148,7 @@
   {
     "id": "a47fa9e4-0516-03da-2eec-701f8f5e31a7",
     "name": "I Don't Care About the Heat",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -246,6 +250,7 @@
   {
     "id": "178baf26-4f2f-01fc-1449-8e8d4c6b4e76",
     "name": "Master of Promotion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -287,6 +292,7 @@
   {
     "id": "fd71399d-4023-1781-3091-a24f24302f6a",
     "name": "Osaka, Japan",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -368,6 +374,7 @@
   {
     "id": "7199f352-27d7-7c09-22c6-5f50fdb925c4",
     "name": "Suicide Strike",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -389,6 +396,7 @@
   {
     "id": "b7d249a1-a093-53f3-8640-b3963c191001",
     "name": "The First Family of Professional Wrestling",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -430,6 +438,7 @@
   {
     "id": "f603284d-4238-8e08-4214-dd3d89e701ee",
     "name": "The Road to Victory",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -471,6 +480,7 @@
   {
     "id": "d5aba271-4c60-8041-16c4-a1dc5e128386",
     "name": "White Wedding",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

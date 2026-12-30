@@ -62,6 +62,7 @@
   {
     "id": "fb9c8bcc-a41c-a558-5d3e-ad2cab0943cf",
     "name": "WrestleMania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

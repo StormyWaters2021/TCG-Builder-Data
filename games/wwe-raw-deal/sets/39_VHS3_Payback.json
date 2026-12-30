@@ -2,6 +2,7 @@
   {
     "id": "a6a82f8d-0d6d-58f5-121b-95fd762e64cd",
     "name": "Ain't Nobody Breakin' This Redneck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -63,6 +64,7 @@
   {
     "id": "95620fa5-68f8-9a8e-5073-a829ca9e3e0e",
     "name": "AJ's Phenomenal Combination",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "11",
@@ -104,6 +106,7 @@
   {
     "id": "e63ddbf7-46a3-1240-6521-205573aa5768",
     "name": "Backed by Tyson Kidd",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -385,6 +388,7 @@
   {
     "id": "332877ed-5ab7-3ecb-7e6c-b18ed36a8b94",
     "name": "Cult of Personality",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -406,6 +410,7 @@
   {
     "id": "ae884209-5313-6cc4-7966-5dd6601e864f",
     "name": "Do You Want a Hug?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -507,6 +512,7 @@
   {
     "id": "4f73e455-76e9-7474-10a5-460268308502",
     "name": "Drew's Tilt-a-Whirl Backbreaker",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "25",
@@ -608,6 +614,7 @@
   {
     "id": "4d774a3a-39a3-72c7-500f-8461f9705539",
     "name": "I Dream Broken Dreams",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "1",
@@ -809,6 +816,7 @@
   {
     "id": "26227fee-4186-2be8-3933-ffbdf770a5b5",
     "name": "More Than What You Bargained For",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -1190,6 +1198,7 @@
   {
     "id": "83a859c4-63ac-a1f7-23c1-90243d1f23ee",
     "name": "Sister Abigail's Black Sheep",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1331,6 +1340,7 @@
   {
     "id": "fb62c297-4572-49b8-a006-96d4adec3121",
     "name": "The Champ That Runs The Camp",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1472,6 +1482,7 @@
   {
     "id": "0cc6a897-7aa7-590e-29ad-220b37fd6a9f",
     "name": "The Maharaja's Protective Turban Case",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1493,6 +1504,7 @@
   {
     "id": "b1870211-3883-4918-2c25-ef3c0722a588",
     "name": "The Man Who Comes In Peace",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -1614,6 +1626,7 @@
   {
     "id": "dbf2dd5b-23ab-2eb7-43d1-933025a65674",
     "name": "The Sinister Scotsman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1675,6 +1688,7 @@
   {
     "id": "57da99dd-a5b9-563c-0202-abfcac5a8518",
     "name": "They Don't Want None",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1696,6 +1710,7 @@
   {
     "id": "f4178b3a-11fb-72f4-7af4-434a28456fff",
     "name": "Turn It Up and Give Me Some More",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1717,6 +1732,7 @@
   {
     "id": "d540955b-9608-1742-713c-94e93df9a250",
     "name": "Wacky Waving Inflatable Arm-Flailing Tubemen!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1738,6 +1754,7 @@
   {
     "id": "1775cd7e-4bdb-4790-91d2-e70964a865c4",
     "name": "We Came to Conquer and Divide",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

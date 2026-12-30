@@ -22,6 +22,7 @@
   {
     "id": "cb252eae-4eac-93f0-20c0-858d646921a8",
     "name": "3 Minutes and We're Out",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -43,6 +44,7 @@
   {
     "id": "324654f4-5a3a-8193-8b00-474dc82f4640",
     "name": "According to Linda and the Board of Executives",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -124,6 +126,7 @@
   {
     "id": "cc4c1de1-2f16-983c-326a-4dee8d031a9a",
     "name": "Backstage Donnybrook",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -145,6 +148,7 @@
   {
     "id": "fb014080-0f18-4e33-3899-45f02ab32719",
     "name": "Backstage Politics",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -186,6 +190,7 @@
   {
     "id": "1ea22ea2-903f-98de-056e-85e518e26a98",
     "name": "Big Evil - Red Devil",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -307,6 +312,7 @@
   {
     "id": "6fc45540-2665-44f2-14b3-e3a944ec4adb",
     "name": "Chase Off Manager",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -368,6 +374,7 @@
   {
     "id": "ff00dec8-9785-3760-9f1b-77888b3170a8",
     "name": "Chief Morley Says...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "9",
@@ -389,6 +396,7 @@
   {
     "id": "f1105fd2-6826-61b0-6afe-2485c35f43c9",
     "name": "Collegiate Champions",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -450,6 +458,7 @@
   {
     "id": "2dfe6e33-4349-11f0-3232-a03409958aed",
     "name": "Cut the Ring in Half",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -471,6 +480,7 @@
   {
     "id": "1c908e15-34e3-6edc-631e-659bb72b8da3",
     "name": "Dance, Coach, Dance!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -492,6 +502,7 @@
   {
     "id": "8fa060f9-311e-2c30-5018-d704cc32058a",
     "name": "Do Something!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -513,6 +524,7 @@
   {
     "id": "1517f06f-025e-01d8-1fda-03b23f566c4f",
     "name": "Don't Cross a McMahon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -674,6 +686,7 @@
   {
     "id": "18cce93c-5d29-2561-1adc-c68b836a5bd4",
     "name": "Electric Chair",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "9",
@@ -715,6 +728,7 @@
   {
     "id": "14144f27-94db-5346-5181-32b142bf9583",
     "name": "Extreme Warfare",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -916,6 +930,7 @@
   {
     "id": "da729376-7dc0-9ec7-707a-cc368944808b",
     "name": "Genetic Freak Push-ups",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "9",
@@ -977,6 +992,7 @@
   {
     "id": "296ed831-066d-082c-0093-41dd22d70a14",
     "name": "Give and Take",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -998,6 +1014,7 @@
   {
     "id": "1fe31571-767a-63f3-96c6-f7114d4f2d42",
     "name": "Give You the Runaround",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -1019,6 +1036,7 @@
   {
     "id": "29bd5124-10ec-1efc-3b53-278f773f9f40",
     "name": "Glad Someone Has My Back",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -1040,6 +1058,7 @@
   {
     "id": "1320fc8e-26e1-8ae7-65e3-0929b75644ee",
     "name": "GORE! GORE! GORE!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "50",
@@ -1081,6 +1100,7 @@
   {
     "id": "2cb72902-9d24-a679-2fac-6ec89ff85545",
     "name": "Here Comes the Pain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1122,6 +1142,7 @@
   {
     "id": "f8a7b2a0-4f04-1d21-00a5-6ef35d88227f",
     "name": "Holla If Ya Hear Me!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1223,6 +1244,7 @@
   {
     "id": "189bbe29-2625-7f0e-8a57-5876359f8ae4",
     "name": "I Love My Testicles!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -1264,6 +1286,7 @@
   {
     "id": "7da0de93-8b47-2413-3f3f-2867dcc472e3",
     "name": "I'm the Underdog!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1365,6 +1388,7 @@
   {
     "id": "413682b7-8314-0f9e-88ae-cca9a3cb7491",
     "name": "It's Hard Being This Original",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1486,6 +1510,7 @@
   {
     "id": "2f53fa8d-8dd8-7a9c-6c99-0e458d8b74b9",
     "name": "Man of 1000 Holds",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1507,6 +1532,7 @@
   {
     "id": "7f6e8738-6beb-7b9f-2fa0-d7ca6d574553",
     "name": "Mangled Intro by Lillian Garcia",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1528,6 +1554,7 @@
   {
     "id": "d9782fdf-08e8-37a6-59b5-539ba26006a8",
     "name": "Mental Acumen",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -1569,6 +1596,7 @@
   {
     "id": "d744d579-896b-7d96-5c21-9225729d392c",
     "name": "No Gimmicks Needed",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1630,6 +1658,7 @@
   {
     "id": "19b033a8-6eb1-42f9-0184-b47bbf7d4bb6",
     "name": "Outside Interference",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "11",
@@ -1711,6 +1740,7 @@
   {
     "id": "3fab3417-644a-7417-0e9a-6b483f3d3292",
     "name": "Power Struggle",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -1732,6 +1762,7 @@
   {
     "id": "41d41eb8-261e-66ab-2b9e-1be81c332c91",
     "name": "Premiere Raw Superstar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1753,6 +1784,7 @@
   {
     "id": "8a4b0d53-45c7-8cf1-5054-6888d79d7edd",
     "name": "Premiere Smackdown Superstar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1774,6 +1806,7 @@
   {
     "id": "f312e5a3-539b-0d43-85e8-ffee876f4e4e",
     "name": "Proper Planning Prevents Piss-poor Performance",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1835,6 +1868,7 @@
   {
     "id": "b486511c-a50e-8be6-153c-49919dd461cc",
     "name": "Raw Roulette Wheel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1856,6 +1890,7 @@
   {
     "id": "bf27587e-94f1-99e4-32e6-c651ff1791bd",
     "name": "Real Predictable...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1877,6 +1912,7 @@
   {
     "id": "101ac8dc-2606-1e86-760e-50c7f2ac4edb",
     "name": "Really, That's Enough",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "6",
@@ -1958,6 +1994,7 @@
   {
     "id": "c7639b2e-331f-4bdf-0f4c-5f291f644679",
     "name": "Ring Psychology: Arm",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1979,6 +2016,7 @@
   {
     "id": "7f1881f8-599a-9dcf-71f8-c7a442a55914",
     "name": "Ring Psychology: Leg",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2020,6 +2058,7 @@
   {
     "id": "4c8aaa00-2ce7-6cae-53f4-58f2d5341e91",
     "name": "Screw the Rules!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2061,6 +2100,7 @@
   {
     "id": "ac5da4c1-0509-28b8-a316-83c390bc962e",
     "name": "Series of Stipulations",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2142,6 +2182,7 @@
   {
     "id": "489de576-28c9-2842-6ae4-4588a5108198",
     "name": "Show Me Something!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2163,6 +2204,7 @@
   {
     "id": "d491652b-4047-a09d-7697-1a3010f61331",
     "name": "SmackDown! #1 Announcer Funaki",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2284,6 +2326,7 @@
   {
     "id": "3d9db028-881b-9500-4df8-9eab713b9d18",
     "name": "Stun the Crowd",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2365,6 +2408,7 @@
   {
     "id": "c5b4e075-927f-1795-7306-01bba7f08a71",
     "name": "Take Care of Number One",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2506,6 +2550,7 @@
   {
     "id": "9c54154e-272e-a37e-3f10-2621fc12920f",
     "name": "The Bionic Redneck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2627,6 +2672,7 @@
   {
     "id": "30034f67-03a9-20a6-5ccd-903360939ecf",
     "name": "The Icon ... The Showstoppa ... The Main Event",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2688,6 +2734,7 @@
   {
     "id": "e5f9f71e-989e-9e52-a10c-74e8d3c8535d",
     "name": "The Ref Takes Control",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2709,6 +2756,7 @@
   {
     "id": "273bb0b6-301d-6dbb-5f4e-01b7c9440cff",
     "name": "There's No Holding Me Back",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2750,6 +2798,7 @@
   {
     "id": "52701635-30da-431b-7b0d-489e295b3528",
     "name": "Toothless Aggression",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "12",
@@ -2831,6 +2880,7 @@
   {
     "id": "4c397280-168e-1cd8-73bc-4a5fc4517721",
     "name": "Version 1.0",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2852,6 +2902,7 @@
   {
     "id": "ecc12302-6684-a3a7-a2ac-e5b174f79d6b",
     "name": "We Lie, We Cheat, We Steal",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2933,6 +2984,7 @@
   {
     "id": "0c093ebc-a0b9-589d-a1fe-158612f4927c",
     "name": "X-treme Sendoff",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2954,6 +3006,7 @@
   {
     "id": "9fcb7043-566d-3519-a273-5fce01b61d66",
     "name": "Yo Dawg, Respect da Bookerman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2975,6 +3028,7 @@
   {
     "id": "28496f4e-4900-89ee-2624-14896d8d721f",
     "name": "You Can't Manhandle the Big Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2996,6 +3050,7 @@
   {
     "id": "15d14e70-3306-9852-7097-970301ff4438",
     "name": "You Make Me Sick!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -3017,6 +3072,7 @@
   {
     "id": "8dd6687d-2be0-1f26-00f0-8768360c6c02",
     "name": "You're a Human Vacuum Cleaner ... You Suck and Blow at the Same Time",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -3038,6 +3094,7 @@
   {
     "id": "00c3e790-a4ef-7aca-4802-687c3d941147",
     "name": "You're Going to Space Mountain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

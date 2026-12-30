@@ -3346,6 +3346,7 @@
   {
     "id": "10150940-69d6-78dc-12eb-53e576616156",
     "name": "WWE European Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "ClassicVintage",
     "Fortitude": "",
@@ -3369,6 +3370,7 @@
   {
     "id": "10150940-69d6-78dc-12eb-53e576616154",
     "name": "WWE Heavyweight Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "ClassicVintage",
     "Fortitude": "",
@@ -3392,6 +3394,7 @@
   {
     "id": "10150940-69d6-78dc-12eb-53e576616155",
     "name": "WWE Intercontinental Title Belt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "ClassicVintage",
     "Fortitude": "",

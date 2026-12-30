@@ -82,6 +82,7 @@
   {
     "id": "f4b5312d-11e0-a0a2-18c4-7168c04a3938",
     "name": "A Disciple of Hulkamania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -123,6 +124,7 @@
   {
     "id": "4c10a943-1596-955b-5c98-b2f8adcc9bae",
     "name": "A Legendary Comeback",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -204,6 +206,7 @@
   {
     "id": "72be3c6f-1690-314f-6f4e-a81e92d62636",
     "name": "American Flag",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -225,6 +228,7 @@
   {
     "id": "f42f10c8-6802-a51f-19f6-13a00eb27a64",
     "name": "Asbury Park, New Jersey",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -466,6 +470,7 @@
   {
     "id": "d8258a1a-5b4a-4ec7-3268-5b8300752f9b",
     "name": "Break It Out, Break You Down, Breakin' Rules, Breakin' Ground",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "14",
@@ -507,6 +512,7 @@
   {
     "id": "e0108871-286a-4646-20a3-1124086a3061",
     "name": "Building a Strong Foundation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -968,6 +974,7 @@
   {
     "id": "e1db7853-634c-6586-2fd4-ee7af18c50fb",
     "name": "Classy Freddie Blassie, The Maker of Champions",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -989,6 +996,7 @@
   {
     "id": "23bc1519-86b5-0120-367c-fc31a5271c65",
     "name": "Cobb County, Georgia",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1030,6 +1038,7 @@
   {
     "id": "01189739-36f9-281d-31dc-5c3c4ff1404f",
     "name": "Cut the Music!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1051,6 +1060,7 @@
   {
     "id": "5d4f9735-55bc-0fd2-57f5-409fbd5646c4",
     "name": "Damien",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -1152,6 +1162,7 @@
   {
     "id": "53400ab1-120a-2b02-72ea-2636e1d69d38",
     "name": "Diesel Power",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1293,6 +1304,7 @@
   {
     "id": "e2423c50-7bd3-590b-7f23-b1922e940173",
     "name": "For The Men That Want To Be Me...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1314,6 +1326,7 @@
   {
     "id": "a5ae4cb4-1c42-8b6b-a793-712e05239b4d",
     "name": "Freaks Are Still Cool!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1335,6 +1348,7 @@
   {
     "id": "b5df2899-2def-77e9-7734-e5d79a697f09",
     "name": "Giant Choke Hold",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -1356,6 +1370,7 @@
   {
     "id": "66db2f30-0f7e-64b9-4d04-c09abb869087",
     "name": "Giant Eiffel Tower",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1517,6 +1532,7 @@
   {
     "id": "ced37351-3fc9-48aa-a1a4-d08309571062",
     "name": "Here Comes the Ax, Here Comes the Smasher",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1658,6 +1674,7 @@
   {
     "id": "3b5c453f-11f7-1ee0-6ef5-79d25d6456d4",
     "name": "I.R.S.'s Briefcase",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -1699,6 +1716,7 @@
   {
     "id": "1fbd678f-508f-66a0-7a82-7278ed639cb7",
     "name": "Interviewed by Mean Gene Okerlund",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1720,6 +1738,7 @@
   {
     "id": "a0def819-2077-41a0-93f4-663136d83243",
     "name": "IRAN... Number One!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1821,6 +1840,7 @@
   {
     "id": "16c09220-56bb-6361-83b9-578659eb54a0",
     "name": "Just Waitin' For You, Sweetheart",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -1922,6 +1942,7 @@
   {
     "id": "1ccfd904-8cfe-2732-1dda-d38eecfe8ab0",
     "name": "Lockdown!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -1943,6 +1964,7 @@
   {
     "id": "3a03216a-6a18-7bb6-7836-b8a67d5d94c5",
     "name": "Madison Square Garden, New York City",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1964,6 +1986,7 @@
   {
     "id": "c17a1723-7b6f-8417-78cd-18bf0d4d3574",
     "name": "Managed by Mr. Fuji",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2005,6 +2028,7 @@
   {
     "id": "bd1ae43b-800b-133b-2719-e4b6ac5b3037",
     "name": "Master and Ruler of the World",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "26",
@@ -2026,6 +2050,7 @@
   {
     "id": "b35d4f77-6042-75cc-a2ed-ec81d5d86b9a",
     "name": "Master of the Arm Drag",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2087,6 +2112,7 @@
   {
     "id": "44584929-2b5c-4861-a180-ede2d4f662a6",
     "name": "Mother Russia",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2128,6 +2154,7 @@
   {
     "id": "51f8a3ed-95fb-2eb5-00d8-08de000b4f16",
     "name": "Mr. Fuji's Handful of Salt",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "20",
@@ -2249,6 +2276,7 @@
   {
     "id": "defef4ef-7cbb-8452-91ab-2df419076d92",
     "name": "Parts Unknown",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2370,6 +2398,7 @@
   {
     "id": "d08b3a1a-8d62-5e9c-973c-b27106821c93",
     "name": "Ready to Fight",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -2431,6 +2460,7 @@
   {
     "id": "f53fe606-092f-42e3-387a-4d6ab3946b9b",
     "name": "Rockin' and Rollin', Struttin' and Strollin'",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2592,6 +2622,7 @@
   {
     "id": "eb11ff63-9275-3cf5-7f62-498cbba10f80",
     "name": "Saturday Night's Main Event",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2653,6 +2684,7 @@
   {
     "id": "60c6aaab-4f61-7c01-010d-61ae4fa223fa",
     "name": "Say Hello to the Bad Guy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2774,6 +2806,7 @@
   {
     "id": "289b35e1-7830-275a-95a9-11d03aca676b",
     "name": "Sid's Big Boot of Justice",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "23",
@@ -2815,6 +2848,7 @@
   {
     "id": "a887f2ac-4830-69d9-9caa-002e7c325d90",
     "name": "Singing the Russian National Anthem",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2956,6 +2990,7 @@
   {
     "id": "1dcee382-1767-6a8e-998e-45ea6c3779df",
     "name": "Sycho Sid",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3057,6 +3092,7 @@
   {
     "id": "a16e8374-4d7d-05ff-77f7-6a18ab033f38",
     "name": "The American Turncoat",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3098,6 +3134,7 @@
   {
     "id": "e01e0545-a6e9-4b50-0bc5-13d13cc12a81",
     "name": "The Barber Shop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3159,6 +3196,7 @@
   {
     "id": "3aca02d6-0f3e-758e-a65c-deaaddd0877a",
     "name": "The Beast Money Can Buy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "16",
@@ -3200,6 +3238,7 @@
   {
     "id": "90c071f2-a2c6-63c5-5ad3-18cd389d0eda",
     "name": "The Biggest Champion in WWF History",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3221,6 +3260,7 @@
   {
     "id": "c19c9b69-1763-4da1-7cf5-182eb4d704b5",
     "name": "The Biggest Tag Team Champions in WWF History",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3262,6 +3302,7 @@
   {
     "id": "fbf0172b-53ca-963f-3774-b844fbc77623",
     "name": "The Greatest Intercontinental Champion of All Time!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3303,6 +3344,7 @@
   {
     "id": "ac920d84-2010-1ba9-14df-5d5ff7fd03fc",
     "name": "The Heart Break Hotel",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3364,6 +3406,7 @@
   {
     "id": "8b7b7da2-2820-985c-14af-70399dbc8c4c",
     "name": "The Heenan Family",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3465,6 +3508,7 @@
   {
     "id": "0bcdc8c1-7ddf-770e-21ea-0b8a119856bd",
     "name": "The Iron Sheik's Humbling Camel Clutch",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "50",
@@ -3486,6 +3530,7 @@
   {
     "id": "deb2cd8f-3994-13c2-3327-ea289c0f6240",
     "name": "The Lex Express",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3547,6 +3592,7 @@
   {
     "id": "efe23526-4b63-15f1-1642-0cc605580e44",
     "name": "The Million Dollar Corporation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3568,6 +3614,7 @@
   {
     "id": "32b5f8ac-10e6-5ae7-49bb-577bedd423f6",
     "name": "The Million Dollar Man Always Gets His Way",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3689,6 +3736,7 @@
   {
     "id": "3884ec86-84f5-3df0-49ba-005fc33a25d6",
     "name": "The REAL World Champion Arrives!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3810,6 +3858,7 @@
   {
     "id": "1cee7d51-1c86-8365-57d5-b112c9911a22",
     "name": "The Survivor Series Surprise is...The Gobbledygooker!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4091,6 +4140,7 @@
   {
     "id": "b81147bc-a07b-6732-01ea-7fe4cd3c6fc1",
     "name": "What'cha Gonna Do When The Mega Powers Come Runnin' Through?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4132,6 +4182,7 @@
   {
     "id": "4d9d9b61-7b96-05bb-8d16-eccd7cb62664",
     "name": "When the Madness Met the Mania",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -4233,6 +4284,7 @@
   {
     "id": "f2d31cc0-91b8-0cb7-0a07-46c8962a3773",
     "name": "You Can't Prepare For These Disasters",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4334,6 +4386,7 @@
   {
     "id": "28194273-0104-2c90-557c-85718b8c589f",
     "name": "You're All a Bunch of Tax Cheats!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

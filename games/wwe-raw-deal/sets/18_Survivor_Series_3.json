@@ -22,6 +22,7 @@
   {
     "id": "4c31c815-5c8b-5ce1-3e9f-54ba75957a35",
     "name": "A Victim of the Crippler",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -103,6 +104,7 @@
   {
     "id": "a5417458-1e34-16ae-6c6b-6e301c7438cb",
     "name": "Asian Mist",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -144,6 +146,7 @@
   {
     "id": "fa569cf7-9268-824d-3566-fd6b8b666eb0",
     "name": "Backed by Mr. McMahon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -385,6 +388,7 @@
   {
     "id": "45deadc9-40dc-3ab2-01db-85c52bfc08f4",
     "name": "Christian's Shades",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -526,6 +530,7 @@
   {
     "id": "f59ab6f0-93b3-9c33-9912-859fb8956744",
     "name": "Do You Know What My Watch Says?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -607,6 +612,7 @@
   {
     "id": "1d305187-3877-96e6-6223-516592d28b92",
     "name": "DTA",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -628,6 +634,7 @@
   {
     "id": "a5db0d14-4fc3-02f0-4618-28f3d2cf312c",
     "name": "Dude, Nice Hang Time!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -769,6 +776,7 @@
   {
     "id": "674aa164-02a2-2324-1d9c-ead68f3070cc",
     "name": "First to Tap Out Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -810,6 +818,7 @@
   {
     "id": "6cb2b2b3-389a-6650-5879-f8c6165f3720",
     "name": "Freaks Are Cool!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -951,6 +960,7 @@
   {
     "id": "7e552092-5a32-7971-7c98-302d79223960",
     "name": "Greetings from Dudleyville, U.S.A.",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -992,6 +1002,7 @@
   {
     "id": "19202bad-6247-3a09-42a8-6a7b3433981d",
     "name": "Happy You're Here, Happier You're Gone",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1013,6 +1024,7 @@
   {
     "id": "806bb58c-5b73-3f9b-5af3-568ac46d9d45",
     "name": "Hardcore Style",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1114,6 +1126,7 @@
   {
     "id": "0d50f226-a5cd-8a01-7306-604ccc9e126e",
     "name": "I'm Better Than You!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1135,6 +1148,7 @@
   {
     "id": "baa08bc1-a3c7-2523-8fc9-6ecd252a2762",
     "name": "I'm the Biggest Dog on this Block!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1156,6 +1170,7 @@
   {
     "id": "0510bc77-3948-848d-3d2d-ecce52610ae9",
     "name": "Immune to Pain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1257,6 +1272,7 @@
   {
     "id": "5fb73ead-0936-68b6-63e2-d2cd7a997a02",
     "name": "Just Who in the Blue Hell Do You Think You Are?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1458,6 +1474,7 @@
   {
     "id": "495ab100-5d18-4047-7a7a-1d62bc4158bb",
     "name": "Managed by Kyo Dai",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1479,6 +1496,7 @@
   {
     "id": "23b34d31-3526-3a84-3909-2063fb9c9ae8",
     "name": "Managed by Vince McMahon",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1580,6 +1598,7 @@
   {
     "id": "7f9c4ba1-35ff-82ac-78a7-b5b45506248a",
     "name": "No Disqualification Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1721,6 +1740,7 @@
   {
     "id": "ba7ef2ab-4854-4bca-02f0-ddf122f5a2c0",
     "name": "Remove the People's Elbow Pad",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1842,6 +1862,7 @@
   {
     "id": "bc3cd0c3-8d36-761d-263c-59978cba06cd",
     "name": "SmackDown! #1 Announcer Funaki",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2003,6 +2024,7 @@
   {
     "id": "8235506a-562b-1589-477a-fe6354d2610a",
     "name": "Summer of Slam",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2024,6 +2046,7 @@
   {
     "id": "29d04445-3078-7cb4-a322-157b2cba5d6d",
     "name": "Superior Leg Work",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2225,6 +2248,7 @@
   {
     "id": "15188054-3b5b-8cc3-7d7b-c13177fd8048",
     "name": "The Game Is Back, and The Game is Here to Stay!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2286,6 +2310,7 @@
   {
     "id": "a5cabdc6-7f08-283c-098b-84e1380f1c49",
     "name": "The West Coast Pop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -2327,6 +2352,7 @@
   {
     "id": "0fbb32c9-4178-5b3e-9edf-afb4910b719d",
     "name": "TLC Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2368,6 +2394,7 @@
   {
     "id": "e90685ef-701a-3ed1-5d0d-08ed7cb24e9a",
     "name": "Underrated Superstar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2409,6 +2436,7 @@
   {
     "id": "bb409e8e-0119-2a06-9351-f0ad60647f84",
     "name": "Version 1.0",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2450,6 +2478,7 @@
   {
     "id": "103827cd-a297-3256-4f9a-ffc76dfa869c",
     "name": "Viva La Raza! Low Rider",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2551,6 +2580,7 @@
   {
     "id": "a4fbcfa1-4c93-9135-5317-708023ac124d",
     "name": "Who's That Jumpin' Out The Sky?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2592,6 +2622,7 @@
   {
     "id": "13aabac5-5744-9348-4f42-1f5895e28b3b",
     "name": "Wrestling with a Broken Freakin' Neck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -2633,6 +2664,7 @@
   {
     "id": "806c95f9-6ec3-5ae0-4737-84b2cb4a9b3e",
     "name": "Yo, Ese, I Know You, Homes!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2674,6 +2706,7 @@
   {
     "id": "60cf7881-7633-3c8b-33d3-f468b3904b95",
     "name": "You Will Respect Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2695,6 +2728,7 @@
   {
     "id": "fa9dfbb9-178e-28cc-a12a-a39c5c1a58c8",
     "name": "You're a Human Vacuum Cleaner ... You Suck and Blow at the Same Time",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2716,6 +2750,7 @@
   {
     "id": "f63fe51b-1c37-56d8-6942-3cb6de33901e",
     "name": "You're Going to Space Mountain",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2737,6 +2772,7 @@
   {
     "id": "22ccadb4-59e3-9550-2fe2-e87e7598522a",
     "name": "You're Gonna Pay!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

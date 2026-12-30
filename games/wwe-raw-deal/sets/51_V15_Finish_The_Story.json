@@ -24,6 +24,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7253",
     "name": "'Bout it, 'Bout it",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -179,6 +180,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7118",
     "name": "A Place of Higher Learning",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -246,6 +248,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7103",
     "name": "A Teachable Moment",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -379,6 +382,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7102",
     "name": "An Andre Chase-sized Ass-Whuppin'!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -446,6 +450,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7189",
     "name": "Angela",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -557,6 +562,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7287",
     "name": "Backed by Alpha Babes",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -624,6 +630,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7244",
     "name": "Backed by Trick Williams",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -713,6 +720,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7180",
     "name": "Bloodbath!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "33",
@@ -780,6 +788,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7166",
     "name": "Born a King",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -803,6 +812,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7255",
     "name": "Break Their Spirit",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -1002,6 +1012,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7152",
     "name": "Calling You Out",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1267,6 +1278,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7173",
     "name": "Clowns R Us",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1532,6 +1544,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7029",
     "name": "Drop the Bombshell",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1687,6 +1700,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7266",
     "name": "Emperor of Lucha Libre",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1710,6 +1724,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7297",
     "name": "Enter Sandman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2019,6 +2034,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7092",
     "name": "Gigi's Running STO",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -2042,6 +2058,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7119",
     "name": "Gimme a C! H! A! S! E! U! What's That Spell?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -2219,6 +2236,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7002",
     "name": "Hail to the Chief",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -2440,6 +2458,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7234",
     "name": "Hurricane Season",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2485,6 +2504,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7280",
     "name": "I Prayed For This, And It Happened",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2552,6 +2572,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7063",
     "name": "I'm Not Your Teenage Fantasy!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -2575,6 +2596,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7078",
     "name": "I've Arrived",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2620,6 +2642,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7290",
     "name": "I've Got More Moves than a Bowl of Jell-O!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -2665,6 +2688,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7008",
     "name": "Impeccable 4.0 GPA",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
@@ -2688,6 +2712,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7282",
     "name": "In the Highway of Life, I'm a Mack Truck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -2777,6 +2802,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7062",
     "name": "It's Time to Rock and Roll",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3086,6 +3112,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7268",
     "name": "LE-Ga-do! LE-Ga-do!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3109,6 +3136,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7165",
     "name": "Left Hand Man",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3132,6 +3160,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7267",
     "name": "Legado del Fantasma",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3155,6 +3184,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7194",
     "name": "Lemme Talk To Ya!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3200,6 +3230,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7207",
     "name": "Liv For the Monent",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -3289,6 +3320,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7206",
     "name": "Liv Morgan Revenge Tour",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3422,6 +3454,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7068",
     "name": "Logan's ImPaulsive Leap",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -3489,6 +3522,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7276",
     "name": "LWO",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3534,6 +3568,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7217",
     "name": "Magnificent Intro by Lilian Garcia",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3557,6 +3592,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7158",
     "name": "Main Event Jey Uso",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3668,6 +3704,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7245",
     "name": "Melo Don't Miss",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -3801,6 +3838,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7167",
     "name": "My World, My Earth, My Turf, My Land",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -4198,6 +4236,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7050",
     "name": "Reaper of Lost Souls",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -4463,6 +4502,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7053",
     "name": "Sister Sherri",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -4486,6 +4526,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7133",
     "name": "Slap a Hold on 'em!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -4531,6 +4572,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7146",
     "name": "So... What Do You Want To Talk About?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4576,6 +4618,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7262",
     "name": "Spirited Squad Leader",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "5",
@@ -4753,6 +4796,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7015",
     "name": "Tables Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -4930,6 +4974,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7269",
     "name": "The Arrow from the Depths of Hell",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "25",
@@ -5019,6 +5064,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7223",
     "name": "The Buff Barbie",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "4",
@@ -5042,6 +5088,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7222",
     "name": "The Center of the Universe",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5087,6 +5134,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7044",
     "name": "The Clock is Tickin' and We're In The Clear",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "9",
@@ -5220,6 +5268,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7177",
     "name": "The Great One's Corporate Endeavor",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5265,6 +5314,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7066",
     "name": "The Maverick",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5310,6 +5360,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7240",
     "name": "The Peep Show",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5333,6 +5384,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7175",
     "name": "The Persian Club Challenge",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5356,6 +5408,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7101",
     "name": "The Professor of Chase University",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5467,6 +5520,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7067",
     "name": "The Ultimate Influencer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5512,6 +5566,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7001",
     "name": "Throw In The Towel' Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -5997,6 +6052,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7024",
     "name": "Undertaker's Death Valley Dive",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -6152,6 +6208,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7205",
     "name": "Watch Me",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6197,6 +6254,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7090",
     "name": "We Are Just Getting Started",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6220,6 +6278,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7091",
     "name": "We Are THE Attraction",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6243,6 +6302,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7259",
     "name": "We Are The Spirit Squad!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6376,6 +6436,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7195",
     "name": "With Everybody Sayin'... L! A! Knight!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -6399,6 +6460,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7016",
     "name": "WrestleMania Goes Hollywood!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -6422,6 +6484,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7184",
     "name": "X-Treme Women's Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -6555,6 +6618,7 @@
   {
     "id": "51889ee7-12a1-4aed-86f7-5d7757af7132",
     "name": "You Can't Chain Up These Dogs",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

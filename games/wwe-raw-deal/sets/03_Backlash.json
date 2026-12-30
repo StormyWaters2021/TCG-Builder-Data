@@ -42,6 +42,7 @@
   {
     "id": "2486f01c-645a-015f-a415-bf5f2c837aeb",
     "name": "Again With This Crap!?!?!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -143,6 +144,7 @@
   {
     "id": "c68173ef-9e82-9cde-6acf-9f1d14508423",
     "name": "Armageddon WWF Style",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "30",
@@ -164,6 +166,7 @@
   {
     "id": "f73a0a52-87c3-8a92-5b6b-c00c0c918b13",
     "name": "Awesome Pyro!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -185,6 +188,7 @@
   {
     "id": "a6c12cf8-3586-47a6-1f6e-03d374051251",
     "name": "Backlash!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -206,6 +210,7 @@
   {
     "id": "72757676-72c4-475f-4601-7341fce00dea",
     "name": "Big Slide Into the Ring",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -287,6 +292,7 @@
   {
     "id": "864e805f-370e-4628-5f4e-7e72de019392",
     "name": "Brothers 'til the End",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -528,6 +534,7 @@
   {
     "id": "193210ff-64eb-7dcf-79a3-4985d9b07702",
     "name": "Christian's Shades",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -629,6 +636,7 @@
   {
     "id": "9e42f8a1-8201-8fad-5c7c-d8d2630f82f8",
     "name": "D-Von ... Get the Table!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "16",
@@ -670,6 +678,7 @@
   {
     "id": "01ab3be6-4dbf-04a4-5970-a435824b19b9",
     "name": "Dirty Low Blow",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -711,6 +720,7 @@
   {
     "id": "f5a6fedd-56f2-7ede-504b-dea9d26a1fd1",
     "name": "Don't Mess with the Champ!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -772,6 +782,7 @@
   {
     "id": "16a12117-105b-4e76-7d4e-1f42d6d447b3",
     "name": "DTA",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -913,6 +924,7 @@
   {
     "id": "f4a8487c-8f40-679e-48d4-970e3a9a5a3e",
     "name": "Fans Love an Underdog",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -994,6 +1006,7 @@
   {
     "id": "1b950bff-0a93-a271-0992-9a82f7288789",
     "name": "Fully Loaded!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -1035,6 +1048,7 @@
   {
     "id": "cc4e512d-163c-7061-7ae4-7ada4c427092",
     "name": "Givin' 'em High Fives",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1176,6 +1190,7 @@
   {
     "id": "09301d9b-8902-166a-38ef-41ddb69c1909",
     "name": "Here a Mark, There a Mark, Everywhere a Mark Mark...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1237,6 +1252,7 @@
   {
     "id": "b26d557e-5858-60d7-02cb-6e3f9be42426",
     "name": "I Did It For You",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1318,6 +1334,7 @@
   {
     "id": "40af8cd4-3f62-3e46-5e9b-09421da7462a",
     "name": "Jump the Bell",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1659,6 +1676,7 @@
   {
     "id": "582950b1-4c0f-1ca7-9476-2b73b6148cd1",
     "name": "No Mercy!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "20",
@@ -1720,6 +1738,7 @@
   {
     "id": "87a4464a-a09b-0d8f-1902-5ddca9ad2326",
     "name": "Old School Wrestling Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1761,6 +1780,7 @@
   {
     "id": "5c034e22-8d84-4977-0f9a-1daafd5e73e5",
     "name": "Ovicular Fortitude",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -1782,6 +1802,8 @@
   {
     "id": "93357db1-95fb-9556-3c55-a24eb3ac2bde",
     "name": "Pac's Back",
+    "Orientation": "Horizontal",
+    "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
     "Damage": "0",
@@ -1802,6 +1824,7 @@
   {
     "id": "b8f69d4f-225d-9fb7-3a6e-5968888266da",
     "name": "Per Order of the Chairman",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "11",
@@ -1863,6 +1886,7 @@
   {
     "id": "db452e27-8f15-0fc2-624d-f3c0abe3576a",
     "name": "Premiere WWE Superstar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1944,6 +1968,7 @@
   {
     "id": "65431747-444b-87ca-8176-0ecfab8654fa",
     "name": "Referee Finally Catches Something!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "35",
@@ -2025,6 +2050,7 @@
   {
     "id": "1b94364a-9814-9884-02bf-4a2c2d4f0f3e",
     "name": "Right to Interfere",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2226,6 +2252,7 @@
   {
     "id": "bc2dba2f-91bb-956d-0615-ba7e91273a05",
     "name": "Sledge Hammer Shot",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "40",
@@ -2247,6 +2274,7 @@
   {
     "id": "67d4bf0d-94eb-9ba6-5e24-8d861cf685c3",
     "name": "Small Concealed Foreign Object",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -2288,6 +2316,7 @@
   {
     "id": "72f0dffa-3653-2997-0203-1475fabea03b",
     "name": "Spectacular Ring Entrance!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2389,6 +2418,7 @@
   {
     "id": "8eaada4f-45aa-8a91-98e8-97d92cce3a95",
     "name": "Student of the Sport",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2410,6 +2440,7 @@
   {
     "id": "e7532a01-5556-74f9-0919-2cf8aa9b8ec0",
     "name": "Study the Tapes",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2451,6 +2482,7 @@
   {
     "id": "6ac106ca-9f98-6a7c-3565-1c9e86f48b79",
     "name": "Superior Acrobatics",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -2512,6 +2544,7 @@
   {
     "id": "658786da-53db-0a0f-43da-2b1eb76b919e",
     "name": "Taunt the Fans",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2573,6 +2606,7 @@
   {
     "id": "278a2527-0dee-7873-4266-52186cbb20c7",
     "name": "The Brahma Bull",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2594,6 +2628,7 @@
   {
     "id": "f61233d3-3384-36c9-2aa8-481c9af82bd8",
     "name": "The One Billy Gunn",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -2675,6 +2710,7 @@
   {
     "id": "e82eddcb-84a9-3391-36a2-1589950e0cf1",
     "name": "Three Faces of Foley",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -2716,6 +2752,7 @@
   {
     "id": "e0b81e6c-5081-5e03-7600-a9c5dc711c7e",
     "name": "Trash Talkin' Interview",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2777,6 +2814,7 @@
   {
     "id": "32f2955d-81c3-037b-1dc5-563aa0c78ef3",
     "name": "Underrated Superstar",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2938,6 +2976,7 @@
   {
     "id": "51b75323-38b1-3f28-7995-9389cfe10e2c",
     "name": "When You Thought You Had All the Answers ...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",

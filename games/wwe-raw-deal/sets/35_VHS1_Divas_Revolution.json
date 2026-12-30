@@ -82,6 +82,7 @@
   {
     "id": "b2087b4a-3180-898f-a4cc-cb08e44f2343",
     "name": "Beautiful Life",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -263,6 +264,7 @@
   {
     "id": "a6f75cd4-37b9-6aa3-7516-023d99726bf0",
     "name": "Brie Mode!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "15",
@@ -384,6 +386,7 @@
   {
     "id": "f55926da-34cc-11e7-8005-04d8cd6191cf",
     "name": "Daughter of The Nature Boy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -405,6 +408,7 @@
   {
     "id": "faff21a0-72b1-619a-0870-8ffcf4d20c1c",
     "name": "Destined to Break In",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -466,6 +470,7 @@
   {
     "id": "ca8d6b31-9f7c-3a6d-0cdf-3bcf0f5f4924",
     "name": "Fearless",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -587,6 +592,7 @@
   {
     "id": "e49b978e-1a69-1556-4a65-f04849bc6b5f",
     "name": "If You're Gonna Do It... Do It With Flair",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -628,6 +634,7 @@
   {
     "id": "cfee5682-90bb-6cec-597f-cf0a667aa38f",
     "name": "Maiden Ireland",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "9",
@@ -769,6 +776,7 @@
   {
     "id": "f3382cc1-7c15-650d-6cdf-cbe928401f56",
     "name": "Sky's The Limit",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -810,6 +818,7 @@
   {
     "id": "aa1bb3d1-9e5d-8e50-677a-e547cbcf6a77",
     "name": "Team PCB",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -931,6 +940,7 @@
   {
     "id": "6f0d8471-0444-64c5-60f7-f471e9a904be",
     "name": "The Four Horsewomen of NXT",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1052,6 +1062,7 @@
   {
     "id": "e6839147-883d-7703-8ef3-bfcaf79336ae",
     "name": "This Is MY House!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1093,6 +1104,7 @@
   {
     "id": "558976ca-8a81-0c4f-77b8-efccdb5c2386",
     "name": "Welcome to N-Bex-T",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

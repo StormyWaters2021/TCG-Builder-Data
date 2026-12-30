@@ -22,6 +22,7 @@
   {
     "id": "9efc9e02-729b-4051-849e-6ca973d80877",
     "name": "Act Like a Lady",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -243,6 +244,7 @@
   {
     "id": "6be551c9-d7f2-40ee-b94a-21e4ffc262b4",
     "name": "Study the Tapes",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -284,6 +286,7 @@
   {
     "id": "9a670d66-3778-4063-af40-bb26e4050a2d",
     "name": "The Bruiserweight",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -305,6 +308,7 @@
   {
     "id": "5b50952c-f23b-49c0-91d2-c3d17aa765a2",
     "name": "The Louisville Lip",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",

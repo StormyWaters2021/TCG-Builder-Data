@@ -42,6 +42,7 @@
   {
     "id": "9ff556bf-8159-7f8d-4202-64bb5c07562d",
     "name": "A Shattered Dreams Production",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -63,6 +64,7 @@
   {
     "id": "e6c7a9e4-19c1-6218-5fc8-c006da5b5160",
     "name": "A Victim of the Crippler",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -144,6 +146,7 @@
   {
     "id": "21ce9c45-3ed1-62ca-04f7-34341a07239b",
     "name": "Backstage Warm-up Routine",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -165,6 +168,7 @@
   {
     "id": "74a62103-0a8d-a2c7-09ee-5fa872e07a42",
     "name": "Beg For Mercy",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -386,6 +390,7 @@
   {
     "id": "a8ae9dac-6fa0-419a-a340-7d479afd6e4e",
     "name": "Check This Out!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -447,6 +452,7 @@
   {
     "id": "05d3c502-31c9-5d1d-3398-65d5b619905c",
     "name": "Desire",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -528,6 +534,7 @@
   {
     "id": "fbcc78db-2470-03b4-272b-df8ceb4c4302",
     "name": "Don't You Usually Wrestle in Dark Matches?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -569,6 +576,7 @@
   {
     "id": "b05d9d63-a569-2c2e-4991-fbd12b0149e1",
     "name": "Dragged to the Center of the Ring",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -590,6 +598,7 @@
   {
     "id": "ea9d6e30-6daa-8dfe-4f25-6bb016d142a0",
     "name": "Dudley Tough",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "8",
@@ -611,6 +620,7 @@
   {
     "id": "6f2a521b-a01a-3257-9339-e450eb8441db",
     "name": "Educated Feet",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -632,6 +642,7 @@
   {
     "id": "df0d02ff-9baa-7ab2-6ba8-eccbe6694d61",
     "name": "Everything's Cool When You're...",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -653,6 +664,7 @@
   {
     "id": "8468c9bb-6119-7c22-19f6-663a0ce3a739",
     "name": "F-5",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "35",
@@ -774,6 +786,7 @@
   {
     "id": "b3eb814a-40ca-4f1f-3c36-0b4d1b187c87",
     "name": "Freaks Are Cool!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "1",
@@ -795,6 +808,7 @@
   {
     "id": "8b7af22f-3418-18df-312b-2a4546ce76ce",
     "name": "Game Over? You're Damn Right I'm Over!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -996,6 +1010,7 @@
   {
     "id": "95b692ad-9f95-2223-7fa2-eed84498439f",
     "name": "Hold On! It's Not Time to Show Yet!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1057,6 +1072,7 @@
   {
     "id": "3f6eaa5f-481f-0f2d-0d69-4d0514ab2e91",
     "name": "Human Suplex Machine",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -1098,6 +1114,7 @@
   {
     "id": "66c920c4-361d-4ea0-2366-6700ed50914a",
     "name": "I Aims ta be Startin' Sump'tin'",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1159,6 +1176,7 @@
   {
     "id": "098893f1-33ee-237b-078a-3fbd6c143468",
     "name": "I'm the Champ - Nothin's Gonna Change That!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1180,6 +1198,7 @@
   {
     "id": "a82e2387-7bf0-6311-98a1-65f8ab6457e8",
     "name": "If You've Got It, Flaunt It",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1361,6 +1380,7 @@
   {
     "id": "99b6a748-69e2-07c2-4df5-fe6588a63e4d",
     "name": "Just Hold On a Second, Mister!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1382,6 +1402,7 @@
   {
     "id": "13caf0fb-2d6b-3f7f-0a23-bfd3b42172b4",
     "name": "Justice for All",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",
@@ -1443,6 +1464,7 @@
   {
     "id": "c98b0d93-9108-0f18-1fd7-5218e48c9533",
     "name": "Luche Libre Extravaganza",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1464,6 +1486,7 @@
   {
     "id": "8a978389-0fb6-3b87-2447-eb4b19169a3d",
     "name": "Lumberjack Match",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1505,6 +1528,7 @@
   {
     "id": "286ca1e9-8e20-5cc0-6bd4-96a5e6ba201b",
     "name": "Managed by Eric Bischoff",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1526,6 +1550,7 @@
   {
     "id": "04a7ab31-66a6-9863-0ded-1bf62a554dd4",
     "name": "Managed by Nidia",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1547,6 +1572,7 @@
   {
     "id": "05ff07ce-83ad-11b3-3f17-f986ca1b818c",
     "name": "Managed by Shane O'Mac",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1568,6 +1594,7 @@
   {
     "id": "fc4eab73-32c5-32e3-6be0-5eef1fe61bb0",
     "name": "Mattitude Adjustment",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "2",
@@ -1629,6 +1656,7 @@
   {
     "id": "1f9f2bab-5e5d-627d-52ba-5dc8cf1ba1e5",
     "name": "Mountain of a Man",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1670,6 +1698,7 @@
   {
     "id": "da8d7fba-179a-8213-933b-3935e89d59d6",
     "name": "My Sacrifice",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1751,6 +1780,7 @@
   {
     "id": "d9122844-93c6-7061-3399-3a6655f75d10",
     "name": "Octopus",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -1812,6 +1842,7 @@
   {
     "id": "2ba42194-67f8-3115-82c9-05eb5cd506e1",
     "name": "Pay-Per-View Main Event",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1833,6 +1864,7 @@
   {
     "id": "62628aac-58d7-96d5-44ba-699791f723b6",
     "name": "Pound 4 Pound",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "4",
@@ -1854,6 +1886,7 @@
   {
     "id": "e5bf7b17-2260-1e2d-4144-f2e4df3c802d",
     "name": "Proper Conditioning",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1895,6 +1928,7 @@
   {
     "id": "17953c44-8f3b-4009-7e5c-a036ae69338b",
     "name": "Raisin' the Roof",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1936,6 +1970,7 @@
   {
     "id": "c3586f19-2546-364d-0493-dacbd739960a",
     "name": "Raven's Playground",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1957,6 +1992,7 @@
   {
     "id": "2606d9ca-7271-1979-0058-acc0f1659846",
     "name": "Raw or Smackdown - Pick a Brand!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1978,6 +2014,7 @@
   {
     "id": "fde41254-9ca3-48f6-3d31-75c4a6624f05",
     "name": "Reap the Rewards",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -1999,6 +2036,7 @@
   {
     "id": "94d11857-95a2-552d-7be2-3956fd2f45a2",
     "name": "Red Hook's Premiere Announcer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2040,6 +2078,7 @@
   {
     "id": "570141d1-8785-217c-7d6b-0f7692717c6f",
     "name": "Remove the People's Elbow Pad",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "5",
@@ -2101,6 +2140,7 @@
   {
     "id": "df0386c6-1a8b-5f9f-90c0-c33a3206256e",
     "name": "Ring Psychology: Back",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2122,6 +2162,7 @@
   {
     "id": "23c731b6-5746-0579-2d05-5df214614769",
     "name": "Ring Psychology: Neck",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2183,6 +2224,7 @@
   {
     "id": "cbbe6aca-2979-4491-8697-cb7d2d997105",
     "name": "See How It Feels",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "30",
@@ -2424,6 +2466,7 @@
   {
     "id": "55bde02d-917d-a465-27bf-9b5a331a4620",
     "name": "That's J.R.'s Animal Hat Trick, Folks!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "15",
@@ -2445,6 +2488,7 @@
   {
     "id": "60a5675c-3e67-2aff-93d8-cc6fe1b91ba9",
     "name": "That's Suicide!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2586,6 +2630,7 @@
   {
     "id": "d1d209d1-a19c-8ac7-7926-1097e28037ed",
     "name": "The King Interferes!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "10",
@@ -2667,6 +2712,7 @@
   {
     "id": "22526097-a49a-9864-6322-07e9c8f92024",
     "name": "The People's Kip-up",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2688,6 +2734,7 @@
   {
     "id": "70879b89-32bb-13b3-9878-81929e411d8f",
     "name": "The Ref Got in the Way!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2729,6 +2776,7 @@
   {
     "id": "4a87e539-348b-8751-5b8c-dc0f28065b0a",
     "name": "The West Coast Pop",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "30",
@@ -2770,6 +2818,7 @@
   {
     "id": "4bde6788-a3e4-8426-77e3-93c7d1aa825c",
     "name": "Title Belt Clubberin'",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "7",
@@ -2811,6 +2860,7 @@
   {
     "id": "dd5cc583-790f-8e07-6130-64335fd305ec",
     "name": "Unorthodox Style of Wrestling",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2832,6 +2882,7 @@
   {
     "id": "11f31dc7-2914-586d-0420-005c2ac3a1cf",
     "name": "Velocity",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2933,6 +2984,7 @@
   {
     "id": "10d298d1-6a8b-94db-0fb7-06ffdcd502c7",
     "name": "When Hulkamania Runs Wild on You!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "25",
@@ -2954,6 +3006,7 @@
   {
     "id": "e38a8c3e-910a-6ec6-2e16-6766a16e14ad",
     "name": "Yo, Ese, I Know You, Homes!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "0",
@@ -2995,6 +3048,7 @@
   {
     "id": "f3db8f09-8a02-6d8e-a0af-2cc95483468c",
     "name": "You Can't Spell 'Furniture' Without F-U-N",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "Classic",
     "Fortitude": "3",

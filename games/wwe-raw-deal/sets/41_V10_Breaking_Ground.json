@@ -22,6 +22,7 @@
   {
     "id": "03f7f7d1-d641-411c-a30d-bc14b986d554",
     "name": "12 Years of Dedication",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "12",
@@ -183,6 +184,7 @@
   {
     "id": "09019460-bd81-4924-a526-b9f66c48130b",
     "name": "Clink Me!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "8",
@@ -304,6 +306,7 @@
   {
     "id": "1d01c8ec-9073-41fb-b4fc-4a94d0a4d62a",
     "name": "El Idolo",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -325,6 +328,7 @@
   {
     "id": "cd578d0e-4eff-4323-ab3d-6245d42f718e",
     "name": "El Kabong",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "24",
@@ -426,6 +430,7 @@
   {
     "id": "193c7e93-d568-4e51-8d51-bdb5602da05a",
     "name": "I Don’t Give a Damn About My Reputation",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "10",
@@ -507,6 +512,7 @@
   {
     "id": "00f37a0d-bef9-4aa6-9761-08cbc9c81b0f",
     "name": "Johnny Takeover",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -528,6 +534,7 @@
   {
     "id": "42475419-fdef-43a0-8760-50730f6a7044",
     "name": "Johnny Wrestling",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -629,6 +636,7 @@
   {
     "id": "1138cf63-86a0-4915-acd2-20c0bb16ea63",
     "name": "Managed by Zelina Vega",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -650,6 +658,7 @@
   {
     "id": "0f0bfd36-1518-4c74-8ea1-ba0807908bc8",
     "name": "Multiple Combat Sport Champion",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -731,6 +740,7 @@
   {
     "id": "5e190936-1fcd-480e-9377-f2305f1aafdc",
     "name": "Nia's Icy Stare",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -872,6 +882,7 @@
   {
     "id": "e0a733f0-0470-40ee-93fb-acf4fb9c06e6",
     "name": "No One Will Survive",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -953,6 +964,7 @@
   {
     "id": "157a1730-3c38-46dd-91f9-7dc4013175f2",
     "name": "Psycho Killer",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1074,6 +1086,7 @@
   {
     "id": "fda09099-23be-4c65-8ea0-06da7d46357e",
     "name": "Say Yeah!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1135,6 +1148,7 @@
   {
     "id": "474c2136-43ea-4a14-98c8-7f9015017fde",
     "name": "Silence Your Cell Phones, Hold Your Applause, and Shut Your Mouths!",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1236,6 +1250,7 @@
   {
     "id": "8b440c6d-1655-45c3-b763-fd0d5ccc5615",
     "name": "The Biggest Acquisition in SmackDown Live History",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1437,6 +1452,7 @@
   {
     "id": "e1c28365-044b-43b3-ba67-1b7c9cb6c186",
     "name": "This Is The Man’s World",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1598,6 +1614,7 @@
   {
     "id": "a7d37e33-97fd-437d-9e46-303b62b2eb7c",
     "name": "Who Wants to Walk With Elias?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "0",
@@ -1619,6 +1636,7 @@
   {
     "id": "ea08b1d7-7367-40ed-91fc-65d3358234ee",
     "name": "WHO’S THE MAN?!?",
+    "Orientation": "Horizontal",
     "size": "Wide",
     "Format": "VirtualClassic",
     "Fortitude": "6",
