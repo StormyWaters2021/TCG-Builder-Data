@@ -29,5 +29,8 @@
   "groupOrder": [],
   "groupSort": {},
   "searchPrefixes": {},
-  "octgnExport": false
+  "octgnExport": false,
+  "imagePackExport": true,
+  "namedImagePackExport": true,
+  "imagePackCardIdentifier": "Set"
 }

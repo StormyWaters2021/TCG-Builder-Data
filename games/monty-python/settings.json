@@ -26,6 +26,8 @@
 },
   "octgnExport": true,
   "imagePackExport": true,
+  "namedImagePackExport": true,
+  "imagePackCardIdentifier": "Card Number"
   "deckExports":{
       "menu":[
          "decklistImage",

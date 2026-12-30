@@ -3,6 +3,8 @@
   "addNValue": 3,
   "octgnExport": true,
   "imagePackExport": true,
+  "namedImagePackExport": true,
+  "imagePackCardIdentifier": "Set",
   
   "filterOptions": [
     "Type",
