@@ -1,6 +1,7 @@
 {
   "gameName": "call-of-cthulhu-lcg",
   "game_id": "43054c18-2362-43e0-a434-72f8d0e8477c",
+  "imageVersion": "20270101",
   "addNValue": 3,
   "groupOptions": [
     "Type",
